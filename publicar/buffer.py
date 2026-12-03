@@ -62,7 +62,7 @@ def postar(video, legenda, quando=None, agora=False, capa_ms=1400):
 
 def listar(status):
     q = """query($o:OrganizationId!,$c:[ChannelId!],$s:[PostStatus!]){ posts(input:{organizationId:$o,
-      filter:{channelIds:$c,status:$s}}, first:50){ edges{ node{ id status dueAt sentAt text } } } }"""
+      filter:{channelIds:$c,status:$s}}, first:50){ edges{ node{ id status dueAt sentAt text metrics{ name value } } } } }"""
     return [e["node"] for e in gql(q, {"o": ORG, "c": [CANAL], "s": status})["posts"]["edges"]]
 
 
