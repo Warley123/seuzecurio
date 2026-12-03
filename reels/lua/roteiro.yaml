@@ -1,0 +1,31 @@
+# Narrado: por que a gente não consegue viver na Lua (astronauta mascote falando). Fatos: NASA.
+name: lua
+duration: 32.0
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 32.0}
+
+events:
+  t_tit: 0.3
+  w_ar: 2.856
+  d_15: 6.166
+  w_temp: 7.281
+  d_quente: 9.517
+  d_frio: 11.767
+  w_dia: 13.147
+  d_30: 14.3
+  t_sol: 16.45
+  t_escuro: 17.767
+  w_grav: 18.59
+  d_seis: 19.18
+  x_ossos: 22.7
+  w_rad: 24.692
+  d_rad: 25.917
+  w_fim: 28.407
+
+words: []
+data: {}
+numeros_ok: ["2d", "15", "120", "130", "30", "6", "1", "2", "29,5"]

@@ -1,0 +1,10 @@
+voz/kokoro/
+**/out/
+**/frames-preview/
+**/audio/build/
+**/audio/falas/
+**/__pycache__/
+*.wav
+reels/*/audio/*.png
+reels/*/audio/loudness.txt
+reels/*/audio/report.json

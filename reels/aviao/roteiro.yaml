@@ -1,0 +1,30 @@
+# Narrado: por que o avião não voa em linha reta (ortodromia). Piloto mascote falando.
+# Pontos (-60,45) e (60,45): paralelo 9.435 km, círculo máximo 8.398 km.
+name: aviao
+duration: 29.7
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 29.7}
+
+events:
+  t_tit: 0.3
+  w_mapa: 2.465
+  d_reta: 4.15
+  t_km1: 5.686
+  d_curva: 9.534
+  t_km2: 10.264
+  t_m2: 12.033
+  w_globo: 14.033
+  d_globo: 17.75
+  w_nome: 18.776
+  t_n1: 19.503
+  t_n2: 20.217
+  d_eco: 24.4
+  w_fim: 26.131
+
+words: []
+data: {}
+numeros_ok: ["2d", "9.400", "8.400", "1.000"]
