@@ -9,7 +9,7 @@
    "tiktok": "6b11a2a6b9ee8a2976d691be",
    "youtube": "6b11a2b1615a08b78b42a18b"
   },
-  "obs": "TikTok e YouTube postados em 2026-12-03 ~20:50Z (agora), Instagram às 15:00Z"
+  "obs": "TikTok e YouTube da Lua postados na hora em 2026-12-03 ~17:11Z; Instagram às 15:32Z"
  },
  {
   "reel": "aviao",
@@ -64,6 +64,17 @@
    "instagram": "6b10f0c829c7a3183ccca912",
    "tiktok": "6b11a2a43492fe7ac0ca10bd",
    "youtube": "6b11a2a5615a08b78b429c63"
+  }
+ },
+ {
+  "reel": "vulcao",
+  "tipo": "relato",
+  "video": "https://warley123.github.io/seuzecurio/videos/vulcao.mp4",
+  "agendado_utc": "2026-12-07T23:00:00.000Z",
+  "buffer_ids": {
+   "instagram": "6b11a55d2be846653bb93c07",
+   "tiktok": "6b11a55ea85095147ed74d26",
+   "youtube": "6b11a55f2be846653bb93c68"
   }
  }
 ]

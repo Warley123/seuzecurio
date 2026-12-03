@@ -72,7 +72,7 @@ todos os outros são curiosidades.
 1. Prepare a máquina (seção abaixo).
 2. `python3 publicar/buffer.py agendados`: conte só os de `"rede": "instagram"`. Se já houver 4 ou mais agendados, não crie nada,
    só avise. Senão, faça reels novos até ter 4 agendados, preenchendo os horários livres
-   (12h e 20h) do mais cedo para o mais tarde, a partir de amanhã. Relato só no slot das 20h de seg/qua/sex.
+   (12h e 20h) do mais cedo para o mais tarde, a partir de hoje (a rotina roda de madrugada). Relato só no slot das 20h de seg/qua/sex.
 3. Siga "Fazer um reel novo" para cada um.
 4. Às segundas-feiras, faça também a análise (abaixo) e anote em `analise.md`.
 5. No fim, mande ao dono os MP4 novos (SendUserFile) com uma linha dizendo o tema e o horário de
