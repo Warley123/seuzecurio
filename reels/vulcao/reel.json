@@ -1,0 +1,23 @@
+{
+ "titulo": "Relato: Ludger Sylbaris, Monte Pelée, Saint-Pierre (Martinica), 8 de maio de 1902",
+ "eventos": [
+  ["d_preso", "preso"],
+  ["w_lugar", "#2"],
+  ["d_30mil", "trinta"],
+  ["w_nuvem", "#3"],
+  ["x_graus", "centenas"],
+  ["w_cela", "#4"],
+  ["d_cela", "cela"],
+  ["w_l1", "#5"],
+  ["d_l1", "seguram"],
+  ["w_l2", "#6"],
+  ["d_l2", "grade"],
+  ["d_vivo", "vivo"],
+  ["w_resgate", "#8"],
+  ["d_resgate", "cavaram"],
+  ["w_circo", "#9"],
+  ["d_circo", "circo"],
+  ["w_fim", "#10"]
+ ],
+ "numeros_ok": ["1902", "30", "1", "2"]
+}

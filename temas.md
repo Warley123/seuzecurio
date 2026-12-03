@@ -7,6 +7,7 @@
 - sol: a luz do Sol leva 8 min 20 s pra chegar
 - mar: por que o mar é salgado
 - coracao: quantas vezes o coração bate por dia
+- vulcao (relato): Ludger Sylbaris e o Monte Pelée, 1902
 
 ## Ideias (pegue daqui, confira os fatos antes)
 - Por que a gente sente frio na barriga
@@ -31,7 +32,6 @@
 - Quantas estrelas dá pra ver a olho nu
 
 ## Relatos (histórias reais; confira datas e números antes)
-- Ludger Sylbaris: sobreviveu ao vulcão Monte Pelée (Martinica, 1902) numa cela de pedra
 - Juliane Koepcke: caiu de avião na Amazônia (Peru, 1971) e andou 11 dias seguindo a água
 - Harrison Okene: 3 dias numa bolha de ar dentro de um rebocador afundado (Nigéria, 2013)
 - Os 33 mineiros do Chile: 69 dias a 700 m de profundidade (2010)

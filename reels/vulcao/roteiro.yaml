@@ -1,0 +1,33 @@
+# Relato: Ludger Sylbaris, Monte Pelée, Saint-Pierre (Martinica), 8 de maio de 1902
+name: vulcao
+duration: 51.6
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 51.6}
+
+events:
+  t_tit: 0.3
+  d_preso: 6.717
+  w_lugar: 7.421
+  d_30mil: 10.583
+  w_nuvem: 11.861
+  x_graus: 14.433
+  w_cela: 17.634
+  d_cela: 20.05
+  w_l1: 22.412
+  d_l1: 24.933
+  w_l2: 25.986
+  d_l2: 29.083
+  d_vivo: 35.517
+  w_resgate: 36.099
+  d_resgate: 38.167
+  w_circo: 39.541
+  d_circo: 40.933
+  w_fim: 43.724
+
+words: []
+data: {}
+numeros_ok: ["1902", "30", "1", "2"]

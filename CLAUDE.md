@@ -25,7 +25,7 @@ O dono do canal fala português simples. Responda a ele em texto corrido, sem ja
 1. Escolha o tema (veja `temas.md`; relato segue também a seção "Relatos" abaixo). Gancho forte na primeira frase. Confira cada fato em fonte
    confiável (NASA, IBGE, enciclopédia, artigo científico). Na dúvida, corte o fato.
 2. `bash voz/novo_reel.sh <nome>` (nome curto, sem acento). Escreva em `reels/<nome>/`:
-   - `linhas.json`: 5 a 7 frases, 20 a 35 s no total, números por extenso (a voz lê melhor),
+   - `linhas.json`: 5 a 7 frases, 20 a 35 s no total (relato: veja "Relatos"), números por extenso (a voz lê melhor),
      última frase pede para compartilhar ("Manda pra quem...").
    - `reel.json`: título e eventos. Cada evento cai numa palavra da narração, procurada em ordem.
      Use `"#N"` para o início da frase N (todo `w_` deve ser `#N`). Prefixos: `w_` troca de bloco
@@ -71,8 +71,8 @@ Mistura: o post das **20h de segunda, quarta e sexta** (horário de Brasília) �
 todos os outros são curiosidades.
 1. Prepare a máquina (seção abaixo).
 2. `python3 publicar/buffer.py agendados`: conte só os de `"rede": "instagram"`. Se já houver 4 ou mais agendados, não crie nada,
-   só avise. Senão, faça reels novos até ter 4 agendados, nos próximos horários livres depois do
-   último agendado.
+   só avise. Senão, faça reels novos até ter 4 agendados, preenchendo os horários livres
+   (12h e 20h) do mais cedo para o mais tarde, a partir de amanhã. Relato só no slot das 20h de seg/qua/sex.
 3. Siga "Fazer um reel novo" para cada um.
 4. Às segundas-feiras, faça também a análise (abaixo) e anote em `analise.md`.
 5. No fim, mande ao dono os MP4 novos (SendUserFile) com uma linha dizendo o tema e o horário de
