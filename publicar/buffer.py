@@ -7,6 +7,7 @@ api.buffer.com. No código vai só o texto "proxy-injected".
 Uso:
   python3 publicar/buffer.py canais
   python3 publicar/buffer.py postar URL_DO_VIDEO legenda.txt [--quando 2026-12-04T21:30:00Z | --agora | --fila]
+        [--redes instagram,tiktok,youtube]   (padrão: as três; imprime o id do post de cada rede)
   python3 publicar/buffer.py agendados
   python3 publicar/buffer.py metricas
 """
@@ -19,6 +20,11 @@ import requests
 API = "https://api.buffer.com"
 ORG = "6b10de1055320b777b6b3680"        # "My organization" no Buffer
 CANAL = "6b10e4dd8541f09ecb28f8a5"      # Instagram @seuzecurio (conta profissional)
+CANAIS = {
+    "instagram": CANAL,
+    "tiktok": "6b119dde8541f09ecb3281e1",   # TikTok @seuzecurio
+    "youtube": "6b11a2358541f09ecb32f449",  # YouTube "Seu Zé Curió" (Shorts)
+}
 
 
 def gql(query, variables=None):
@@ -38,15 +44,43 @@ def canais():
     print(json.dumps(gql(q, {"o": ORG}), indent=2, ensure_ascii=False))
 
 
-def postar(video, legenda, quando=None, agora=False, capa_ms=1400):
+def titulo_de(legenda):
+    """Título do YouTube: a primeira frase da legenda (a pergunta-gancho), até 100 letras."""
+    linha = legenda.strip().splitlines()[0]
+    for fim in "?!.":
+        if fim in linha:
+            linha = linha[:linha.index(fim) + 1]
+            break
+    return linha[:100]
+
+
+def texto_tiktok(legenda):
+    """TikTok: a legenda sem linhas vazias repetidas (curta já é o padrão das nossas)."""
+    return "\n".join(l for l in legenda.strip().splitlines() if l.strip())
+
+
+def metadados(rede, legenda):
+    if rede == "instagram":
+        return {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": True}}
+    if rede == "tiktok":
+        return {"tiktok": {"isAiGenerated": True}}
+    if rede == "youtube":
+        return {"youtube": {"type": "short", "title": titulo_de(legenda), "privacy": "public",
+                            "madeForKids": False, "notifySubscribers": True, "categoryId": "27",
+                            "isAiGenerated": True, "license": "youtube", "embeddable": True}}
+    raise SystemExit("rede desconhecida: " + rede)
+
+
+def postar_rede(rede, video, legenda, quando=None, agora=False, capa_ms=1400):
     mode = "shareNow" if agora else ("customScheduled" if quando else "addToQueue")
+    texto = texto_tiktok(legenda) if rede == "tiktok" else legenda
     inp = {
-        "text": legenda,
-        "channelId": CANAL,
+        "text": texto,
+        "channelId": CANAIS[rede],
         "schedulingType": "automatic",
         "mode": mode,
         "assets": [{"video": {"url": video, "metadata": {"thumbnailOffset": capa_ms}}}],
-        "metadata": {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": True}},
+        "metadata": metadados(rede, legenda),
     }
     if quando:
         inp["dueAt"] = quando
@@ -55,15 +89,28 @@ def postar(video, legenda, quando=None, agora=False, capa_ms=1400):
       ... on MutationError { message } } }"""
     res = gql(q, {"i": inp})["createPost"]
     if "message" in res:
-        raise SystemExit("Buffer recusou o post: " + res["message"])
-    print(json.dumps(res["post"], ensure_ascii=False))
+        raise SystemExit(f"Buffer recusou o post ({rede}): " + res["message"])
     return res["post"]
 
 
-def listar(status):
+def postar(video, legenda, quando=None, agora=False, capa_ms=1400, redes=("instagram", "tiktok", "youtube")):
+    ids = {}
+    for rede in redes:
+        post = postar_rede(rede, video, legenda, quando, agora, capa_ms)
+        ids[rede] = post["id"]
+        print(rede, json.dumps(post, ensure_ascii=False), flush=True)
+    print(json.dumps({"buffer_ids": ids}, ensure_ascii=False))
+    return ids
+
+
+def listar(status, redes=("instagram", "tiktok", "youtube")):
     q = """query($o:OrganizationId!,$c:[ChannelId!],$s:[PostStatus!]){ posts(input:{organizationId:$o,
-      filter:{channelIds:$c,status:$s}}, first:50){ edges{ node{ id status dueAt sentAt text metrics{ name value } } } } }"""
-    return [e["node"] for e in gql(q, {"o": ORG, "c": [CANAL], "s": status})["posts"]["edges"]]
+      filter:{channelIds:$c,status:$s}}, first:100){ edges{ node{ id status dueAt sentAt text metrics{ name value } } } } }"""
+    todos = []
+    for rede in redes:
+        for e in gql(q, {"o": ORG, "c": [CANAIS[rede]], "s": status})["posts"]["edges"]:
+            n = e["node"]; n["rede"] = rede; todos.append(n)
+    return todos
 
 
 def main():
@@ -75,14 +122,15 @@ def main():
     g = p.add_mutually_exclusive_group()
     g.add_argument("--quando"); g.add_argument("--agora", action="store_true"); g.add_argument("--fila", action="store_true")
     p.add_argument("--capa-ms", type=int, default=1400)
-    sub.add_parser("agendados")
+    p.add_argument("--redes", default="instagram,tiktok,youtube")
+    sub.add_parser("agendados")  # lista os agendados das três redes (campo "rede")
     sub.add_parser("metricas")
     a = ap.parse_args()
     if a.cmd == "canais":
         canais()
     elif a.cmd == "postar":
         legenda = open(a.legenda, encoding="utf-8").read().strip()
-        postar(a.video, legenda, a.quando, a.agora, a.capa_ms)
+        postar(a.video, legenda, a.quando, a.agora, a.capa_ms, [r.strip() for r in a.redes.split(",") if r.strip()])
     elif a.cmd == "agendados":
         print(json.dumps(listar(["scheduled"]), indent=2, ensure_ascii=False))
     elif a.cmd == "metricas":

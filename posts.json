@@ -3,36 +3,67 @@
   "reel": "lua",
   "video": "https://warley123.github.io/seuzecurio/videos/lua.mp4",
   "agendado_utc": "2026-12-03T15:00:00.000Z",
-  "buffer_id": "6b10ec95d3dcc50e95130966"
+  "tipo": "curiosidade",
+  "buffer_ids": {
+   "instagram": "6b10ec95d3dcc50e95130966",
+   "tiktok": "6b11a2a6b9ee8a2976d691be",
+   "youtube": "6b11a2b1615a08b78b42a18b"
+  },
+  "obs": "TikTok e YouTube postados em 2026-12-03 ~20:50Z (agora), Instagram às 15:00Z"
  },
  {
   "reel": "aviao",
   "video": "https://warley123.github.io/seuzecurio/videos/aviao.mp4",
   "agendado_utc": "2026-12-03T23:00:00.000Z",
-  "buffer_id": "6b10ec96f0f85dd52c53f810"
+  "tipo": "curiosidade",
+  "buffer_ids": {
+   "instagram": "6b10ec96f0f85dd52c53f810",
+   "tiktok": "6b11a297615a08b78b429050",
+   "youtube": "6b11a298b9ee8a2976d68a9a"
+  }
  },
  {
   "reel": "ceu",
   "video": "https://warley123.github.io/seuzecurio/videos/ceu.mp4",
   "agendado_utc": "2026-12-04T15:00:00.000Z",
-  "buffer_id": "6b10f0c65b599d9ceaa9c7c2"
+  "tipo": "curiosidade",
+  "buffer_ids": {
+   "instagram": "6b10f0c65b599d9ceaa9c7c2",
+   "tiktok": "6b11a29e3492fe7ac0ca0c1b",
+   "youtube": "6b11a29ecdbf63cbfa2b7a38"
+  }
  },
  {
   "reel": "sol",
   "video": "https://warley123.github.io/seuzecurio/videos/sol.mp4",
   "agendado_utc": "2026-12-04T23:00:00.000Z",
-  "buffer_id": "6b10f0c76393f7b525dcd79d"
+  "tipo": "curiosidade",
+  "buffer_ids": {
+   "instagram": "6b10f0c76393f7b525dcd79d",
+   "tiktok": "6b11a2a0c1fb491766796a75",
+   "youtube": "6b11a2a1c1fb491766797027"
+  }
  },
  {
   "reel": "mar",
   "video": "https://warley123.github.io/seuzecurio/videos/mar.mp4",
   "agendado_utc": "2026-12-05T15:00:00.000Z",
-  "buffer_id": "6b10f0c8f0f85dd52c55b36a"
+  "tipo": "curiosidade",
+  "buffer_ids": {
+   "instagram": "6b10f0c8f0f85dd52c55b36a",
+   "tiktok": "6b11a2a2c1fb4917667970cb",
+   "youtube": "6b11a2a20d0c71d80678a3d9"
+  }
  },
  {
   "reel": "coracao",
   "video": "https://warley123.github.io/seuzecurio/videos/coracao.mp4",
   "agendado_utc": "2026-12-05T23:00:00.000Z",
-  "buffer_id": "6b10f0c829c7a3183ccca912"
+  "tipo": "curiosidade",
+  "buffer_ids": {
+   "instagram": "6b10f0c829c7a3183ccca912",
+   "tiktok": "6b11a2a43492fe7ac0ca10bd",
+   "youtube": "6b11a2a5615a08b78b429c63"
+  }
  }
 ]

@@ -1,6 +1,8 @@
 # Seu Zé Curió (@seuzecurio)
 
-Canal de reels de curiosidades no Instagram. O mascote é o **Seu Zé**: velho barbudão e gordinho,
+Canal de vídeos curtos no Instagram, TikTok e YouTube Shorts (os três pelo Buffer; o mesmo vídeo
+vai para as três redes). Dois tipos de vídeo: **curiosidades** e **relatos** (histórias reais de
+sobrevivência que ensinam algo). O mascote é o **Seu Zé**: velho barbudão e gordinho,
 de chapéu surrado e suspensório (`voz/04_velho.js`). A voz é o **Kokoro `pm_santa`** (grátis, local).
 O dono do canal fala português simples. Responda a ele em texto corrido, sem jargão.
 
@@ -10,15 +12,17 @@ O dono do canal fala português simples. Responda a ele em texto corrido, sem ja
   `linhas.json` guarda a narração, uma frase por item. `reels/lua` e `reels/aviao` são os modelos.
 - `voz/`: `baixar_kokoro.sh` (uma vez por máquina), `narrar.sh reels/<nome>` (voz + boca),
   `kokoro_falas.py`, `montar.py`, `04_velho.js` (o mascote).
-- `publicar/buffer.py`: posta no Instagram pelo Buffer e lista posts. A chave do Buffer é injetada
+- `publicar/buffer.py`: posta no Instagram, TikTok e YouTube pelo Buffer e lista posts (campo `rede`).
+  O título do YouTube sai sozinho da primeira frase da legenda. A chave do Buffer é injetada
   pelo proxy do ambiente (no código vai só `proxy-injected`). **Nunca** coloque chave real em arquivo.
 - `docs/`: GitHub Pages. Os vídeos publicados ficam em `docs/videos/<nome>.mp4` e viram
   `https://warley123.github.io/seuzecurio/videos/<nome>.mp4`. O Buffer só aceita vídeo por link público.
-- `posts.json`: registro de cada post (tema, data, id do Buffer, link) para a análise.
+- `posts.json`: registro de cada post (tipo `curiosidade` ou `relato`, data, `buffer_ids` por rede,
+  link) para a análise.
 
 ## Fazer um reel novo (jeito rápido, com o motor de blocos)
 
-1. Escolha o tema (veja `temas.md`). Gancho forte na primeira frase. Confira cada fato em fonte
+1. Escolha o tema (veja `temas.md`; relato segue também a seção "Relatos" abaixo). Gancho forte na primeira frase. Confira cada fato em fonte
    confiável (NASA, IBGE, enciclopédia, artigo científico). Na dúvida, corte o fato.
 2. `bash voz/novo_reel.sh <nome>` (nome curto, sem acento). Escreva em `reels/<nome>/`:
    - `linhas.json`: 5 a 7 frases, 20 a 35 s no total, números por extenso (a voz lê melhor),
@@ -42,15 +46,31 @@ O dono do canal fala português simples. Responda a ele em texto corrido, sem ja
    (pergunta-gancho, uma linha de contexto, "Manda pra quem...", 5 hashtags em português),
    commit e push na `main`.
 6. Agende: `python3 publicar/buffer.py postar https://warley123.github.io/seuzecurio/videos/<nome>.mp4 legendas/<nome>.txt --quando <ISO UTC>`.
+   Isso cria um post em cada rede (Instagram, TikTok, YouTube) e imprime `{"buffer_ids": {...}}`.
+   Se uma rede falhar e as outras não, repita só a que falhou com `--redes <rede>`.
    Logo depois do push o GitHub Pages ainda não publicou: o Buffer responde "Video could not be
    read from its URL". Espere 45 s e tente de novo (até 10 vezes).
-7. Registre em `posts.json` e mova o tema para "Já feitos" em `temas.md`. Commit e push.
+7. Registre em `posts.json` (com `tipo` e os `buffer_ids`) e mova o tema para "Já feitos" em `temas.md`. Commit e push.
+
+## Relatos
+
+Uma história real de sobrevivência (ou de desastre) contada pelo Seu Zé, ensinando no caminho
+por que a pessoa viveu: o que protegeu, o que ela fez certo, o que deu errado com os outros.
+- 7 a 10 frases, 35 a 55 s. Frase 1 é o gancho com o desfecho surpreendente ("Em mil novecentos
+  e dois um vulcão matou quase uma cidade inteira. Um dos poucos que escaparam estava preso.").
+- Depois: o lugar e o perigo, o que aconteceu, e 2 ou 3 "lições" (cada uma um bloco com desenho:
+  parede grossa, janela virada, ar, água...). A última frase fecha com a lição e "Manda pra quem...".
+- Só casos reais bem documentados (enciclopédia, jornal, relato oficial). Datas e números
+  conferidos; se as fontes discordam, diga "cerca de" ou corte. Sem detalhes de morte pesados.
+- Fundo `noite` ou `quente` combina; `x_` marca o que deu errado, `d_` cada lição.
 
 ## Rotina diária (tarefa agendada)
 
-Horários dos posts: **12h e 20h de Brasília** (15:00Z e 23:00Z), 2 por dia.
+Horários dos posts: **12h e 20h de Brasília** (15:00Z e 23:00Z), 2 por dia, nas três redes.
+Mistura: o post das **20h de segunda, quarta e sexta** (horário de Brasília) é um **relato**;
+todos os outros são curiosidades.
 1. Prepare a máquina (seção abaixo).
-2. `python3 publicar/buffer.py agendados`: se já houver 4 ou mais posts agendados, não crie nada,
+2. `python3 publicar/buffer.py agendados`: conte só os de `"rede": "instagram"`. Se já houver 4 ou mais agendados, não crie nada,
    só avise. Senão, faça reels novos até ter 4 agendados, nos próximos horários livres depois do
    último agendado.
 3. Siga "Fazer um reel novo" para cada um.

@@ -29,3 +29,15 @@
 - Por que a gente soluça
 - Por que o fogo sobe
 - Quantas estrelas dá pra ver a olho nu
+
+## Relatos (histórias reais; confira datas e números antes)
+- Ludger Sylbaris: sobreviveu ao vulcão Monte Pelée (Martinica, 1902) numa cela de pedra
+- Juliane Koepcke: caiu de avião na Amazônia (Peru, 1971) e andou 11 dias seguindo a água
+- Harrison Okene: 3 dias numa bolha de ar dentro de um rebocador afundado (Nigéria, 2013)
+- Os 33 mineiros do Chile: 69 dias a 700 m de profundidade (2010)
+- Os meninos da caverna Tham Luang (Tailândia, 2018)
+- Apollo 13: o filtro de ar improvisado com fita e papelão (1970)
+- Shackleton e o navio Endurance preso no gelo: ninguém da tripulação morreu (1914–1916)
+- Violet Jessop: estava no Olympic, no Titanic e no Britannic quando cada um sofreu acidente
+- Pompeia (ano 79): o que matou de verdade e o que teria salvado
+- Tsutomu Yamaguchi: sobreviveu às bombas de Hiroshima e Nagasaki (1945)
