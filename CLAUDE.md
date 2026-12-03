@@ -16,27 +16,47 @@ O dono do canal fala português simples. Responda a ele em texto corrido, sem ja
   `https://warley123.github.io/seuzecurio/videos/<nome>.mp4`. O Buffer só aceita vídeo por link público.
 - `posts.json`: registro de cada post (tema, data, id do Buffer, link) para a análise.
 
-## Fazer um reel novo
+## Fazer um reel novo (jeito rápido, com o motor de blocos)
 
-1. Escolha um tema de curiosidade com gancho forte (pergunta no começo). Confira cada fato em fonte
+1. Escolha o tema (veja `temas.md`). Gancho forte na primeira frase. Confira cada fato em fonte
    confiável (NASA, IBGE, enciclopédia, artigo científico). Na dúvida, corte o fato.
-2. Copie o modelo mais parecido: `cp -r reels/lua reels/<nome>`. Escreva `linhas.json`
-   (5 a 8 frases, 25 a 40 s no total, última frase pede para compartilhar).
-3. `bash voz/narrar.sh reels/<nome>`. Pegue os tempos das palavras em `audio/fala.json` e escreva os
-   eventos do `roteiro.yaml` (prefixos: `t_` pop, `w_` troca de bloco, `d_` ding, `k_` tique,
-   `i_` impacto, `x_` erro). Ponha `duration` com o valor sugerido.
-4. Reescreva `scenes/10_video.js` com os visuais do tema. Mantenha a legenda palavra por palavra e o
-   Seu Zé embaixo (`L.makeAvatar(root, { ...VELHO_OPTS, ... }); vestirVelho(av);`).
-5. No projeto: `python3 tools/make_cues.py`, `python3 audio/make_audio.py`,
-   `PLAYWRIGHT_FROM=/opt/node-tools node tools/preview.mjs --range 1:30:3 --sheet` (olhe o sheet.png),
-   `python3 tools/check_text.py --dom`, `node tools/render.mjs --workers 6`, `node tools/assemble.mjs`,
-   `python3 tools/verify.py`. A falha "imagem no quadro do cue" é esperada (o mascote e o fundo se
-   mexem o tempo todo). O que importa é a sincronia de áudio passar.
-6. Copie o MP4 de `out/` para `docs/videos/<nome>.mp4`, faça commit e push na `main` e espere o
-   link público responder 200 (o Pages leva 1 a 3 minutos).
-7. Escreva a legenda (gancho + 3 a 5 hashtags de curiosidade em português) e poste:
-   `python3 publicar/buffer.py postar https://warley123.github.io/seuzecurio/videos/<nome>.mp4 legenda.txt --quando <ISO UTC>`.
-   Registre em `posts.json`.
+2. `bash voz/novo_reel.sh <nome>` (nome curto, sem acento). Escreva em `reels/<nome>/`:
+   - `linhas.json`: 5 a 7 frases, 20 a 35 s no total, números por extenso (a voz lê melhor),
+     última frase pede para compartilhar ("Manda pra quem...").
+   - `reel.json`: título e eventos. Cada evento cai numa palavra da narração, procurada em ordem.
+     Use `"#N"` para o início da frase N (todo `w_` deve ser `#N`). Prefixos: `w_` troca de bloco
+     (whoosh), `d_` revelação (ding, e o Seu Zé aponta), `t_` pop, `x_` erro. O último é `w_fim`.
+     Ponha em `numeros_ok` os números que aparecem na tela.
+   - `scenes/20_reel.js`: `window.REEL` com os blocos (veja o cabeçalho de `motor/10_blocos.js` e os
+     exemplos `reels/ceu`, `reels/sol`, `reels/coracao`, `reels/mar`). Área livre para os desenhos:
+     y de 300 a 1050. Legenda fica em y 1112 e o Seu Zé embaixo, automáticos.
+3. `bash voz/narrar.sh reels/<nome>` e depois `python3 voz/eventos.py reels/<nome>`.
+4. No projeto: `python3 tools/make_cues.py`, `python3 audio/make_audio.py`,
+   `PLAYWRIGHT_FROM=/opt/node-tools node tools/preview.mjs --range 1:30:3 --sheet` e OLHE o
+   `frames-preview/last/sheet.png` (texto cortado? desenho em cima do texto? corrija e repita),
+   `python3 tools/check_text.py --dom` (números de contagem intermediária são normais),
+   `node tools/render.mjs --workers 6`, `node tools/assemble.mjs`, `python3 tools/verify.py`.
+   Falhas esperadas: "imagem no quadro do cue" (tudo se mexe o tempo todo) e um `d_` "fora de
+   1 quadro" quando o ding cai embaixo da voz. O resto tem que passar.
+5. `cp reels/<nome>/out/duelo-<nome>.mp4 docs/videos/<nome>.mp4`, escreva `legendas/<nome>.txt`
+   (pergunta-gancho, uma linha de contexto, "Manda pra quem...", 5 hashtags em português),
+   commit e push na `main`.
+6. Agende: `python3 publicar/buffer.py postar https://warley123.github.io/seuzecurio/videos/<nome>.mp4 legendas/<nome>.txt --quando <ISO UTC>`.
+   Logo depois do push o GitHub Pages ainda não publicou: o Buffer responde "Video could not be
+   read from its URL". Espere 45 s e tente de novo (até 10 vezes).
+7. Registre em `posts.json` e mova o tema para "Já feitos" em `temas.md`. Commit e push.
+
+## Rotina diária (tarefa agendada)
+
+Horários dos posts: **12h e 20h de Brasília** (15:00Z e 23:00Z), 2 por dia.
+1. Prepare a máquina (seção abaixo).
+2. `python3 publicar/buffer.py agendados`: se já houver 4 ou mais posts agendados, não crie nada,
+   só avise. Senão, faça reels novos até ter 4 agendados, nos próximos horários livres depois do
+   último agendado.
+3. Siga "Fazer um reel novo" para cada um.
+4. Às segundas-feiras, faça também a análise (abaixo) e anote em `analise.md`.
+5. No fim, mande ao dono os MP4 novos (SendUserFile) com uma linha dizendo o tema e o horário de
+   cada um, para ele poder cancelar no Buffer se não gostar.
 
 ## Analisar
 
@@ -46,3 +66,4 @@ compartilhamentos e faça mais daquele tipo (continuação, outro ângulo do mes
 ## Preparar uma máquina nova
 
 `bash voz/baixar_kokoro.sh` e `pip install numpy soundfile pyyaml requests`. O Playwright já vem na nuvem.
+A chave do Buffer fica no ambiente (proxy). Se o Buffer responder 401, avise o dono: a chave vence em dezembro de 2027.
