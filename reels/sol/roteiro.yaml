@@ -1,0 +1,25 @@
+# Quanto tempo a luz do Sol leva até a Terra (149,6 milhões de km, 499 s)
+name: sol
+duration: 25.6
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 25.6}
+
+events:
+  t_tit: 0.3
+  d_8a: 2.85
+  w_dist: 4.438
+  d_150: 5.217
+  w_luz: 8.191
+  d_300: 11.0
+  w_tempo: 13.294
+  d_8: 14.583
+  w_agora: 17.355
+  w_fim: 21.723
+
+words: []
+data: {}
+numeros_ok: ["2d", "150", "300.000", "8", "20", "8 min 20 s"]

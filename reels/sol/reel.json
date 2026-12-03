@@ -1,0 +1,49 @@
+{
+ "titulo": "Quanto tempo a luz do Sol leva até a Terra (149,6 milhões de km, 499 s)",
+ "eventos": [
+  [
+   "d_8a",
+   "oito"
+  ],
+  [
+   "w_dist",
+   "#2"
+  ],
+  [
+   "d_150",
+   "cento"
+  ],
+  [
+   "w_luz",
+   "#3"
+  ],
+  [
+   "d_300",
+   "trezentos"
+  ],
+  [
+   "w_tempo",
+   "#4"
+  ],
+  [
+   "d_8",
+   "oito"
+  ],
+  [
+   "w_agora",
+   "#5"
+  ],
+  [
+   "w_fim",
+   "#6"
+  ]
+ ],
+ "numeros_ok": [
+  "2d",
+  "150",
+  "300.000",
+  "8",
+  "20",
+  "8 min 20 s"
+ ]
+}

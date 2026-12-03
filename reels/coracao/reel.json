@@ -1,0 +1,50 @@
+{
+ "titulo": "Quantas vezes o coração bate (70 bpm em repouso: 4.200/h, ~100.800/dia, >2,5 bilhões em ~70 anos)",
+ "eventos": [
+  [
+   "w_rep",
+   "#2"
+  ],
+  [
+   "d_70",
+   "setenta"
+  ],
+  [
+   "w_hora",
+   "#3"
+  ],
+  [
+   "d_4mil",
+   "quatro"
+  ],
+  [
+   "w_dia",
+   "#4"
+  ],
+  [
+   "d_100mil",
+   "cem"
+  ],
+  [
+   "w_vida",
+   "#5"
+  ],
+  [
+   "d_2bi",
+   "dois"
+  ],
+  [
+   "w_fim",
+   "#6"
+  ]
+ ],
+ "numeros_ok": [
+  "2d",
+  "70",
+  "4.200",
+  "100.000",
+  "2,5",
+  "60",
+  "24"
+ ]
+}

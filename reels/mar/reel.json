@@ -1,0 +1,46 @@
+{
+ "titulo": "Por que o mar é salgado (salinidade média de 35 g por litro)",
+ "eventos": [
+  [
+   "w_chuva",
+   "#2"
+  ],
+  [
+   "d_sal",
+   "sal"
+  ],
+  [
+   "w_rio",
+   "#3"
+  ],
+  [
+   "d_evapora",
+   "evapora"
+  ],
+  [
+   "w_tempo",
+   "#4"
+  ],
+  [
+   "d_milhoes",
+   "milhões"
+  ],
+  [
+   "w_litro",
+   "#5"
+  ],
+  [
+   "d_35",
+   "trinta"
+  ],
+  [
+   "w_fim",
+   "#6"
+  ]
+ ],
+ "numeros_ok": [
+  "2d",
+  "35",
+  "1"
+ ]
+}

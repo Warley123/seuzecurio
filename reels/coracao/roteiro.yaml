@@ -1,0 +1,25 @@
+# Quantas vezes o coração bate (70 bpm em repouso: 4.200/h, ~100.800/dia, >2,5 bilhões em ~70 anos)
+name: coracao
+duration: 20.4
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 20.4}
+
+events:
+  t_tit: 0.3
+  w_rep: 3.136
+  d_70: 4.6
+  w_hora: 6.339
+  d_4mil: 7.4
+  w_dia: 8.897
+  d_100mil: 9.083
+  w_vida: 12.703
+  d_2bi: 14.167
+  w_fim: 16.348
+
+words: []
+data: {}
+numeros_ok: ["2d", "70", "4.200", "100.000", "2,5", "60", "24"]

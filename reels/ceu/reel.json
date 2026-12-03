@@ -1,0 +1,44 @@
+{
+ "titulo": "Por que o céu é azul (espalhamento de Rayleigh)",
+ "eventos": [
+  [
+   "w_luz",
+   "#2"
+  ],
+  [
+   "d_cores",
+   "cores"
+  ],
+  [
+   "w_ar",
+   "#3"
+  ],
+  [
+   "d_espalha",
+   "espalham"
+  ],
+  [
+   "w_ceu",
+   "#4"
+  ],
+  [
+   "d_azul",
+   "inteiro"
+  ],
+  [
+   "w_tarde",
+   "#5"
+  ],
+  [
+   "d_laranja",
+   "laranja"
+  ],
+  [
+   "w_fim",
+   "#6"
+  ]
+ ],
+ "numeros_ok": [
+  "2d"
+ ]
+}

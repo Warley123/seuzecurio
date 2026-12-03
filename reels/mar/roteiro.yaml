@@ -1,0 +1,25 @@
+# Por que o mar é salgado (salinidade média de 35 g por litro)
+name: mar
+duration: 24.1
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 24.1}
+
+events:
+  t_tit: 0.3
+  w_chuva: 3.539
+  d_sal: 7.083
+  w_rio: 8.114
+  d_evapora: 11.05
+  w_tempo: 12.632
+  d_milhoes: 13.483
+  w_litro: 16.334
+  d_35: 18.45
+  w_fim: 20.23
+
+words: []
+data: {}
+numeros_ok: ["2d", "35", "1"]

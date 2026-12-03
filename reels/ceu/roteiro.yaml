@@ -1,0 +1,25 @@
+# Por que o céu é azul (espalhamento de Rayleigh)
+name: ceu
+duration: 26.1
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 26.1}
+
+events:
+  t_tit: 0.3
+  w_luz: 2.889
+  d_cores: 4.95
+  w_ar: 6.211
+  d_espalha: 10.933
+  w_ceu: 12.389
+  d_azul: 15.117
+  w_tarde: 16.494
+  d_laranja: 21.333
+  w_fim: 22.673
+
+words: []
+data: {}
+numeros_ok: ["2d"]
