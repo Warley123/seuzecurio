@@ -1,0 +1,25 @@
+# Por que o gelo boia (gelo ocupa cerca de 9% mais espaço)
+name: gelo
+duration: 24.7
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 24.7}
+
+events:
+  t_tit: 0.3
+  w_pesado: 2.766
+  d_esquisita: 5.833
+  w_desenho: 6.67
+  d_vazios: 10.233
+  w_nove: 11.076
+  d_9: 12.65
+  w_lago: 16.032
+  d_liquida: 20.433
+  w_fim: 21.141
+
+words: []
+data: {}
+numeros_ok: ["2d", "9", "1"]

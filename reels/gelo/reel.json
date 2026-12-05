@@ -1,0 +1,15 @@
+{
+ "titulo": "Por que o gelo boia (gelo ocupa cerca de 9% mais espaço)",
+ "eventos": [
+  ["w_pesado", "#2"],
+  ["d_esquisita", "esquisita"],
+  ["w_desenho", "#3"],
+  ["d_vazios", "vazios"],
+  ["w_nove", "#4"],
+  ["d_9", "nove"],
+  ["w_lago", "#5"],
+  ["d_liquida", "líquida"],
+  ["w_fim", "#6"]
+ ],
+ "numeros_ok": ["2d", "9", "1"]
+}
