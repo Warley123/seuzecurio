@@ -76,5 +76,16 @@
    "tiktok": "6b11a55ea85095147ed74d26",
    "youtube": "6b11a55f2be846653bb93c68"
   }
+ },
+ {
+  "reel": "gelo",
+  "video": "https://warley123.github.io/seuzecurio/videos/gelo.mp4",
+  "agendado_utc": "2026-12-06T15:00:00.000Z",
+  "tipo": "curiosidade",
+  "buffer_ids": {
+   "instagram": "6b1396517dfe7571aa2b85b6",
+   "tiktok": "6b139652eaa13026b63cd01b",
+   "youtube": "6b139652a9e9f3efc000337b"
+  }
  }
 ]

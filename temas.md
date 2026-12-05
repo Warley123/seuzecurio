@@ -8,12 +8,12 @@
 - mar: por que o mar é salgado
 - coracao: quantas vezes o coração bate por dia
 - vulcao (relato): Ludger Sylbaris e o Monte Pelée, 1902
+- gelo: por que o gelo boia
 
 ## Ideias (pegue daqui, confira os fatos antes)
 - Por que a gente sente frio na barriga
 - Por que a cebola faz chorar
 - Quanto pesa uma nuvem
-- Por que o gelo boia
 - Por que o gato cai sempre de pé
 - Quantos ossos tem um bebê e um adulto
 - Por que o arco-íris é curvo
