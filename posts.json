@@ -87,5 +87,27 @@
    "tiktok": "6b139652eaa13026b63cd01b",
    "youtube": "6b139652a9e9f3efc000337b"
   }
+ },
+ {
+  "reel": "sono",
+  "video": "https://warley123.github.io/seuzecurio/videos/sono.mp4",
+  "agendado_utc": "2026-12-06T23:00:00.000Z",
+  "tipo": "curiosidade",
+  "buffer_ids": {
+   "instagram": "6b14e87d1835e1e9e918150d",
+   "tiktok": "6b14e87e8f3fff7d72bcc11b",
+   "youtube": "6b14e87e917a597feb8b300a"
+  }
+ },
+ {
+  "reel": "raio",
+  "video": "https://warley123.github.io/seuzecurio/videos/raio.mp4",
+  "agendado_utc": "2026-12-07T15:00:00.000Z",
+  "tipo": "curiosidade",
+  "buffer_ids": {
+   "instagram": "6b14e87f6f7991d6c51266cf",
+   "tiktok": "6b14e87f917a597feb8b305c",
+   "youtube": "6b14e8806f7991d6c5126702"
+  }
  }
 ]

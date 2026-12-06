@@ -9,6 +9,8 @@
 - coracao: quantas vezes o coração bate por dia
 - vulcao (relato): Ludger Sylbaris e o Monte Pelée, 1902
 - gelo: por que o gelo boia
+- raio: por que o raio vem antes do trovão
+- sono: quanto da vida a gente passa dormindo
 
 ## Ideias (pegue daqui, confira os fatos antes)
 - Por que a gente sente frio na barriga
@@ -21,8 +23,6 @@
 - Por que a Lua sempre mostra o mesmo lado
 - Por que o mar tem ondas
 - Por que a gente tem impressão digital
-- Quanto tempo a gente passa dormindo na vida
-- Por que o raio vem antes do trovão
 - Por que as folhas mudam de cor
 - Por que o polvo tem três corações
 - Qual o lugar mais fundo do mar
