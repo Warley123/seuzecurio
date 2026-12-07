@@ -1,0 +1,25 @@
+# Por que a cebola faz chorar
+name: cebola
+duration: 20.9
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 20.9}
+
+events:
+  t_tit: 0.3
+  w_celulas: 2.603
+  d_rompem: 4.883
+  w_gas: 7.353
+  d_gas: 8.183
+  w_olhos: 10.37
+  d_lavar: 12.5
+  w_dica: 13.531
+  d_gelada: 13.867
+  w_fim: 17.331
+
+words: []
+data: {}
+numeros_ok: []

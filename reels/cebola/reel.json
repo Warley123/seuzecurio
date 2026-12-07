@@ -1,0 +1,15 @@
+{
+ "titulo": "Por que a cebola faz chorar",
+ "eventos": [
+  ["w_celulas", "#2"],
+  ["d_rompem", "rompem"],
+  ["w_gas", "#3"],
+  ["d_gas", "gás"],
+  ["w_olhos", "#4"],
+  ["d_lavar", "lavar"],
+  ["w_dica", "#5"],
+  ["d_gelada", "gelada"],
+  ["w_fim", "#6"]
+ ],
+ "numeros_ok": []
+}
