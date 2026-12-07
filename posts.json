@@ -109,5 +109,18 @@
    "tiktok": "6b14e87f917a597feb8b305c",
    "youtube": "6b14e8806f7991d6c5126702"
   }
+ },
+ {
+  "reel": "juliane",
+  "tipo": "relato",
+  "video": "https://warley123.github.io/seuzecurio/videos/juliane.mp4",
+  "agendado_utc": "2026-12-09T23:00:00.000Z",
+  "duracao_s": 65.4,
+  "modo": "cinema",
+  "buffer_ids": {
+   "instagram": "6b16380dc706e62d563124ae",
+   "tiktok": "6b16380ec54b0ff2c985460d",
+   "youtube": "6b16380e33eb5c4cdc722c3c"
+  }
  }
 ]
