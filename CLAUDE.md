@@ -28,7 +28,7 @@ O dono do canal fala português simples. Responda a ele em texto corrido, sem ja
    - `linhas.json`: 5 a 7 frases, 20 a 35 s no total (relato: veja "Relatos"), números por extenso (a voz lê melhor),
      última frase pede para compartilhar ("Manda pra quem...").
    - `reel.json`: título e eventos. Cada evento cai numa palavra da narração, procurada em ordem.
-     Use `"#N"` para o início da frase N (todo `w_` deve ser `#N`). Prefixos: `w_` troca de bloco
+     Relato: veja "Relatos" (mais de 1 minuto, modo cinema). Use `"#N"` para o início da frase N (todo `w_` deve ser `#N`). Prefixos: `w_` troca de bloco
      (whoosh), `d_` revelação (ding, e o Seu Zé aponta), `t_` pop, `x_` erro. O último é `w_fim`.
      Ponha em `numeros_ok` os números que aparecem na tela.
    - `scenes/20_reel.js`: `window.REEL` com os blocos (veja o cabeçalho de `motor/10_blocos.js` e os
@@ -56,13 +56,21 @@ O dono do canal fala português simples. Responda a ele em texto corrido, sem ja
 
 Uma história real de sobrevivência (ou de desastre) contada pelo Seu Zé, ensinando no caminho
 por que a pessoa viveu: o que protegeu, o que ela fez certo, o que deu errado com os outros.
-- 7 a 10 frases, 35 a 55 s. Frase 1 é o gancho com o desfecho surpreendente ("Em mil novecentos
+- **Mais de 1 minuto** (algumas plataformas só pagam vídeo com mais de 60 s): 12 a 15 frases,
+  61 a 70 s. Ponha `"duracao_min": 61.5` no `reel.json`; se a narração der mais de 72 s, enxugue.
+- **Modo cinema**: nas partes da história o Seu Zé sai de cena (só a voz dele fica) e a tela mostra
+  o personagem fazendo o que fez para sobreviver. Use `semZe: true` no bloco e desenhe a pessoa com
+  `D.pessoa(x, y, { s, pose, t, ... })` (poses e opções no cabeçalho de `motor/10_blocos.js`).
+  Personagem grande (s 1,3 a 2), pés por volta de y 1300 a 1420; título em y 230; a legenda desce
+  sozinha para y 1400. O Seu Zé aparece no gancho, nas lições e no fecho. Modelo: `reels/juliane`.
+- Frase 1 é o gancho com o desfecho surpreendente ("Em mil novecentos
   e dois um vulcão matou quase uma cidade inteira. Um dos poucos que escaparam estava preso.").
 - Depois: o lugar e o perigo, o que aconteceu, e 2 ou 3 "lições" (cada uma um bloco com desenho:
   parede grossa, janela virada, ar, água...). A última frase fecha com a lição e "Manda pra quem...".
 - Só casos reais bem documentados (enciclopédia, jornal, relato oficial). Datas e números
   conferidos; se as fontes discordam, diga "cerca de" ou corte. Sem detalhes de morte pesados.
 - Fundo `noite` ou `quente` combina; `x_` marca o que deu errado, `d_` cada lição.
+- Curiosidades continuam curtas (20 a 35 s).
 
 ## Rotina diária (tarefa agendada)
 

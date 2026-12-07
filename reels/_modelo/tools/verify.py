@@ -60,7 +60,11 @@ def main():
     vs = re.search(r'Video: (\w+).*?, (\d+)x(\d+).*?, ([\d.]+) fps', info)
     au = re.search(r'Audio: (\w+).*?, (\d+) Hz, (\w+)', info)
     cnt = run(['-i', str(mp4), '-map', '0:v:0', '-c', 'copy', '-f', 'null', '-'], text=True, encoding='utf-8', errors='replace').stderr
-    frames = int(re.findall(r'frame=\s*(\d+)', cnt)[-1])
+    m = re.findall(r'frame=\s*(\d+)', cnt)
+    if not m:  # ffmpeg 6 com -c copy não imprime frame=; conta pacotes com o ffprobe
+        m = [subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries',
+             'stream=nb_read_packets', '-of', 'csv=p=0', str(mp4)], capture_output=True, text=True).stdout.strip()]
+    frames = int(m[-1])
     check('quadros', frames == int(round(dur * fps)), f'{frames} (esperado {int(round(dur * fps))})')
     check('fps', vs and abs(float(vs.group(4)) - fps) < 0.01, vs.group(4) if vs else '?')
     check('resolucao', vs and (vs.group(2), vs.group(3)) == ('1080', '1920'), f'{vs.group(2)}x{vs.group(3)}' if vs else '?')

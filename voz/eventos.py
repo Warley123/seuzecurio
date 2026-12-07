@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Escreve o roteiro.yaml de um reel a partir de reel.json e das palavras da narração (audio/fala.json).
-reel.json: {"titulo": "...", "eventos": [["w_ar", "Primeiro"], ["d_15", "quinze"], ...], "numeros_ok": [...]}
+reel.json: {"titulo": "...", "duracao_min": 61.5 (opcional), "eventos": [["w_ar", "Primeiro"], ["d_15", "quinze"], ...], "numeros_ok": [...]}
 Cada evento cai no início da palavra indicada ("#3" = início da 3a frase) (procurada em ordem, depois do evento anterior).
 Eventos w_ (troca de bloco) caem 0,05 s antes da palavra."""
 import json, re, sys, unicodedata
@@ -15,6 +15,7 @@ spec = json.load(open(P / 'reel.json'))
 words = json.load(open(P / 'audio/fala.json'))['words']
 fim = json.load(open(P / 'audio/voz.json'))[-1][1]
 dur = round(fim + 1.3, 1)
+dur = max(dur, float(spec.get('duracao_min', 0)))  # relato: "duracao_min": 61.5 (monetização pede mais de 1 min)
 ev, i = {'t_tit': 0.3}, 0
 frases = json.load(open(P / 'audio/voz.json'))
 for nome, palavra in spec['eventos']:

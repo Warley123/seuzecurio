@@ -8,6 +8,7 @@
 - mar: por que o mar é salgado
 - coracao: quantas vezes o coração bate por dia
 - vulcao (relato): Ludger Sylbaris e o Monte Pelée, 1902
+- juliane (relato, 65 s, modo cinema): Juliane Koepcke caiu de avião na Amazônia (1971)
 - gelo: por que o gelo boia
 - raio: por que o raio vem antes do trovão
 - sono: quanto da vida a gente passa dormindo
@@ -32,7 +33,6 @@
 - Quantas estrelas dá pra ver a olho nu
 
 ## Relatos (histórias reais; confira datas e números antes)
-- Juliane Koepcke: caiu de avião na Amazônia (Peru, 1971) e andou 11 dias seguindo a água
 - Harrison Okene: 3 dias numa bolha de ar dentro de um rebocador afundado (Nigéria, 2013)
 - Os 33 mineiros do Chile: 69 dias a 700 m de profundidade (2010)
 - Os meninos da caverna Tham Luang (Tailândia, 2018)

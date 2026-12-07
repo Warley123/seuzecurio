@@ -78,7 +78,11 @@ fs.writeFileSync(list, segs.map((s) => `file '${s.replace(/\\/g, '/')}'`).join('
 execFileSync(FFMPEG, ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', list, '-c', 'copy', path.join(OUT, 'video_master.mkv')]);
 // Conferência: o mestre tem que ter exatamente `total` quadros.
 const probe = spawnSync(FFMPEG, ['-hide_banner', '-i', path.join(OUT, 'video_master.mkv'), '-map', '0:v:0', '-c', 'copy', '-f', 'null', '-']).stderr.toString();
-const got = Number([...probe.matchAll(/frame=\s*(\d+)/g)].pop()?.[1] ?? -1);
+let got = Number([...probe.matchAll(/frame=\s*(\d+)/g)].pop()?.[1] ?? -1);
+if (got < 0) { // ffmpeg 6 com -c copy não imprime frame=; conta pacotes com o ffprobe
+  got = Number(spawnSync('ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries',
+    'stream=nb_read_packets', '-of', 'csv=p=0', path.join(OUT, 'video_master.mkv')]).stdout.toString().trim() || -1);
+}
 if (got !== total) { console.log(`ERRO: video_master.mkv tem ${got} quadros, esperado ${total}`); process.exitCode = 1; }
 if (jsErrors) { console.log(`ERRO: ${jsErrors} erros de JS durante o render`); process.exitCode = 1; }
 console.log(`video_master.mkv pronto em ${((Date.now() - started) / 1000).toFixed(0)}s (${got}/${total} quadros, ${FPS} fps, ${SUB} subquadros cada)`);
