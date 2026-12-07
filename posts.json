@@ -122,5 +122,16 @@
    "tiktok": "6b16380ec54b0ff2c985460d",
    "youtube": "6b16380e33eb5c4cdc722c3c"
   }
+ },
+ {
+  "reel": "cebola",
+  "tipo": "curiosidade",
+  "video": "https://warley123.github.io/seuzecurio/videos/cebola.mp4",
+  "agendado_utc": "2026-12-08T15:00:00.000Z",
+  "buffer_ids": {
+   "instagram": "6b16392d214dac02093d7374",
+   "tiktok": "6b16392e1a952c2c384ea806",
+   "youtube": "6b16392e33eb5c4cdc72926f"
+  }
  }
 ]

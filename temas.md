@@ -12,10 +12,10 @@
 - gelo: por que o gelo boia
 - raio: por que o raio vem antes do trovão
 - sono: quanto da vida a gente passa dormindo
+- cebola: por que a cebola faz chorar
 
 ## Ideias (pegue daqui, confira os fatos antes)
 - Por que a gente sente frio na barriga
-- Por que a cebola faz chorar
 - Quanto pesa uma nuvem
 - Por que o gato cai sempre de pé
 - Quantos ossos tem um bebê e um adulto
