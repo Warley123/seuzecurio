@@ -1,0 +1,25 @@
+# Quanto pesa uma nuvem (cerca de 500 toneladas, ~100 elefantes)
+name: nuvem
+duration: 21.0
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 21.0}
+
+events:
+  t_tit: 0.3
+  w_peso: 2.837
+  d_500: 5.067
+  w_ele: 6.473
+  d_cem: 7.233
+  w_nao: 8.916
+  d_gotas: 11.033
+  w_ar: 13.798
+  d_sobe: 14.333
+  w_fim: 17.042
+
+words: []
+data: {}
+numeros_ok: ["500", "100"]

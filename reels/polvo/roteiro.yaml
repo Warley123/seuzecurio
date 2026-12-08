@@ -1,0 +1,25 @@
+# Por que o polvo tem 3 corações (2 das brânquias + 1 do corpo)
+name: polvo
+duration: 21.7
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 21.7}
+
+events:
+  t_tit: 0.3
+  w_dois: 2.619
+  d_dois: 2.633
+  w_um: 6.858
+  d_terceiro: 6.917
+  w_azul: 9.575
+  d_azul: 10.317
+  w_nada: 13.252
+  x_para: 15.4
+  w_fim: 18.17
+
+words: []
+data: {}
+numeros_ok: ["3", "2", "1"]
