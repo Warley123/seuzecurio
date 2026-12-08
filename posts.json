@@ -133,5 +133,27 @@
    "tiktok": "6b16392e1a952c2c384ea806",
    "youtube": "6b16392e33eb5c4cdc72926f"
   }
+ },
+ {
+  "reel": "nuvem",
+  "tipo": "curiosidade",
+  "video": "https://warley123.github.io/seuzecurio/videos/nuvem.mp4",
+  "agendado_utc": "2026-12-08T23:00:00.000Z",
+  "buffer_ids": {
+   "instagram": "6b178b9c633bd0885bb26005",
+   "tiktok": "6b178b9dca111b1e872efcd3",
+   "youtube": "6b178b9dfefd84487b425b65"
+  }
+ },
+ {
+  "reel": "polvo",
+  "tipo": "curiosidade",
+  "video": "https://warley123.github.io/seuzecurio/videos/polvo.mp4",
+  "agendado_utc": "2026-12-09T15:00:00.000Z",
+  "buffer_ids": {
+   "instagram": "6b178b9e8f7a00e624f56e0a",
+   "tiktok": "6b178b9eca111b1e872efdb6",
+   "youtube": "6b178b9f2b7208a761489b38"
+  }
  }
 ]

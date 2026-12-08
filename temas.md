@@ -13,10 +13,11 @@
 - raio: por que o raio vem antes do trovão
 - sono: quanto da vida a gente passa dormindo
 - cebola: por que a cebola faz chorar
+- nuvem: quanto pesa uma nuvem (~500 toneladas)
+- polvo: por que o polvo tem três corações
 
 ## Ideias (pegue daqui, confira os fatos antes)
 - Por que a gente sente frio na barriga
-- Quanto pesa uma nuvem
 - Por que o gato cai sempre de pé
 - Quantos ossos tem um bebê e um adulto
 - Por que o arco-íris é curvo
@@ -25,7 +26,6 @@
 - Por que o mar tem ondas
 - Por que a gente tem impressão digital
 - Por que as folhas mudam de cor
-- Por que o polvo tem três corações
 - Qual o lugar mais fundo do mar
 - Por que a pimenta arde
 - Por que a gente soluça
