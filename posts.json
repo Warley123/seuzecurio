@@ -118,10 +118,13 @@
   "duracao_s": 65.4,
   "modo": "cinema",
   "buffer_ids": {
-   "instagram": "6b16380dc706e62d563124ae",
-   "tiktok": "6b16380ec54b0ff2c985460d",
-   "youtube": "6b16380e33eb5c4cdc722c3c"
-  }
+   "instagram": "6b18ce3494ff62185638849c",
+   "tiktok": "6b18ce356c8b830c75f51c84",
+   "youtube": "6b18ce356c8b830c75f51cb2"
+  },
+  "link": "https://warley123.github.io/seuzecurio/videos/juliane3d.mp4",
+  "formato": "3d",
+  "categoria": "relato"
  },
  {
   "reel": "cebola",
@@ -164,9 +167,12 @@
   "duracao_s": 66.2,
   "modo": "cinema",
   "buffer_ids": {
-   "instagram": "6b18b9f3ee4647a4ea4a2fe5",
-   "tiktok": "6b18b9f394ff6218562eec92",
-   "youtube": "6b18b9f46c8b830c75ec0d0f"
-  }
+   "instagram": "6b18d0269deff8d778e375a0",
+   "tiktok": "6b18d02694ff621856396f8f",
+   "youtube": "6b18d027e1411cd0877248ec"
+  },
+  "link": "https://warley123.github.io/seuzecurio/videos/mineiros3d.mp4",
+  "formato": "3d",
+  "categoria": "relato"
  }
 ]
