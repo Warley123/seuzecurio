@@ -1,0 +1,47 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  @font-face { font-family: 'Bric'; src: url('../brand/fonts/BricolageGrotesque.woff2') format('woff2'); font-weight: 200 800; }
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+  #palco { position: relative; width: 1080px; height: 1920px; }
+  canvas { position: absolute; left: 0; top: 0; }
+  .ov { position: absolute; left: 0; width: 1080px; text-align: center; font-family: 'Bric', sans-serif; pointer-events: none; }
+  #titulo { top: 150px; font-weight: 800; font-size: 92px; line-height: 0.98; color: #ffd23a; letter-spacing: -1px;
+    -webkit-text-stroke: 10px #1d1512; paint-order: stroke fill; text-shadow: 0 8px 0 rgba(0,0,0,.35); }
+  #titulo small { display: block; font-size: 46px; color: #fff; -webkit-text-stroke: 7px #1d1512; margin-top: 10px; }
+  #chip { top: 170px; }
+  #chip span { display: inline-block; background: #1d1512; color: #ffd23a; font-weight: 800; font-size: 46px; padding: 16px 34px; border-radius: 22px;
+    box-shadow: 0 6px 0 rgba(0,0,0,.3); letter-spacing: .5px; }
+  #chip b { display: inline-block; width: 52px; height: 52px; border-radius: 50%; background: #b6ff1f; color: #1d1512; margin-right: 14px; line-height: 52px; }
+  #medidor { top: 270px; }
+  #medidor .cx { display: inline-block; width: 560px; background: rgba(29,21,18,.92); border-radius: 26px; padding: 22px 30px; text-align: left; box-shadow: 0 6px 0 rgba(0,0,0,.3); }
+  #medidor .nm { color: #fff; font-weight: 800; font-size: 34px; margin-bottom: 14px; }
+  #medidor .tr { height: 30px; background: #3a302a; border-radius: 15px; overflow: hidden; }
+  #medidor .en { height: 100%; width: 0; border-radius: 15px; background: linear-gradient(90deg, #ffd23a, #b6ff1f); }
+  #grande { top: 560px; font-weight: 800; font-size: 190px; line-height: .9; color: #fff; -webkit-text-stroke: 14px #1d1512; paint-order: stroke fill; }
+  #grande small { display: block; font-size: 64px; color: #ffd23a; -webkit-text-stroke: 9px #1d1512; }
+  #palavra { top: 1230px; font-weight: 800; font-size: 96px; color: #fff; -webkit-text-stroke: 12px #1d1512; paint-order: stroke fill; }
+  #palavra.on { color: #ffd23a; }
+  #marca { top: 1352px; font-weight: 700; font-size: 26px; color: rgba(255,255,255,.75); -webkit-text-stroke: 4px rgba(0,0,0,.6); paint-order: stroke fill; }
+  #balao { position: absolute; width: auto; padding: 18px 30px; background: #fff; color: #1d1512; border-radius: 34px; font-family: 'Bric', sans-serif;
+    font-weight: 800; font-size: 44px; box-shadow: 0 6px 0 rgba(0,0,0,.25); transform-origin: 50% 100%; white-space: nowrap; }
+  #balao:after { content: ''; position: absolute; left: 40px; bottom: -22px; border: 14px solid transparent; border-top: 18px solid #fff; }
+  #segue { top: 860px; }
+  #segue .bt { display: inline-block; background: #ff3b5c; color: #fff; font-weight: 800; font-size: 58px; padding: 26px 56px; border-radius: 70px; box-shadow: 0 10px 0 rgba(0,0,0,.3); }
+  #segue .ic { margin-top: 34px; font-size: 80px; }
+  #segue .ic span { display: inline-block; width: 120px; height: 120px; line-height: 124px; border-radius: 50%; background: rgba(0,0,0,.45); margin: 0 26px; }
+</style>
+<script type="importmap">{ "imports": { "three": "./three.module.js" } }</script>
+</head><body>
+<div id="palco">
+  <div id="titulo" class="ov"></div>
+  <div id="chip" class="ov"><span></span></div>
+  <div id="medidor" class="ov"><div class="cx"><div class="nm"></div><div class="tr"><div class="en"></div></div></div></div>
+  <div id="grande" class="ov"></div>
+  <div id="balao"></div>
+  <div id="segue" class="ov"><div class="bt">+ SEGUE O SEU ZÉ</div><div class="ic"><span id="cor">❤️</span><span id="comp">📤</span></div></div>
+  <div id="palavra" class="ov"></div>
+  <div id="marca" class="ov">@seuzecurio</div>
+</div>
+<script type="module" src="cena.js"></script>
+</body></html>

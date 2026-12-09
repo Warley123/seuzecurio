@@ -8,3 +8,7 @@ voz/kokoro/
 reels/*/audio/*.png
 reels/*/audio/loudness.txt
 reels/*/audio/report.json
+**/3d/quadros/
+**/3d/prev/
+**/3d/previa.png
+**/3d/*.mp4
