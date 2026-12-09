@@ -1,8 +1,12 @@
 # Seu Zé Curió (@seuzecurio)
 
 Canal de vídeos curtos no Instagram, TikTok e YouTube Shorts (os três pelo Buffer; o mesmo vídeo
-vai para as três redes). Dois tipos de vídeo: **curiosidades** e **relatos** (histórias reais de
-sobrevivência que ensinam algo). O mascote é o **Seu Zé**: velho barbudão e gordinho,
+vai para as três redes). **Todos os vídeos agora são em 3D** (seção "Vídeo em 3D"). Categorias:
+1. **"Você sabia?"** (curiosidade): um fato que a pessoa não sabia (o sol, o gelo, o polvo). 20 a 35 s.
+2. **"Como funciona por dentro"**: o 3D abre a coisa e mostra por dentro (avião, geladeira, coração, raio). 30 a 60 s.
+3. **"E se…?"**: uma pergunta imaginária respondida com ciência ("e se a Lua sumisse?"). 25 a 45 s.
+4. **Relatos**: histórias reais de sobrevivência que ensinam algo (seção "Relatos"). 61 a 70 s.
+O dono NÃO quer "Mito ou verdade". O mascote é o **Seu Zé**: velho barbudão e gordinho,
 de chapéu surrado e suspensório (`voz/04_velho.js`). A voz é o **Kokoro `pm_santa`** (grátis, local).
 O dono do canal fala português simples. Responda a ele em texto corrido, sem jargão.
 
@@ -60,6 +64,28 @@ O dono do canal fala português simples. Responda a ele em texto corrido, sem ja
    read from its URL". Espere 45 s e tente de novo (até 10 vezes).
 7. Registre em `posts.json` (com `tipo` e os `buffer_ids`) e mova o tema para "Já feitos" em `temas.md`. Commit e push.
 
+## Vídeo em 3D (o padrão agora)
+
+Os passos 1 a 3 de "Fazer um reel novo" continuam (tema, `linhas.json`, `reel.json`, narração, `eventos.py`),
+e também `python3 tools/make_cues.py` e `python3 audio/make_audio.py` no projeto (para ter `audio/master.wav`).
+Depois, em vez dos blocos 2D:
+1. Escreva `reels/<nome>/3d/cena.js` com o motor `motor3d/` (`base.js`: mundo, câmera, textos na tela;
+   `pessoa.js`: bonecos e poses; `objetos.js`: floresta, rio, avião, poltronas, deserto, barracas, povo,
+   confete, bandeira, torre, cápsula...). Modelos: `reels/juliane3d/3d/cena.js` e `reels/mineiros/3d/cena.js`.
+   A tela é em pé e estreita: deixe a câmera longe o bastante para a pessoa caber inteira.
+2. Prévia: `node motor3d/filmar.mjs <nome> previa 1,4,8,...` (um tempo em cada tomada, mais de 20 tempos)
+   e OLHE `reels/<nome>/3d/previa.png`. **Confira antes de gravar** (o dono cobra isso): ninguém pode
+   atravessar parede, cadeira, coberta, banco, outra pessoa ou o próprio corpo (mão na barriga, cabeça na
+   parede, braço saindo da cápsula, mastro dentro de gente); nada cortado pela borda; câmera dentro de
+   objeto; texto em cima do rosto. Confira também cada pessoa, inclusive as do fundo: olhos, cílios e
+   sobrancelhas, nariz, boca, barba, cabelo, chapéu/boné/capacete, mãos com dedos, braços, barriga, pernas e pés.
+   Nada de boneco pela metade, sem perna, sem rosto ou "de palito": povo de fundo é feito com `pessoa()` completo
+   (veja `multidao()` em `reels/mineiros/3d/cena.js`; NÃO use `O.povo`). Recorte e amplie os quadros
+   (`ffmpeg -i prev/N.png -vf crop=...`) para ver de perto. Corrija e repita até ficar limpo.
+3. Grave: `LIMPA=1 node motor3d/filmar.mjs <nome> video` (uns 15 a 25 min) e confira alguns quadros do MP4.
+4. `cp reels/<nome>/3d/<nome>.mp4 docs/videos/<nome>.mp4` e siga do passo 5 de "Fazer um reel novo".
+Para trocar um post agendado: `python3 publicar/buffer.py apagar ID ...` (os ids de `agendados`) e poste o novo.
+
 ## Relatos
 
 Uma história real de sobrevivência (ou de desastre) contada pelo Seu Zé, ensinando no caminho
@@ -85,7 +111,8 @@ por que a pessoa viveu: o que protegeu, o que ela fez certo, o que deu errado co
 
 Horários dos posts: **12h e 20h de Brasília** (15:00Z e 23:00Z), 2 por dia, nas três redes.
 Mistura: o post das **20h de segunda, quarta e sexta** (horário de Brasília) é um **relato**;
-todos os outros são curiosidades.
+os outros revezam, nesta ordem, entre "Você sabia?", "Como funciona por dentro" e "E se…?" (veja o
+campo `categoria` do último post em `posts.json` e use a próxima). Tudo em 3D.
 1. Prepare a máquina (seção abaixo).
 2. `python3 publicar/buffer.py agendados`: conte só os de `"rede": "instagram"`. Se já houver 4 ou mais agendados, não crie nada,
    só avise. Senão, faça reels novos até ter 4 agendados, preenchendo os horários livres
