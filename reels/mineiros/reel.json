@@ -1,0 +1,32 @@
+{
+ "titulo": "Relato: os 33 mineiros da mina San José, Atacama (Chile), 5 de agosto a 13 de outubro de 2010",
+ "duracao_min": 61.5,
+ "musica": [["suspense", "inicio"], ["aventura", "w_l3"], ["festa", "w_fenix"]],
+ "eventos": [
+  ["d_vivos", "vivos"],
+  ["w_chile", "#2"],
+  ["x_desabou", "desabou"],
+  ["w_abrigo", "#3"],
+  ["t_escuro", "escuro"],
+  ["w_l1", "#4"],
+  ["d_calmo", "calmo"],
+  ["w_voto", "#5"],
+  ["d_voto", "voto"],
+  ["w_l2", "#6"],
+  ["d_comida", "comida"],
+  ["w_familias", "#7"],
+  ["t_barracas", "barracas"],
+  ["w_broca", "#8"],
+  ["x_ninguem", "ninguém"],
+  ["w_bilhete", "#9"],
+  ["d_bilhete", "bilhete"],
+  ["w_l3", "#10"],
+  ["d_esperanca", "esperança"],
+  ["w_fenix", "#11"],
+  ["d_fenix", "Fênix"],
+  ["w_festa", "#12"],
+  ["d_festa", "comemorou"],
+  ["w_fim", "#13"]
+ ],
+ "numeros_ok": ["2010", "33", "700", "17", "69", "1", "2", "3"]
+}

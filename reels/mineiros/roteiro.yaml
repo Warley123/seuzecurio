@@ -1,0 +1,40 @@
+# Relato: os 33 mineiros da mina San José, Atacama (Chile), 5 de agosto a 13 de outubro de 2010
+name: mineiros
+duration: 66.2
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 66.2}
+
+events:
+  t_tit: 0.3
+  d_vivos: 6.533
+  w_chile: 7.286
+  x_desabou: 10.85
+  w_abrigo: 12.486
+  t_escuro: 15.65
+  w_l1: 16.362
+  d_calmo: 17.567
+  w_voto: 21.268
+  d_voto: 22.7
+  w_l2: 24.603
+  d_comida: 26.233
+  w_familias: 29.601
+  t_barracas: 31.45
+  w_broca: 34.347
+  x_ninguem: 35.933
+  w_bilhete: 38.444
+  d_bilhete: 40.883
+  w_l3: 44.278
+  d_esperanca: 45.85
+  w_fenix: 49.247
+  d_fenix: 52.867
+  w_festa: 54.858
+  d_festa: 58.05
+  w_fim: 58.882
+
+words: []
+data: {}
+numeros_ok: ["2010", "33", "700", "17", "69", "1", "2", "3"]
