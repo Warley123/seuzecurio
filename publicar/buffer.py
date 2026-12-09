@@ -8,6 +8,7 @@ Uso:
   python3 publicar/buffer.py canais
   python3 publicar/buffer.py postar URL_DO_VIDEO legenda.txt [--quando 2026-12-04T21:30:00Z | --agora | --fila]
         [--redes instagram,tiktok,youtube]   (padrão: as três; imprime o id do post de cada rede)
+        [--capa-ms 100]   (use 100 quando a capa estiver no começo do vídeo: publicar/capa_no_video.py)
   python3 publicar/buffer.py agendados
   python3 publicar/buffer.py metricas
   python3 publicar/buffer.py apagar ID [ID ...]   (apaga posts agendados, para trocar o vídeo)
@@ -72,7 +73,7 @@ def metadados(rede, legenda):
     raise SystemExit("rede desconhecida: " + rede)
 
 
-def postar_rede(rede, video, legenda, quando=None, agora=False, capa_ms=1400):
+def postar_rede(rede, video, legenda, quando=None, agora=False, capa_ms=1400, capa=None):
     mode = "shareNow" if agora else ("customScheduled" if quando else "addToQueue")
     texto = texto_tiktok(legenda) if rede == "tiktok" else legenda
     inp = {
@@ -94,10 +95,10 @@ def postar_rede(rede, video, legenda, quando=None, agora=False, capa_ms=1400):
     return res["post"]
 
 
-def postar(video, legenda, quando=None, agora=False, capa_ms=1400, redes=("instagram", "tiktok", "youtube")):
+def postar(video, legenda, quando=None, agora=False, capa_ms=1400, redes=("instagram", "tiktok", "youtube"), capa=None):
     ids = {}
     for rede in redes:
-        post = postar_rede(rede, video, legenda, quando, agora, capa_ms)
+        post = postar_rede(rede, video, legenda, quando, agora, capa_ms, capa)
         ids[rede] = post["id"]
         print(rede, json.dumps(post, ensure_ascii=False), flush=True)
     print(json.dumps({"buffer_ids": ids}, ensure_ascii=False))
