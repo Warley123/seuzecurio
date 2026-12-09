@@ -57,7 +57,7 @@ O dono do canal fala português simples. Responda a ele em texto corrido, sem ja
 5. `cp reels/<nome>/out/duelo-<nome>.mp4 docs/videos/<nome>.mp4`, escreva `legendas/<nome>.txt`
    (pergunta-gancho, uma linha de contexto, "Segue @seuzecurio, curte e manda pra quem...", 5 hashtags em português),
    commit e push na `main`.
-6. Agende: `python3 publicar/buffer.py postar https://warley123.github.io/seuzecurio/videos/<nome>.mp4 legendas/<nome>.txt --quando <ISO UTC>`.
+6. Agende: `python3 publicar/buffer.py postar https://warley123.github.io/seuzecurio/videos/<nome>.mp4 legendas/<nome>.txt --quando <ISO UTC> --capa-ms 100`.
    Isso cria um post em cada rede (Instagram, TikTok, YouTube) e imprime `{"buffer_ids": {...}}`.
    Se uma rede falhar e as outras não, repita só a que falhou com `--redes <rede>`.
    Logo depois do push o GitHub Pages ainda não publicou: o Buffer responde "Video could not be
@@ -83,7 +83,14 @@ Depois, em vez dos blocos 2D:
    (veja `multidao()` em `reels/mineiros/3d/cena.js`; NÃO use `O.povo`). Recorte e amplie os quadros
    (`ffmpeg -i prev/N.png -vf crop=...`) para ver de perto. Corrija e repita até ficar limpo.
 3. Grave: `LIMPA=1 node motor3d/filmar.mjs <nome> video` (uns 15 a 25 min) e confira alguns quadros do MP4.
-4. `cp reels/<nome>/3d/<nome>.mp4 docs/videos/<nome>.mp4` e siga do passo 5 de "Fazer um reel novo".
+4. **Capa chamativa** (todo vídeo tem): pegue um quadro limpo da cena mais forte
+   (`node motor3d/filmar.mjs <nome> quadro <t> fundo.png`), faça a capa com
+   `node publicar/capa.mjs fundo.png capa.jpg "SELO" "TÍTULO|*NÚMERO*" "frase curta"` (selo "HISTÓRIA REAL" nos
+   relatos, "VOCÊ SABIA?", "POR DENTRO" ou "E SE...?" nos outros; título de 2 a 4 palavras, número em destaque),
+   OLHE a capa, e ponha ela no começo do vídeo: `python3 publicar/capa_no_video.py reels/<nome>/3d/<nome>.mp4 capa.jpg docs/videos/<nome>.mp4`.
+   O Buffer não aceita imagem de capa separada; por isso a capa vai nos primeiros 0,3 s e no postar use `--capa-ms 100`.
+   Guarde a capa em `docs/capas/<nome>.jpg`. Depois siga do passo 5 de "Fazer um reel novo".
+   O YouTube aceita só 3 posts agendados por dia no Buffer: ao trocar um post, apague o velho antes.
 Para trocar um post agendado: `python3 publicar/buffer.py apagar ID ...` (os ids de `agendados`) e poste o novo.
 
 ## Relatos

@@ -113,18 +113,19 @@
  {
   "reel": "juliane",
   "tipo": "relato",
-  "video": "https://warley123.github.io/seuzecurio/videos/juliane.mp4",
+  "video": "https://warley123.github.io/seuzecurio/videos/juliane3d-capa.mp4",
   "agendado_utc": "2026-12-09T23:00:00.000Z",
   "duracao_s": 65.4,
   "modo": "cinema",
   "buffer_ids": {
-   "instagram": "6b18ce3494ff62185638849c",
-   "tiktok": "6b18ce356c8b830c75f51c84",
-   "youtube": "6b18ce356c8b830c75f51cb2"
+   "instagram": "6b18d68fee4647a4ea57f5d5",
+   "tiktok": "6b18d6906c8b830c75f98538",
+   "youtube": "6b18d69f03621d507167d835"
   },
-  "link": "https://warley123.github.io/seuzecurio/videos/juliane3d.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/juliane3d-capa.mp4",
   "formato": "3d",
-  "categoria": "relato"
+  "categoria": "relato",
+  "capa": true
  },
  {
   "reel": "cebola",
@@ -151,28 +152,32 @@
  {
   "reel": "polvo",
   "tipo": "curiosidade",
-  "video": "https://warley123.github.io/seuzecurio/videos/polvo.mp4",
+  "video": "https://warley123.github.io/seuzecurio/videos/polvo-capa.mp4",
   "agendado_utc": "2026-12-09T15:00:00.000Z",
   "buffer_ids": {
-   "instagram": "6b178b9e8f7a00e624f56e0a",
-   "tiktok": "6b178b9eca111b1e872efdb6",
-   "youtube": "6b178b9f2b7208a761489b38"
-  }
+   "instagram": "6b18d68dee4647a4ea57f53a",
+   "tiktok": "6b18d68e94ff6218563cc9e7",
+   "youtube": "6b18d68e03621d507167cd85"
+  },
+  "link": "https://warley123.github.io/seuzecurio/videos/polvo-capa.mp4",
+  "capa": true,
+  "categoria": "voce_sabia"
  },
  {
   "reel": "mineiros",
   "tipo": "relato",
-  "video": "https://warley123.github.io/seuzecurio/videos/mineiros.mp4",
+  "video": "https://warley123.github.io/seuzecurio/videos/mineiros3d-capa.mp4",
   "agendado_utc": "2026-12-11T23:00:00.000Z",
   "duracao_s": 66.2,
   "modo": "cinema",
   "buffer_ids": {
-   "instagram": "6b18d0269deff8d778e375a0",
-   "tiktok": "6b18d02694ff621856396f8f",
-   "youtube": "6b18d027e1411cd0877248ec"
+   "instagram": "6b18d691ee4647a4ea57f678",
+   "tiktok": "6b18d69294ff6218563ccad0",
+   "youtube": "6b18d69203621d507167ce2f"
   },
-  "link": "https://warley123.github.io/seuzecurio/videos/mineiros3d.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/mineiros3d-capa.mp4",
   "formato": "3d",
-  "categoria": "relato"
+  "categoria": "relato",
+  "capa": true
  }
 ]
