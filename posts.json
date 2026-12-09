@@ -155,5 +155,18 @@
    "tiktok": "6b178b9eca111b1e872efdb6",
    "youtube": "6b178b9f2b7208a761489b38"
   }
+ },
+ {
+  "reel": "mineiros",
+  "tipo": "relato",
+  "video": "https://warley123.github.io/seuzecurio/videos/mineiros.mp4",
+  "agendado_utc": "2026-12-11T23:00:00.000Z",
+  "duracao_s": 66.2,
+  "modo": "cinema",
+  "buffer_ids": {
+   "instagram": "6b18b9f3ee4647a4ea4a2fe5",
+   "tiktok": "6b18b9f394ff6218562eec92",
+   "youtube": "6b18b9f46c8b830c75ec0d0f"
+  }
  }
 ]
