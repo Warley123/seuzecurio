@@ -14,7 +14,7 @@ for (const l of bloco.split('\n')) { const m = l.match(/^\s+(\w+):\s*([\d.]+)/);
 const fala = JSON.parse(fs.readFileSync(path.join(pasta, 'audio/fala.json'), 'utf8'));
 fs.writeFileSync(path.join(pasta, '3d/dados.json'), JSON.stringify({ ev, dur, fps: fala.fps, open: fala.open, words: fala.words }));
 const tipos = { '.js': 'text/javascript', '.mjs': 'text/javascript', '.html': 'text/html', '.json': 'application/json', '.woff2': 'font/woff2', '.png': 'image/png', '.jpg': 'image/jpeg' };
-const PORTA = 8767;
+const PORTA = Number(process.env.PORTA || 8767);
 const srv = http.createServer((q, s) => { const f = path.join(repo, decodeURIComponent(q.url.split('?')[0]));
   if (!f.startsWith(repo) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { s.statusCode = 404; return s.end(); }
   s.setHeader('Content-Type', tipos[path.extname(f)] || 'application/octet-stream'); s.end(fs.readFileSync(f)); }).listen(PORTA);

@@ -50,20 +50,20 @@ const cacos = []; for (let i = 0; i < 26; i++) cacos.push(add(RB(0.3 + hash(i) *
 // queda (bem longe do avião, em x = 80)
 const QX = 80, queda = grupo(CE.s, [QX, 0, 0]);
 const fil = O.poltronas(queda, 3, { cor: '#3f6aa8' });
-const nvQ = []; for (let i = 0; i < 34; i++) { const an = hash(i + 200) * 6.3, d = 5 + hash(i + 300) * 22; nvQ.push([QX + Math.cos(an) * d, -4 - hash(i + 400) * 46, Math.sin(an) * d, 3 + hash(i + 5) * 4]); }
+const nvQ = []; for (let i = 0; i < 34; i++) { const an = hash(i + 200) * 6.3, d = 10 + hash(i + 300) * 20; nvQ.push([QX + Math.cos(an) * d, -4 - hash(i + 400) * 46, Math.sin(an) * d, 3 + hash(i + 5) * 4]); }
 const nuvQ = O.nuvens(CE.s, nvQ, { cor: '#dfe6ee', emis: 0.12 });
 
 // ── mundo 3: cabine do avião ─────────────────────────────────────────────
 const CA = mundo({ ceu: '#151a22', hemi: ['#fff6e6', '#5a5040', 0.9], sol: ['#dfefff', 1.4, [6, 3, 2]], sombra: 4 });
 const luzCab = new T.PointLight('#ffe7c4', 6, 9, 1.5); luzCab.position.set(0, 2.4, 1.2); CA.s.add(luzCab);
-add(new T.CylinderGeometry(1.75, 1.75, 14, 40, 1, true), M('#e8e2d4', { side: T.BackSide, roughness: 0.9 }), [0, 1.2, -3], [1, 1, 1], [Math.PI / 2, 0, 0], CA.s).castShadow = false;
-add(new T.PlaneGeometry(3.4, 14), M('#5a4a3e'), [0, 0.01, -3], [1, 1, 1], [-Math.PI / 2, 0, 0], CA.s);
+add(new T.CylinderGeometry(2.15, 2.15, 14, 40, 1, true), M('#e8e2d4', { side: T.BackSide, roughness: 0.9 }), [0, 1.2, -3], [1, 1, 1], [Math.PI / 2, 0, 0], CA.s).castShadow = false;
+add(new T.PlaneGeometry(4.2, 14), M('#5a4a3e'), [0, 0.01, -3], [1, 1, 1], [-Math.PI / 2, 0, 0], CA.s);
 add(new T.PlaneGeometry(0.8, 14), M('#8a2a2a', { roughness: 1 }), [-0.0, 0.015, -3], [1, 1, 1], [-Math.PI / 2, 0, 0], CA.s);
 const janelas = []; for (let z = -8; z <= 3; z += 1.05) for (const sx of [-1, 1]) {
-  const j = add(RB(0.06, 0.42, 0.3, 0.1), new T.MeshBasicMaterial({ color: '#9cd0ff' }), [1.58 * sx, 1.45, z], [1, 1, 1], [0, 0, 0.15 * sx], CA.s); j.castShadow = false; janelas.push(j); }
-const filas = []; for (const z of [0, -1.15, -2.3, -3.45, -4.6]) { const f = O.poltronas(CA.s, 3, { cor: '#3f6aa8', cinto: z === 0 }); f.g.position.set(0.55, 0, z); filas.push(f); }
-for (const z of [0, -1.15, -2.3, -3.45, -4.6]) { const f = O.poltronas(CA.s, 2, { cor: '#3f6aa8', cinto: false }); f.g.position.set(-1.0, 0, z); }
-const passag = [[0.55 - 0.95, -1.15, '#a85a3a'], [0.55 + 0.95, -2.3, '#3a6a5a'], [-1.0 + 0.47, -2.3, '#6a5aa8'], [-1.47, -1.15, '#c0a040'], [0.55, -3.45, '#7a7a7a']].map(([x, z, c], i) => {
+  const j = add(RB(0.06, 0.42, 0.3, 0.1), new T.MeshBasicMaterial({ color: '#9cd0ff' }), [2.1 * sx, 1.45, z], [1, 1, 1], [0, 0, 0.12 * sx], CA.s); j.castShadow = false; janelas.push(j); }
+const filas = []; for (const z of [0, -1.15, -2.3, -3.45, -4.6]) { const f = O.poltronas(CA.s, 3, { cor: '#3f6aa8', cinto: z === 0 }); f.g.position.set(0.45, 0, z); filas.push(f); }
+for (const z of [0, -1.15, -2.3, -3.45, -4.6]) { const f = O.poltronas(CA.s, 2, { cor: '#3f6aa8', cinto: false }); f.g.position.set(-1.25, 0, z); }
+const passag = [[0.45 - 0.95, -1.15, '#a85a3a'], [0.45 + 0.95, -2.3, '#3a6a5a'], [-1.25 + 0.47, -2.3, '#6a5aa8'], [-1.72, -1.15, '#c0a040'], [0.45, -3.45, '#7a7a7a']].map(([x, z, c], i) => {
   const p = pessoa(CA.s, { camisa: c, pele: ['#e8b48e', '#c08a64', '#f0c4a0'][i % 3], cabelo: { estilo: i % 2 ? 'curto' : 'coque', cor: ['#3a2a1a', '#6a4a2a', '#1a1410'][i % 3] }, barriga: 0.3 });
   p.raiz.position.set(x, -0.27, z + 0.02); p.pose(POSES.sentado()); return p; });
 
@@ -127,7 +127,7 @@ function quadro(t) {
     const olhaJan = 1 - tem;
     jul.pose(mix({ ...POSES.sentado(), oL: [-0.2, -0.5], oR: [0.25, -0.6], cab: [0.05, 0.75 * olhaJan + 0.1 * Math.sin(t * 2), 0.05] }, POSES.sentado_medo(t), tem));
     jul.rosto(t, { medo: tem, semente: 1 });
-    mae.pose(mix({ ...POSES.sentado(), cab: [0.05, 0.35 + 0.1 * Math.sin(t * 1.3), -0.05] }, { ...POSES.sentado_medo(t), oR: [0.6, -0.7], cR: -0.9, cab: [0.1, 0.5, 0] }, tem));
+    mae.pose(mix({ ...POSES.sentado(), cab: [0.05, 0.35 + 0.1 * Math.sin(t * 1.3), -0.05] }, { ...POSES.sentado_medo(t + 0.5), cab: [0.1, 0.5, 0] }, tem));
     mae.rosto(t, { boca: tem ? 0 : 0.25 * Math.max(0, Math.sin(t * 9)), medo: tem * 0.7, semente: 2 });
     passag.forEach((p, i) => { p.rosto(t, { semente: i + 3, medo: tem }); p.pose(tem ? POSES.sentado_medo(t + i) : POSES.sentado()); });
     const flash = Math.max(0, 1 - Math.abs(t - (E.w_raio + 0.7)) * 6) + Math.max(0, 1 - Math.abs(t - (E.w_raio + 1.15)) * 8);
@@ -163,7 +163,7 @@ function quadro(t) {
     CE.sol.target.position.set(QX, y, 0); CE.sol.position.set(QX + 10, y + 20, 12);
     queda.position.set(QX, y, 0); fil.g.position.set(0, -0.7, 0); queda.rotation.set(0.35 * Math.sin(t * 1.7), (t - E.w_queda) * 4.5, 0.3 * Math.sin(t * 1.3));
     poe(jul.raiz, fil.g); vis(jul.raiz, true); jul.raiz.position.set(fil.lugares[2], -0.24, 0.02); jul.raiz.rotation.set(0, 0, 0);
-    jul.pose(mix(POSES.sentado(), { ...POSES.queda(t), cxL: -1.55, cxR: -1.55, jL: 1.4, jR: 1.4 }, 0.75)); jul.rosto(t, { medo: 1 - seg(t, 19.3, 19.8), fecha: seg(t, 19.3, 19.8) });
+    jul.pose({ ...POSES.sentado(), oL: [-0.35, -1.3 + 0.35 * Math.sin(t * 9)], oR: [0.35, -1.3 + 0.35 * Math.sin(t * 9 + 2)], cL: -0.5, cR: -0.5, jL: 1.25 + 0.15 * Math.sin(t * 8), cab: [-0.25, 0, 0] }); jul.rosto(t, { medo: 1 - seg(t, 19.3, 19.8), fecha: seg(t, 19.3, 19.8) });
     const a = (t - E.w_queda) * 0.6;
     return { mundo: CE.s, cam: [QX + Math.cos(a) * 4.2, y + 1.3 - 1.4 * Math.sin(t * 0.8), Math.sin(a) * 4.2 + 1.5], olha: [QX, y + 0.4, 0], fov: 44 };
   }
@@ -183,7 +183,7 @@ function quadro(t) {
     poe(jul.raiz, SE.s); vis(jul.raiz, true); vis(mae.raiz, false);
     const tsent = E.x_clav + 1.5;
     if (t < tsent) {
-      jul.raiz.position.set(0.3, 0.22, 0.4); jul.raiz.rotation.set(-Math.PI / 2, 0, 0.1);
+      jul.raiz.position.set(0.3, 0.3, 0.4); jul.raiz.rotation.set(-Math.PI / 2, 0, 0.1);
       jul.pose({ ...POSES.deitado(), cab: [-0.15, 0.4 * seg(t, E.w_acorda + 1.2, E.w_acorda + 2.2) * Math.sin(t * 1.5), 0], oL: [-0.5, 0.1], cL: -0.6 });
       jul.rosto(t, { fecha: 1 - seg(t, E.w_acorda + 0.9, E.w_acorda + 1.3), semente: 1, respira: 2 });
       const k = io(seg(t, E.w_acorda, tsent));
@@ -200,7 +200,7 @@ function quadro(t) {
     vis(ze.raiz, false); vis(maquete.g, false); vis(rib.mesh, true); vis(rib.margem, true); rib.mesh.geometry.setDrawRange(0, Infinity); rib.margem.geometry.setDrawRange(0, Infinity); rib.corre(t, 0.4);
     for (const [x, px] of [[pai, 0.9], [mae, -1.0], [menina, -0.1]]) { poe(x.raiz, CL.s); vis(x.raiz, true); x.raiz.position.set(px, 0, 0.6); }
     pai.raiz.rotation.set(0, -0.5, 0); mae.raiz.rotation.set(0, 0.35, 0); menina.raiz.rotation.set(0, 0.2, 0);
-    pai.pose(t > E.d_pais - 1.4 ? { ...POSES.aponta(t), oR: [0.3, -1.4], cab: [0, -0.3, 0] } : POSES.falando(t)); pai.rosto(t, { boca: fala(t), semente: 4 });
+    pai.pose(t > E.d_pais - 1.4 ? { ...POSES.aponta(t), oR: [0.25, -2.5], cR: -0.1, cab: [-0.15, -0.3, 0] } : POSES.falando(t)); pai.rosto(t, { boca: fala(t), semente: 4 });
     mae.pose({ ...POSES.parado(t, 1), oR: [0.5, -0.4], cR: -0.6 }); mae.rosto(t, { semente: 2 });
     menina.pose({ ...POSES.parado(t, 2), cab: [-0.15, -0.35, 0] }); menina.rosto(t, { semente: 5 });
     const k = io(seg(t, E.w_pais, E.w_l2));
@@ -232,7 +232,7 @@ function quadro(t) {
   if (t < E.w_abrigo) {
     vis(jul.raiz, false); balaMao.visible = false; vis(rib.mesh, false); vis(rib.margem, false); vis(casa.g, false); genteCasa.forEach((g) => vis(g.raiz, false));
     const p = seg(t, E.w_l3, E.w_abrigo), x = lerp(-2.6, 2.2, p);
-    zeFala(t, CL.s, x, 0.3, Math.PI / 2 - 0.5, { ...POSES.andando(t, 0, 0.8), cab: [0.03, -0.6, 0] });
+    zeFala(t, CL.s, x, 0.3, Math.PI / 2 - 0.5, { ...POSES.andando(t, 0, 0.8), oL: [-0.55, 0.4 * Math.sin(t * 5.2)], oR: [0.55, -0.4 * Math.sin(t * 5.2)], cL: -0.35, cR: -0.35, cab: [0.03, -0.6, 0] });
     pegadas.forEach((m, i) => { const px = -3.2 + i * 0.36; vis(m, px < x - 0.4); m.position.set(px, 0.012, 0.3 + (i % 2 ? 0.14 : -0.14)); });
     return { mundo: CL.s, cam: [x * 0.7, 1.75, 6.2], olha: [x * 0.85, 1.4, 0], fov: 36 };
   }
@@ -262,11 +262,11 @@ function quadro(t) {
     // na canoa, rio abaixo
     const p = seg(t, tv, E.w_fim), cz = HZ - 3 - p * 9;
     can.position.set(-1.5, -0.12, cz); can.rotation.set(0, Math.PI, 0.03 * Math.sin(t * 2));
-    mad1.raiz.position.set(0, -0.55, -1.2); mad2.raiz.position.set(0, -0.55, 1.2); mad1.raiz.rotation.set(0, 0, 0); mad2.raiz.rotation.set(0, 0, 0);
-    poe(jul.raiz, can); jul.raiz.position.set(0, -0.5, 0.05); jul.raiz.rotation.set(0, 0, 0); jul.pose({ ...POSES.sentado(), oL: [-0.3, -0.7], oR: [0.3, -0.7], cL: -1.4, cR: -1.4 });
+    mad1.raiz.position.set(0, -0.55, -1.25); mad2.raiz.position.set(0, -0.55, 1.6); mad1.raiz.rotation.set(0, 0, 0); mad2.raiz.rotation.set(0, 0, 0);
+    poe(jul.raiz, can); jul.raiz.position.set(0, -0.5, -0.1); jul.raiz.rotation.set(0, 0, 0); jul.pose({ ...POSES.sentado(), oL: [-0.3, -0.7], oR: [0.3, -0.7], cL: -1.4, cR: -1.4 });
     jul.rosto(t, { semente: 1, fecha: 0.25 });
     mad1.pose(POSES.remando(t)); mad2.pose(POSES.remando(t + 0.3)); mad1.rosto(t, { semente: 6 }); mad2.rosto(t, { semente: 7 });
-    remos.forEach((r, i) => { r.position.set(0.55, 0.6, i ? 1.2 : -1.2); r.rotation.set(0.6 * Math.sin(t * 4 + i * 0.3) - 0.3, 0, 0.5); });
+    remos.forEach((r, i) => { r.position.set(0.55, 0.6, i ? 1.6 : -1.25); r.rotation.set(0.6 * Math.sin(t * 4 + i * 0.3) - 0.3, 0, 0.5); });
     return { mundo: RI.s, cam: [3.2, 2.0, cz - 5.5], olha: [-1.5, 0.7, cz], fov: 40 };
   }
   // 12) FECHO: Seu Zé acenando, segue o canal

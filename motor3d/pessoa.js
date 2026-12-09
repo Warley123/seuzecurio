@@ -1,5 +1,5 @@
 // Bonecos articulados. const p = pessoa(par, opcoes); p.raiz (posição/rotação), p.pose(objeto), p.rosto(t, { fecha, boca }).
-// opcoes: { ze: true } faz o Seu Zé. Outros: { pele, camisa, calca, sapato, vestido, barriga 0..1, escala,
+// opcoes: { ze: true } faz o Seu Zé. Outros: { pele, camisa, calca, sapato, vestido, barriga 0..1, escala, capacete: cor, manga: 'curta',
 //   cabelo: { estilo: 'longo'|'coque'|'curto'|'careca'|'rabo', cor }, barba, bigode, chapeu: cor, bone: cor, gorro }
 // Juntas da pose (radianos): oL/oR: [abre, frente] dos ombros, cL/cR cotovelos, pL/pR giro do punho, cxL/cxR coxas,
 //   jL/jR joelhos, tr inclina o tronco, cab: [x, y, z] da cabeça. POSES tem as prontas (algumas recebem t).
@@ -51,7 +51,7 @@ export function pessoa(par, o = {}) {
   }
   const tronco = grupo(quadril); J.tronco = tronco;
   if (o.vestido) { // saia rodada
-    add(new T.CylinderGeometry(BA * 0.8, BA * 1.45, 0.55, 32, 1, true), M(o.vestido, { side: T.DoubleSide }), [0, -0.1, 0], [1, 1, BC / BA + 0.25], [0, 0, 0], tronco);
+    add(new T.CylinderGeometry(BA * 0.85, BA * 1.3, 0.4, 32, 1, true), M(o.vestido, { side: T.DoubleSide }), [0, -0.01, 0], [1, 1, BC / BA + 0.25], [0, 0, 0], tronco);
   } else {
     add(new T.CylinderGeometry(BA * 0.78, BA * 0.7, 0.3, 32), CALCA, [0, 0.05, 0], [1, 1, BC / BA * 1.4], [0, 0, 0], tronco);
     add(new T.CylinderGeometry(BA * 0.8, BA * 0.8, 0.07, 32), M('#5a3a22'), [0, 0.2, 0], [1, 1, BC / BA * 1.4], [0, 0, 0], tronco);
@@ -129,6 +129,11 @@ export function pessoa(par, o = {}) {
     add(new T.CylinderGeometry(0.34, 0.41, 0.36, 40), M(c), [0, 0.23, 0], [1, 1, 1], [0, 0, 0], chapeu);
     add(new T.CylinderGeometry(0.415, 0.415, 0.09, 40), M('#3a5a2a'), [0, 0.1, 0], [1, 1, 1], [0, 0, 0], chapeu);
     if (ze) add(new T.BoxGeometry(0.16, 0.13, 0.02), M('#b08a50'), [0.2, 0.25, 0.33], [1, 1, 1], [0.15, 0.5, 0.2], chapeu); }
+  if (o.capacete) { const c = grupo(cab, [0, RH * 0.62, -RH * 0.08]); c.rotation.x = -0.2;
+    add(new T.SphereGeometry(RH * 1.1, 32, 16, 0, Math.PI * 2, 0, Math.PI / 2), M(o.capacete, { roughness: 0.35 }), [0, 0, 0], [1, 0.95, 1.05], [0, 0, 0], c);
+    add(new T.CylinderGeometry(RH * 1.22, RH * 1.24, RH * 0.06, 40), M(o.capacete, { roughness: 0.35 }), [0, 0, RH * 0.05], [1, 1, 1.08], [0, 0, 0], c);
+    add(new T.CylinderGeometry(RH * 0.16, RH * 0.16, RH * 0.14, 20), M('#3a3a3a'), [0, RH * 0.55, RH * 0.98], [1, 1, 1], [Math.PI / 2 - 0.5, 0, 0], c);
+    add(new T.CircleGeometry(RH * 0.12, 20), new T.MeshBasicMaterial({ color: '#fff6c0' }), [0, RH * 0.6, RH * 1.07], [1, 1, 1], [-0.5, 0, 0], c); }
   if (o.bone) { const b = grupo(cab, [0, RH * 0.55, 0]); add(SPH(RH * 1.04, 32, 16, 0, Math.PI * 2, 0, Math.PI / 2), M(o.bone), [0, 0, 0], [1, 0.8, 1], [0, 0, 0], b);
     add(new T.CylinderGeometry(RH * 0.7, RH * 0.7, 0.03, 32, 1, false, -Math.PI / 2, Math.PI), M(o.bone), [0, 0, RH * 0.45], [1, 1, 1], [0, 0, 0], b); }
 

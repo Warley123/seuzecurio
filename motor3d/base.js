@@ -56,7 +56,7 @@ const surge = (el, t, a, b, tipo = 'pop') => {
   return p;
 };
 const palavras = D.words.map((w) => ({ ...w, txt: w.w.replace(/[.,:!?…]+$/g, '').replace(/^[¿¡]/, '') }));
-const DESTAQUE = /\d|mil|um$|dois|três|onze|nono|dezessete|noventa|sozinha|raio|cinto|hélice|água|rio|abaixo|canoa|selva|segue|curte|lição/i;
+let DESTAQUE = /\d|mil|um$|dois|três|onze|nono|dezessete|noventa|sozinha|raio|cinto|hélice|água|rio|abaixo|canoa|selva|segue|curte|lição/i;
 function textos(t, X) {
   const tit = X.titulo; $('titulo').innerHTML = tit ? tit[2] : ''; if (tit) surge($('titulo'), t, tit[0], tit[1]);
   let ch = null; for (const c of X.chips || []) if (t >= c[0] && t < c[1]) ch = c;
@@ -91,7 +91,8 @@ function textos(t, X) {
 // boca do narrador (0 a 1) no tempo t
 export const fala = (t) => Math.max(0, Math.min(1, D.open[Math.floor(t * D.fps)] || 0));
 
-export async function roda({ quadro, textos: X }) {
+export async function roda({ quadro, textos: X, destaque }) {
+  if (destaque) DESTAQUE = destaque;
   window.render = (t) => {
     const q = quadro(t);
     cam.fov = q.fov || 36; cam.updateProjectionMatrix(); cam.position.set(...q.cam); cam.lookAt(...q.olha);

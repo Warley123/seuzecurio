@@ -190,3 +190,94 @@ export function bala(par, p, cor = '#e83a5a') { const g = grupo(par, p);
   add(SPH(0.12, 16, 12), M(cor, { roughness: 0.3 }), [0, 0, 0], [1.4, 1, 1], [0, 0, 0], g);
   for (const sx of [-1, 1]) add(new T.ConeGeometry(0.09, 0.14, 8), M(cor, { roughness: 0.3 }), [0.22 * sx, 0, 0], [1, 1, 1], [0, 0, (Math.PI / 2) * sx], g);
   return g; }
+
+// ── deserto, mina e festa ────────────────────────────────────────────────
+// morros de deserto ao fundo. lista: [[x, z, raio, altura, cor]]
+export function morros(par, lista) { const g = grupo(par);
+  for (const [x, z, rr, h, c] of lista) add(SPH(1, 32, 16), M(c || '#c98a52', { roughness: 1 }), [x, 0, z], [rr, h, rr * 0.8], [0, 0, 0], g).castShadow = false;
+  return g; }
+// chão de areia
+export function areia(par, { tam = 120, cor = '#d9a86a' } = {}) {
+  const tx = texCanvas(512, 512, (c, w, h) => { c.fillStyle = cor; c.fillRect(0, 0, w, h); const a = ALEA(17);
+    for (let i = 0; i < 2500; i++) { c.fillStyle = ['#c99858', '#e3b87c', '#b88a50', '#d0a066'][Math.floor(a() * 4)]; c.fillRect(a() * w, a() * h, 2 + a() * 4, 2 + a() * 3); }
+    for (let i = 0; i < 60; i++) { c.fillStyle = '#9a7a5a'; c.beginPath(); c.arc(a() * w, a() * h, 2 + a() * 5, 0, 7); c.fill(); } });
+  tx.wrapS = tx.wrapT = T.RepeatWrapping; tx.repeat.set(16, 16);
+  const m = add(new T.CircleGeometry(tam, 64), M('#ffffff', { map: tx, roughness: 1 }), [0, 0, 0], [1, 1, 1], [-Math.PI / 2, 0, 0], par); m.castShadow = false; return m; }
+// boca da mina: arco escuro com vigas de madeira, dentro de um morro
+export function bocaMina(par, p = [0, 0, 0], s = 1) {
+  const g = grupo(par, p); g.scale.setScalar(s);
+  add(SPH(1, 40, 20), M('#b07a48', { roughness: 1 }), [0, 0, -3.6], [5, 3.6, 3.2], [0, 0, 0], g);
+  add(new T.CircleGeometry(1.2, 32, 0, Math.PI), new T.MeshBasicMaterial({ color: '#120c08' }), [0, 0.02, 0.62], [1, 1.3, 1], [0, 0, 0], g);
+  add(new T.PlaneGeometry(2.4, 0.06), new T.MeshBasicMaterial({ color: '#120c08' }), [0, 0.02, 0.62], [1, 1, 1], [0, 0, 0], g);
+  const MAD = M('#6a4426', { roughness: 0.9 });
+  for (const sx of [-1, 1]) add(RB(0.22, 1.7, 0.22, 0.04), MAD, [1.25 * sx, 0.85, 0.75], [1, 1, 1], [0, 0, 0], g);
+  add(RB(2.9, 0.25, 0.25, 0.04), MAD, [0, 1.72, 0.75], [1, 1, 1], [0, 0, 0], g);
+  return g; }
+// barraca de acampamento (pirâmide colorida)
+export function barraca(par, p, cor = '#e04a3a', s = 1, ry = 0) {
+  const g = grupo(par, p); g.scale.setScalar(s); g.rotation.y = ry;
+  add(new T.ConeGeometry(1.1, 1.4, 4), M(cor, { roughness: 0.8 }), [0, 0.7, 0], [1, 1, 1], [0, Math.PI / 4, 0], g);
+  add(new T.PlaneGeometry(0.5, 0.75), new T.MeshBasicMaterial({ color: '#2a1a14' }), [0, 0.38, 0.58], [1, 1, 1], [-0.43, 0, 0], g).castShadow = false;
+  return g; }
+// bandeira do Chile que tremula: devolve { g, tremula(t) }
+export function bandeiraChile(par, p, s = 1) {
+  const g = grupo(par, p); g.scale.setScalar(s);
+  add(new T.CylinderGeometry(0.04, 0.04, 3, 8), M('#ddd', { metalness: 0.5, roughness: 0.3 }), [0, 1.5, 0], [1, 1, 1], [0, 0, 0], g);
+  const tx = texCanvas(300, 200, (c, w, h) => { c.fillStyle = '#fff'; c.fillRect(0, 0, w, h / 2); c.fillStyle = '#d52b1e'; c.fillRect(0, h / 2, w, h / 2);
+    c.fillStyle = '#0039a6'; c.fillRect(0, 0, w / 3, h / 2); c.fillStyle = '#fff'; c.beginPath();
+    for (let k = 0; k < 10; k++) { const r = k % 2 ? 14 : 34, a = -Math.PI / 2 + k * Math.PI / 5; c.lineTo(w / 6 + r * Math.cos(a), h / 4 + r * Math.sin(a)); } c.fill(); });
+  const geo = new T.PlaneGeometry(1.5, 1, 20, 6); geo.translate(0.75, 0, 0); const base = geo.attributes.position.array.slice();
+  const pano = add(geo, new T.MeshStandardMaterial({ map: tx, side: T.DoubleSide, roughness: 0.8 }), [0.04, 2.45, 0], [1, 1, 1], [0, 0, 0], g);
+  return { g, tremula: (t) => { const a = geo.attributes.position.array;
+    for (let i = 0; i < a.length; i += 3) { const x = base[i]; a[i + 2] = Math.sin(x * 4 - t * 7) * 0.12 * x; } geo.attributes.position.needsUpdate = true; geo.computeVertexNormals(); } };
+}
+// povo simples (muita gente barata): devolve { g, pula(t, forca) }. pontos [[x, z]]
+export function povo(par, pontos, { semente = 41 } = {}) {
+  const a = ALEA(semente), g = grupo(par), n = pontos.length;
+  const CAM = ['#e04a3a', '#2f6fd0', '#f0c030', '#3aa860', '#e07a2a', '#ffffff', '#8a4ad0', '#d03a7a'], PEL = ['#f0c4a0', '#c08a64', '#a06a44', '#e8b48e'];
+  const corpo = new T.InstancedMesh(CAP(0.26, 0.6), M('#fff', { roughness: 0.8 }), n), cabeca = new T.InstancedMesh(SPH(0.22, 16, 12), M('#fff', { roughness: 0.7 }), n);
+  const bracos = new T.InstancedMesh(CAP(0.08, 0.5), M('#fff', { roughness: 0.7 }), n * 2);
+  const d = pontos.map(([x, z]) => ({ x, z, f: a() * 6, s: 0.85 + a() * 0.3, c: CAM[Math.floor(a() * CAM.length)], p: PEL[Math.floor(a() * PEL.length)], ry: (a() - 0.5) * 0.8 }));
+  d.forEach((k, i) => { corpo.setColorAt(i, new T.Color(k.c)); cabeca.setColorAt(i, new T.Color(k.p)); bracos.setColorAt(i * 2, new T.Color(k.p)); bracos.setColorAt(i * 2 + 1, new T.Color(k.p)); });
+  for (const m of [corpo, cabeca, bracos]) { m.castShadow = true; g.add(m); }
+  const pula = (t, forca = 1) => { d.forEach((k, i) => { const y = forca * Math.max(0, Math.sin(t * 7 + k.f)) * 0.35, s = k.s;
+      corpo.setMatrixAt(i, mat4.compose(pv.set(k.x, (0.55 + y) * s, k.z), q4.setFromEuler(e4.set(0, k.ry, 0)), sv.set(s, s, s)));
+      cabeca.setMatrixAt(i, mat4.compose(pv.set(k.x, (1.12 + y) * s, k.z), q4, sv.set(s, s, s)));
+      for (const sx of [-1, 1]) { const up = forca * (0.6 + 0.4 * Math.sin(t * 9 + k.f + sx)) * 2.6;
+        bracos.setMatrixAt(i * 2 + (sx > 0 ? 1 : 0), mat4.compose(pv.set(k.x + sx * 0.3 * s, (0.85 + y) * s, k.z), q4.setFromEuler(e4.set(0, k.ry, sx * (0.2 + up))), sv.set(s, s, s)).multiply(new T.Matrix4().makeTranslation(0, -0.25, 0))); } });
+    for (const m of [corpo, cabeca, bracos]) m.instanceMatrix.needsUpdate = true; };
+  pula(0, 0); return { g, pula };
+}
+// confete caindo: devolve atualiza(t, centro)
+export function confete(par, { n = 300, area = 10, alt = 8 } = {}) {
+  const a = ALEA(51), base = [...Array(n)].map(() => [(a() - 0.5) * area, a() * alt, (a() - 0.5) * area * 0.6, a() * 6, a()]);
+  const im = new T.InstancedMesh(new T.PlaneGeometry(0.09, 0.14), new T.MeshBasicMaterial({ color: '#fff', side: T.DoubleSide }), n);
+  const CO = ['#ff3b5c', '#ffd23a', '#2f8cff', '#b6ff1f', '#ffffff', '#ff8a2a']; base.forEach((b, i) => im.setColorAt(i, new T.Color(CO[i % CO.length]))); par.add(im);
+  return (t, c = [0, 0, 0], liga = 1) => { im.visible = liga > 0; base.forEach((b, i) => {
+    const y = ((((b[1] - t * (1.2 + b[4])) % alt) + alt) % alt);
+    im.setMatrixAt(i, mat4.compose(pv.set(c[0] + b[0] + 0.3 * Math.sin(t * 2 + b[3]), c[1] + y, c[2] + b[2]), q4.setFromEuler(e4.set(t * 4 + b[3], t * 3 + b[3], 0)), sv.set(1, 1, 1))); });
+    im.instanceMatrix.needsUpdate = true; };
+}
+// torre de resgate com roldana (a Fênix sobe por baixo dela). Devolve { g, roda }
+export function torre(par, p = [0, 0, 0], h = 7, cor = '#e8b030') {
+  const g = grupo(par, p), MET = M(cor, { metalness: 0.4, roughness: 0.45 });
+  const pes = [[-1, -1], [1, -1], [-1, 1], [1, 1]];
+  for (const [x, z] of pes) add(new T.CylinderGeometry(0.08, 0.1, h, 8), MET, [x * 0.8, h / 2, z * 0.8], [1, 1, 1], [z * 0.05, 0, -x * 0.05], g);
+  for (let y = 1; y < h; y += 1.4) for (const [a, b] of [[[-0.8, -0.8], [0.8, -0.8]], [[-0.8, 0.8], [0.8, 0.8]], [[-0.8, -0.8], [-0.8, 0.8]], [[0.8, -0.8], [0.8, 0.8]]]) {
+    const dx = b[0] - a[0], dz = b[1] - a[1]; add(new T.CylinderGeometry(0.04, 0.04, Math.hypot(dx, dz), 6), MET, [(a[0] + b[0]) / 2, y, (a[1] + b[1]) / 2], [1, 1, 1], [dz ? Math.PI / 2 : 0, 0, dx ? Math.PI / 2 : 0], g); }
+  const roda = grupo(g, [0, h + 0.3, 0]); add(new T.TorusGeometry(0.6, 0.07, 10, 32), M('#444', { metalness: 0.6, roughness: 0.3 }), [0, 0, 0], [1, 1, 1], [0, 0, 0], roda);
+  for (let k = 0; k < 3; k++) add(RB(1.15, 0.06, 0.06, 0.02), M('#555'), [0, 0, 0], [1, 1, 1], [0, 0, k * Math.PI / 3], roda);
+  return { g, roda };
+}
+// cápsula Fênix (cabe uma pessoa dentro, de pé). Altura 2,6, raio 0,55. Devolve grupo; a pessoa fica com raiz em [0, 0.12, 0]
+export function fenix(par) {
+  const g = grupo(par), BR = M('#f4f4f0', { metalness: 0.3, roughness: 0.35 });
+  add(new T.CylinderGeometry(0.58, 0.58, 0.12, 32), BR, [0, 0.06, 0], [1, 1, 1], [0, 0, 0], g);
+  add(new T.CylinderGeometry(0.58, 0.58, 0.5, 32), BR, [0, 2.35, 0], [1, 1, 1], [0, 0, 0], g);
+  add(new T.CylinderGeometry(0.6, 0.6, 0.16, 32), M('#d52b1e'), [0, 2.05, 0], [1, 1, 1], [0, 0, 0], g);
+  add(new T.CylinderGeometry(0.6, 0.6, 0.16, 32), M('#0039a6'), [0, 2.2, 0], [1, 1, 1], [0, 0, 0], g);
+  add(new T.ConeGeometry(0.58, 0.35, 32), BR, [0, 2.77, 0], [1, 1, 1], [0, 0, 0], g);
+  for (let k = 0; k < 10; k++) { const a = (k / 10) * Math.PI * 2; add(new T.CylinderGeometry(0.03, 0.03, 1.85, 6), BR, [Math.cos(a) * 0.57, 1.05, Math.sin(a) * 0.57], [1, 1, 1], [0, 0, 0], g); }
+  add(new T.TorusGeometry(0.57, 0.035, 8, 40), BR, [0, 1.05, 0], [1, 1, 1], [Math.PI / 2, 0, 0], g);
+  return g;
+}

@@ -10,6 +10,7 @@ Uso:
         [--redes instagram,tiktok,youtube]   (padrão: as três; imprime o id do post de cada rede)
   python3 publicar/buffer.py agendados
   python3 publicar/buffer.py metricas
+  python3 publicar/buffer.py apagar ID [ID ...]   (apaga posts agendados, para trocar o vídeo)
 """
 import argparse
 import json
@@ -113,6 +114,16 @@ def listar(status, redes=("instagram", "tiktok", "youtube")):
     return todos
 
 
+def apagar(ids):
+    """Apaga posts agendados (para trocar um vídeo). Recebe os ids do Buffer."""
+    q = """mutation($i:DeletePostInput!){ deletePost(input:$i){ __typename ... on VoidMutationError { message } } }"""
+    for i in ids:
+        res = gql(q, {"i": {"id": i}})["deletePost"]
+        if res.get("message"):
+            raise SystemExit(f"Buffer não apagou {i}: " + res["message"])
+        print("apagado", i, flush=True)
+
+
 def main():
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -125,6 +136,8 @@ def main():
     p.add_argument("--redes", default="instagram,tiktok,youtube")
     sub.add_parser("agendados")  # lista os agendados das três redes (campo "rede")
     sub.add_parser("metricas")
+    p = sub.add_parser("apagar")  # apaga posts agendados: apagar ID [ID ...]
+    p.add_argument("ids", nargs="+")
     a = ap.parse_args()
     if a.cmd == "canais":
         canais()
@@ -133,6 +146,8 @@ def main():
         postar(a.video, legenda, a.quando, a.agora, a.capa_ms, [r.strip() for r in a.redes.split(",") if r.strip()])
     elif a.cmd == "agendados":
         print(json.dumps(listar(["scheduled"]), indent=2, ensure_ascii=False))
+    elif a.cmd == "apagar":
+        apagar(a.ids)
     elif a.cmd == "metricas":
         print(json.dumps(listar(["sent"]), indent=2, ensure_ascii=False))
 
