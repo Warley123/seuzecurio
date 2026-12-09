@@ -8,6 +8,7 @@ Uso:
   python3 publicar/buffer.py canais
   python3 publicar/buffer.py postar URL_DO_VIDEO legenda.txt [--quando 2026-12-04T21:30:00Z | --agora | --fila]
         [--redes instagram,tiktok,youtube]   (padrão: as três; imprime o id do post de cada rede)
+        [--capa https://warley123.github.io/seuzecurio/capas/NOME.jpg]   (capa feita com publicar/capa.mjs)
   python3 publicar/buffer.py agendados
   python3 publicar/buffer.py metricas
   python3 publicar/buffer.py apagar ID [ID ...]   (apaga posts agendados, para trocar o vídeo)
@@ -72,7 +73,7 @@ def metadados(rede, legenda):
     raise SystemExit("rede desconhecida: " + rede)
 
 
-def postar_rede(rede, video, legenda, quando=None, agora=False, capa_ms=1400):
+def postar_rede(rede, video, legenda, quando=None, agora=False, capa_ms=1400, capa=None):
     mode = "shareNow" if agora else ("customScheduled" if quando else "addToQueue")
     texto = texto_tiktok(legenda) if rede == "tiktok" else legenda
     inp = {
@@ -80,7 +81,7 @@ def postar_rede(rede, video, legenda, quando=None, agora=False, capa_ms=1400):
         "channelId": CANAIS[rede],
         "schedulingType": "automatic",
         "mode": mode,
-        "assets": [{"video": {"url": video, "metadata": {"thumbnailOffset": capa_ms}}}],
+        "assets": [{"video": dict({"url": video, "metadata": {"thumbnailOffset": capa_ms}}, **({"thumbnailUrl": capa} if capa else {}))}],
         "metadata": metadados(rede, legenda),
     }
     if quando:
@@ -94,10 +95,10 @@ def postar_rede(rede, video, legenda, quando=None, agora=False, capa_ms=1400):
     return res["post"]
 
 
-def postar(video, legenda, quando=None, agora=False, capa_ms=1400, redes=("instagram", "tiktok", "youtube")):
+def postar(video, legenda, quando=None, agora=False, capa_ms=1400, redes=("instagram", "tiktok", "youtube"), capa=None):
     ids = {}
     for rede in redes:
-        post = postar_rede(rede, video, legenda, quando, agora, capa_ms)
+        post = postar_rede(rede, video, legenda, quando, agora, capa_ms, capa)
         ids[rede] = post["id"]
         print(rede, json.dumps(post, ensure_ascii=False), flush=True)
     print(json.dumps({"buffer_ids": ids}, ensure_ascii=False))
@@ -134,6 +135,7 @@ def main():
     g.add_argument("--quando"); g.add_argument("--agora", action="store_true"); g.add_argument("--fila", action="store_true")
     p.add_argument("--capa-ms", type=int, default=1400)
     p.add_argument("--redes", default="instagram,tiktok,youtube")
+    p.add_argument("--capa", help="link público da capa (JPG 1080x1920), ex.: https://warley123.github.io/seuzecurio/capas/<nome>.jpg")
     sub.add_parser("agendados")  # lista os agendados das três redes (campo "rede")
     sub.add_parser("metricas")
     p = sub.add_parser("apagar")  # apaga posts agendados: apagar ID [ID ...]
@@ -143,7 +145,7 @@ def main():
         canais()
     elif a.cmd == "postar":
         legenda = open(a.legenda, encoding="utf-8").read().strip()
-        postar(a.video, legenda, a.quando, a.agora, a.capa_ms, [r.strip() for r in a.redes.split(",") if r.strip()])
+        postar(a.video, legenda, a.quando, a.agora, a.capa_ms, [r.strip() for r in a.redes.split(",") if r.strip()], a.capa)
     elif a.cmd == "agendados":
         print(json.dumps(listar(["scheduled"]), indent=2, ensure_ascii=False))
     elif a.cmd == "apagar":
