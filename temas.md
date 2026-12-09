@@ -16,6 +16,7 @@
 - cebola: por que a cebola faz chorar
 - nuvem: quanto pesa uma nuvem (~500 toneladas)
 - polvo: por que o polvo tem três corações
+- geladeira (por dentro, 31 s, 3D): como a geladeira gela (ciclo de refrigeração)
 
 ## Ideias (pegue daqui, confira os fatos antes)
 - Por que a gente sente frio na barriga

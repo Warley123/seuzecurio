@@ -179,5 +179,21 @@
   "formato": "3d",
   "categoria": "relato",
   "capa": true
+ },
+ {
+  "reel": "geladeira",
+  "tipo": "curiosidade",
+  "categoria": "por_dentro",
+  "video": "https://warley123.github.io/seuzecurio/videos/geladeira.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/geladeira.mp4",
+  "agendado_utc": "2026-12-10T15:00:00.000Z",
+  "duracao_s": 31.5,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b18ddf89deff8d778ea1728",
+   "tiktok": "6b18ddf903621d50716ad0f6",
+   "youtube": "6b18ddfae1411cd08778e57b"
+  }
  }
 ]
