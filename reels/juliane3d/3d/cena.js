@@ -272,7 +272,7 @@ function quadro(t) {
   // 12) FECHO: Seu Zé acenando, segue o canal
   vis(jul.raiz, false); pegadas.forEach((m) => vis(m, false)); vis(maquete.g, false);
   zeFala(t, CL.s, 0, 0, 0, t > E.w_fim + 0.6 ? mix(POSES.falando(t), POSES.aceno(t), 0.5 + 0.5 * Math.sin(t * 0.9)) : POSES.falando(t));
-  const k = io(seg(t, E.w_fim, E.w_fim + 1.2));
+  const k = io(seg(t, E.w_fim, E.w_fim + 0.6));
   return { mundo: CL.s, cam: [0, lerp(1.8, 2.5, k), lerp(6.2, 5.3, k)], olha: [0, lerp(1.6, 3.95, k), 0], fov: 36 };
 }
 

@@ -231,7 +231,7 @@ export function bandeiraChile(par, p, s = 1) {
   return { g, tremula: (t) => { const a = geo.attributes.position.array;
     for (let i = 0; i < a.length; i += 3) { const x = base[i]; a[i + 2] = Math.sin(x * 4 - t * 7) * 0.12 * x; } geo.attributes.position.needsUpdate = true; geo.computeVertexNormals(); } };
 }
-// povo simples (muita gente barata): devolve { g, pula(t, forca) }. pontos [[x, z]]
+// NÃO USE (o dono achou que parecem bonecos sem perna). Use pessoa() completo. povo simples: devolve { g, pula(t, forca) }. pontos [[x, z]]
 export function povo(par, pontos, { semente = 41 } = {}) {
   const a = ALEA(semente), g = grupo(par), n = pontos.length;
   const CAM = ['#e04a3a', '#2f6fd0', '#f0c030', '#3aa860', '#e07a2a', '#ffffff', '#8a4ad0', '#d03a7a'], PEL = ['#f0c4a0', '#c08a64', '#a06a44', '#e8b48e'];

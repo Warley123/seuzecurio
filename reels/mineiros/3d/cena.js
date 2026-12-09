@@ -33,7 +33,22 @@ const TC = ['#e04a3a', '#2f6fd0', '#f0c030', '#3aa860', '#e07a2a', '#8a4ad0', '#
 const barracas = []; for (let i = 0; i < 12; i++) { const x = -10 + (i % 6) * 4 + (hash(i) - 0.5), z = 12 + Math.floor(i / 6) * 4 + hash(i + 3);
   barracas.push(O.barraca(DE.s, [x, 0, z], TC[i % TC.length], 1.2 + hash(i + 7) * 0.4, hash(i + 9) * 0.6 - 0.3)); }
 const bands = [O.bandeiraChile(DE.s, [-3, 0, 10.5], 1), O.bandeiraChile(DE.s, [6, 0, 10], 1.1), O.bandeiraChile(DE.s, [-10.5, 0, -2.5], 1), O.bandeiraChile(DE.s, [-5.2, 0, -10], 1)];
-const povoCamp = O.povo(DE.s, O.espalha(26, { semente: 71, x: [-12, 12], z: [8, 22], livre: (x, z) => barracas.some((b) => Math.hypot(b.position.x - x, b.position.z - z) < 1.7) || Math.hypot(x, z - 10) < 2.2 }).map(([x, z]) => [x, z]));
+// povo de verdade (bonecos completos), com distância mínima entre eles: devolve { g, pula(t, forca) }
+function multidao(par, n, { semente, x, z, livre, olha = [0, 0] }) {
+  const pts = []; let k = 0;
+  while (pts.length < n && k++ < 4000) { const px = lerp(x[0], x[1], hash(semente + k * 1.7)), pz = lerp(z[0], z[1], hash(semente + k * 2.3 + 9));
+    if (livre(px, pz) || pts.some(([qx, qz]) => Math.hypot(qx - px, qz - pz) < 1.35)) continue; pts.push([px, pz]); }
+  const g = grupo(par), CAM = ['#e04a3a', '#2f6fd0', '#f0c030', '#3aa860', '#e07a2a', '#f4f4f0', '#8a4ad0', '#d03a7a'], PEL = ['#f0c4a0', '#c08a64', '#a06a44', '#e8b48e', '#d8a07a'];
+  const gente = pts.map(([px, pz], i) => { const h = (j) => hash(semente * 3 + i * 7 + j), mulher = h(1) > 0.5;
+    const o = { pele: PEL[Math.floor(h(2) * PEL.length)], barriga: h(3) * 0.6, escala: 0.85 + h(4) * 0.15, sapato: '#2a2018', calca: ['#3a4458', '#5a4a3a', '#2a3a5a'][Math.floor(h(5) * 3)],
+      cabelo: { estilo: mulher ? ['longo', 'coque', 'rabo'][Math.floor(h(6) * 3)] : 'curto', cor: ['#1a1410', '#3a2a1a', '#6a4a2a', '#8a8a8a'][Math.floor(h(7) * 4)] } };
+    if (mulher) o.vestido = CAM[Math.floor(h(8) * CAM.length)]; else { o.camisa = CAM[Math.floor(h(8) * CAM.length)]; if (h(9) > 0.6) o.bone = CAM[Math.floor(h(10) * CAM.length)]; else if (h(9) > 0.4) o.bigode = '#1a1410'; }
+    const p = pessoa(g, o); p.raiz.position.set(px, 0, pz); p.raiz.rotation.y = Math.atan2(olha[0] - px, olha[1] - pz) + (h(11) - 0.5) * 0.5; p.f = h(12) * 6; return p; });
+  const pula = (t, forca = 1) => gente.forEach((p, i) => { const y = forca * Math.max(0, Math.sin(t * 7 + p.f)) * 0.28;
+    p.raiz.position.y = y; p.pose(mix(POSES.parado(t, p.f), POSES.bracos_cima(t + p.f), forca)); p.rosto(t, { semente: i, boca: 0.6 * forca }); });
+  pula(0, 0); return { g, pula };
+}
+const povoCamp = multidao(DE.s, 12, { semente: 71, x: [-11, 11], z: [7.5, 20], olha: [0, -14], livre: (x, z) => barracas.some((b) => Math.hypot(b.position.x - x, b.position.z - z) < 1.8) || (Math.abs(x + 0.2) < 2.6 && Math.abs(z - 9.1) < 1.2) || bands.some((b) => Math.hypot(b.g.position.x - x, b.g.position.z - z) < 1.5) });
 // sonda de perfuração (azul) e torre de resgate (amarela) com o buraco
 const sonda = O.torre(DE.s, [7, 0, -5], 6, '#3a7ad0');
 const cano = add(new T.CylinderGeometry(0.12, 0.12, 6.2, 12), M('#8a8a8a', { metalness: 0.6, roughness: 0.3 }), [0, 3.1, 0], [1, 1, 1], [0, 0, 0], sonda.g);
@@ -44,7 +59,7 @@ add(new T.CircleGeometry(0.75, 32), new T.MeshBasicMaterial({ color: '#0e0a08' }
 add(new T.TorusGeometry(0.78, 0.1, 10, 40), M('#777', { metalness: 0.5 }), [BX, 0.05, BZ], [1, 1, 1], [Math.PI / 2, 0, 0], DE.s);
 const cabo = add(new T.CylinderGeometry(0.02, 0.02, 1, 6), M('#333'), [BX, 0, BZ], [1, 1, 1], [0, 0, 0], DE.s);
 const caps = O.fenix(DE.s); caps.position.set(BX, -3, BZ);
-const povoFesta = O.povo(DE.s, O.espalha(40, { semente: 81, x: [-16, 2], z: [-12, 3], livre: (x, z) => Math.hypot(x - BX, z - BZ) < 2.6 || Math.hypot(x, z) < 3.2 || x > -4.6 && z > -3.2 }).map(([x, z]) => [x, z]));
+const povoFesta = multidao(DE.s, 16, { semente: 81, x: [-15, 1], z: [-12, 1], olha: [BX, BZ], livre: (x, z) => Math.hypot(x - BX, z - BZ) < 2.6 || Math.hypot(x, z) < 3.2 || (x > -4.6 && z > -3.6) || Math.hypot(x - BX - 1.6, z - BZ - 1.6) < 1.5 || (z > -1.8 && x > -9) || bands.some((b) => Math.hypot(b.g.position.x - x, b.g.position.z - z) < 1.5) });
 const confete = O.confete(DE.s, { n: 380, area: 12, alt: 9 });
 // buraco da lição 3 (ao lado do Seu Zé), com as "pombas" (tubos de mantimento)
 const furo = grupo(DE.s, [1.15, 0, 0.6]);
@@ -251,7 +266,7 @@ function quadro(t) {
   // 13) FECHO: Seu Zé acenando, com o povo em festa atrás
   vis(povoFesta.g, true); povoFesta.pula(t, 0.8); confete(t, [0, 0, -1], 1);
   zeFala(t, 0, 0, 0, t > E.w_fim + 0.6 ? mix(POSES.falando(t), POSES.aceno(t), 0.5 + 0.5 * Math.sin(t * 0.9)) : POSES.falando(t));
-  const k = io(seg(t, E.w_fim, E.w_fim + 1.2));
+  const k = io(seg(t, E.w_fim, E.w_fim + 0.6));
   return { mundo: DE.s, cam: [0, lerp(1.8, 2.5, k), lerp(6.2, 5.3, k)], olha: [0, lerp(1.6, 3.95, k), 0], fov: 36 };
 }
 

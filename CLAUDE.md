@@ -77,7 +77,11 @@ Depois, em vez dos blocos 2D:
    e OLHE `reels/<nome>/3d/previa.png`. **Confira antes de gravar** (o dono cobra isso): ninguém pode
    atravessar parede, cadeira, coberta, banco, outra pessoa ou o próprio corpo (mão na barriga, cabeça na
    parede, braço saindo da cápsula, mastro dentro de gente); nada cortado pela borda; câmera dentro de
-   objeto; texto em cima do rosto. Se tiver dúvida, recorte e amplie o quadro. Corrija e repita até ficar limpo.
+   objeto; texto em cima do rosto. Confira também cada pessoa, inclusive as do fundo: olhos, cílios e
+   sobrancelhas, nariz, boca, barba, cabelo, chapéu/boné/capacete, mãos com dedos, braços, barriga, pernas e pés.
+   Nada de boneco pela metade, sem perna, sem rosto ou "de palito": povo de fundo é feito com `pessoa()` completo
+   (veja `multidao()` em `reels/mineiros/3d/cena.js`; NÃO use `O.povo`). Recorte e amplie os quadros
+   (`ffmpeg -i prev/N.png -vf crop=...`) para ver de perto. Corrija e repita até ficar limpo.
 3. Grave: `LIMPA=1 node motor3d/filmar.mjs <nome> video` (uns 15 a 25 min) e confira alguns quadros do MP4.
 4. `cp reels/<nome>/3d/<nome>.mp4 docs/videos/<nome>.mp4` e siga do passo 5 de "Fazer um reel novo".
 Para trocar um post agendado: `python3 publicar/buffer.py apagar ID ...` (os ids de `agendados`) e poste o novo.
