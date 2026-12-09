@@ -1,0 +1,27 @@
+# Como funciona a geladeira por dentro (ciclo de refrigeração)
+name: geladeira
+duration: 31.2
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 31.2}
+
+events:
+  t_tit: 0.3
+  w_calor: 2.861
+  d_calor: 4.85
+  w_comp: 6.883
+  d_comp: 8.4
+  w_grade: 11.612
+  d_morna: 16.617
+  w_tubo: 17.297
+  d_gelo: 20.433
+  w_dentro: 21.423
+  d_ciclo: 24.9
+  w_fim: 26.157
+
+words: []
+data: {}
+numeros_ok: []
