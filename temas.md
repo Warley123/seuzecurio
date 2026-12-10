@@ -17,11 +17,12 @@
 - nuvem: quanto pesa uma nuvem (~500 toneladas)
 - polvo: por que o polvo tem três corações
 - geladeira (por dentro, 31 s, 3D): como a geladeira gela (ciclo de refrigeração)
+- luasumiu (e se, 32 s, 3D): e se a Lua sumisse (noites, marés, bichos, eixo da Terra)
+- ossos (você sabia, 23 s, 3D): bebê tem cerca de 300 ossos, adulto 206
 
 ## Ideias (pegue daqui, confira os fatos antes)
 - Por que a gente sente frio na barriga
 - Por que o gato cai sempre de pé
-- Quantos ossos tem um bebê e um adulto
 - Por que o arco-íris é curvo
 - Por que bocejo pega (cuidado: ciência ainda discute, diga isso)
 - Por que a Lua sempre mostra o mesmo lado

@@ -195,5 +195,37 @@
    "tiktok": "6b18ddf903621d50716ad0f6",
    "youtube": "6b18ddfae1411cd08778e57b"
   }
+ },
+ {
+  "reel": "luasumiu",
+  "tipo": "curiosidade",
+  "categoria": "e_se",
+  "video": "https://warley123.github.io/seuzecurio/videos/luasumiu.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/luasumiu.mp4",
+  "agendado_utc": "2026-12-10T23:00:00.000Z",
+  "duracao_s": 32.3,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b1a2fadea9a707d39443102",
+   "tiktok": "6b1a2fadeaf8fcd7aca5641f",
+   "youtube": "6b1a2fae563a660e279b1eec"
+  }
+ },
+ {
+  "reel": "ossos",
+  "tipo": "curiosidade",
+  "categoria": "voce_sabia",
+  "video": "https://warley123.github.io/seuzecurio/videos/ossos.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/ossos.mp4",
+  "agendado_utc": "2026-12-11T15:00:00.000Z",
+  "duracao_s": 22.8,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b1a2fb2eaf8fcd7aca56455",
+   "tiktok": "6b1a2fb2eaf8fcd7aca5649a",
+   "youtube": "6b1a2fb3c0e3979f17c735c2"
+  }
  }
 ]
