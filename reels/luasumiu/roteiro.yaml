@@ -1,0 +1,24 @@
+# E se a Lua sumisse?
+name: luasumiu
+duration: 32.3
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 32.3}
+
+events:
+  t_tit: 0.3
+  w_noite: 2.365
+  d_noite: 5.367
+  w_mare: 7.452
+  d_mare: 12.267
+  w_bicho: 13.079
+  w_eixo: 18.461
+  d_eixo: 23.95
+  w_fim: 24.972
+
+words: []
+data: {}
+numeros_ok: []

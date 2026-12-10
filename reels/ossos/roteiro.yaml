@@ -1,0 +1,23 @@
+# Quantos ossos tem um bebê
+name: ossos
+duration: 22.8
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 22.8}
+
+events:
+  t_tit: 0.3
+  w_bebe: 3.225
+  d_300: 4.733
+  w_adulto: 6.642
+  d_206: 7.583
+  w_junta: 8.966
+  w_cabeca: 12.868
+  w_fim: 18.221
+
+words: []
+data: {}
+numeros_ok: []
