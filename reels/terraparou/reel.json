@@ -1,0 +1,3 @@
+{"titulo":"E se a Terra parasse de girar?","musica":"suspense",
+ "eventos":[["w_giro","#2"],["d_vel","seiscentos"],["w_para","#3"],["w_vento","#4"],["w_dia","#5"],["d_meses","meses"],["w_bem","#6"],["w_fim","#7"]],
+ "numeros_ok":["1600"]}

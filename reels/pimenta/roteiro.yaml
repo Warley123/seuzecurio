@@ -1,0 +1,25 @@
+# Por que a pimenta arde
+name: pimenta
+duration: 30.7
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 30.7}
+
+events:
+  t_tit: 0.3
+  w_capsa: 3.101
+  d_capsa: 5.583
+  w_sensor: 6.685
+  w_cerebro: 11.3
+  d_engano: 16.55
+  w_suor: 17.253
+  w_leite: 20.533
+  d_leite: 24.583
+  w_fim: 26.225
+
+words: []
+data: {}
+numeros_ok: []

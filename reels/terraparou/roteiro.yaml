@@ -1,0 +1,24 @@
+# E se a Terra parasse de girar?
+name: terraparou
+duration: 30.5
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 30.5}
+
+events:
+  t_tit: 0.3
+  w_giro: 2.315
+  d_vel: 6.867
+  w_para: 8.682
+  w_vento: 14.049
+  w_dia: 18.563
+  d_meses: 20.333
+  w_bem: 22.587
+  w_fim: 26.095
+
+words: []
+data: {}
+numeros_ok: ["1600"]
