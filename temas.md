@@ -19,6 +19,8 @@
 - geladeira (por dentro, 31 s, 3D): como a geladeira gela (ciclo de refrigeração)
 - luasumiu (e se, 32 s, 3D): e se a Lua sumisse (noites, marés, bichos, eixo da Terra)
 - ossos (você sabia, 23 s, 3D): bebê tem cerca de 300 ossos, adulto 206
+- pimenta (por dentro, 31 s, 3D): por que a pimenta arde (capsaicina engana o sensor de calor)
+- terraparou (e se, 31 s, 3D): e se a Terra parasse de girar
 
 ## Ideias (pegue daqui, confira os fatos antes)
 - Por que a gente sente frio na barriga
@@ -30,7 +32,6 @@
 - Por que a gente tem impressão digital
 - Por que as folhas mudam de cor
 - Qual o lugar mais fundo do mar
-- Por que a pimenta arde
 - Por que a gente soluça
 - Por que o fogo sobe
 - Quantas estrelas dá pra ver a olho nu

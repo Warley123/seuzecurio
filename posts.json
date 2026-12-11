@@ -227,5 +227,37 @@
    "tiktok": "6b1a2fb2eaf8fcd7aca5649a",
    "youtube": "6b1a2fb3c0e3979f17c735c2"
   }
+ },
+ {
+  "reel": "pimenta",
+  "tipo": "curiosidade",
+  "categoria": "por_dentro",
+  "video": "https://warley123.github.io/seuzecurio/videos/pimenta.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/pimenta.mp4",
+  "agendado_utc": "2026-12-12T15:00:00.000Z",
+  "duracao_s": 31.0,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b1b80d204d05f6a736e1b3b",
+   "tiktok": "6b1b80d2f8a960ad80ea472a",
+   "youtube": "6b1b80d3661563a3c284235d"
+  }
+ },
+ {
+  "reel": "terraparou",
+  "tipo": "curiosidade",
+  "categoria": "e_se",
+  "video": "https://warley123.github.io/seuzecurio/videos/terraparou.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/terraparou.mp4",
+  "agendado_utc": "2026-12-12T23:00:00.000Z",
+  "duracao_s": 30.8,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b1b80d3661563a3c284235f",
+   "tiktok": "6b1b80d48bef3245b357f294",
+   "youtube": "6b1b80d4f8a960ad80ea472e"
+  }
  }
 ]
