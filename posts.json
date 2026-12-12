@@ -259,5 +259,37 @@
    "tiktok": "6b1b80d48bef3245b357f294",
    "youtube": "6b1b80d4f8a960ad80ea472e"
   }
+ },
+ {
+  "reel": "gato",
+  "tipo": "curiosidade",
+  "categoria": "voce_sabia",
+  "video": "https://warley123.github.io/seuzecurio/videos/gato.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/gato.mp4",
+  "agendado_utc": "2026-12-13T15:00:00.000Z",
+  "duracao_s": 35.3,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b1cd1f9f30f22d706a7c28b",
+   "tiktok": "6b1cd1faf30f22d706a7c28c",
+   "youtube": "6b1cd1faf30f22d706a7c28e"
+  }
+ },
+ {
+  "reel": "soluco",
+  "tipo": "curiosidade",
+  "categoria": "por_dentro",
+  "video": "https://warley123.github.io/seuzecurio/videos/soluco.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/soluco.mp4",
+  "agendado_utc": "2026-12-13T23:00:00.000Z",
+  "duracao_s": 32.9,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b1cd1fee4127730e13fa7ab",
+   "tiktok": "6b1cd1ff6424bceeb2f96727",
+   "youtube": "6b1cd1ffeb81417f37ecec54"
+  }
  }
 ]
