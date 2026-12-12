@@ -1,0 +1,23 @@
+# Por que a gente tem soluço
+name: soluco
+duration: 32.9
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 32.9}
+
+events:
+  t_tit: 0.3
+  w_diaf: 2.416
+  d_diaf: 5.2
+  w_tranco: 8.451
+  w_glote: 13.502
+  d_hic: 21.033
+  w_causas: 21.423
+  w_fim: 28.327
+
+words: []
+data: {}
+numeros_ok: []

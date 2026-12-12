@@ -1,0 +1,3 @@
+{"titulo":"Por que o gato cai de pé","musica":"alegre",
+ "eventos":[["w_reflexo","#2"],["w_cabeca","#3"],["d_coluna","flexível"],["w_chao","#5"],["w_perigo","#6"],["w_fim","#7"]],
+ "numeros_ok":[]}

@@ -1,0 +1,33 @@
+/* GENERADO por tools/apply_brand.py a partir de brand/marca.yaml: no editar a mano. */
+@font-face { font-family: 'VDisplay'; font-weight: 400 800; font-display: block; src: url('fonts/BricolageGrotesque.woff2') format('woff2'); }
+@font-face { font-family: 'VTexto'; font-weight: 400 800; font-display: block; src: url('fonts/Inter.woff2') format('woff2'); }
+@font-face { font-family: 'VSerif'; font-weight: 400; font-display: block; src: url('fonts/InstrumentSerif.woff2') format('woff2'); }
+:root {
+  --black: #030403;
+  --ink: #050505;
+  --grad-logo: linear-gradient(90deg, #7CFF00, #B6FF1F);
+  --primario: #B6FF1F;
+  --secundario: #7CFF00;
+  --acento: #E4FF7A;
+  --fondo-oscuro: #030403;
+  --fondo-oscuro-2: #0B140A;
+  --fondo-claro: #F4FFE0;
+  --fondo-claro-2: #E6F7C8;
+  --grad: linear-gradient(135deg, #7CFF00, #B6FF1F);
+  --ai-bg: #F9FDF1;
+  --ai-border: #E8F6CB;
+  --ai-chip-bg: rgba(182, 255, 31, 0.15);
+  --ai-chip-text: #9BE600;
+  --g950: #293D00;
+  --g900: #375200;
+  --g800: #537A00;
+  --g750: #608F00;
+  --g700: #75AD00;
+  --g600: #B6FF1F;
+  --g400: #C6FF52;
+  --l50: #F4FFE0;
+  --l100: #E6F7C8;
+  --l200: #E4F4C2;
+}
+.display, .display-800 { letter-spacing: -0.03em; }
+.serif { font-family: 'VSerif', serif; font-weight: 400; }

@@ -1,0 +1,22 @@
+# Por que o gato cai de pé
+name: gato
+duration: 35.3
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 35.3}
+
+events:
+  t_tit: 0.3
+  w_reflexo: 2.498
+  w_cabeca: 8.581
+  d_coluna: 14.733
+  w_chao: 20.215
+  w_perigo: 25.713
+  w_fim: 30.85
+
+words: []
+data: {}
+numeros_ok: []
