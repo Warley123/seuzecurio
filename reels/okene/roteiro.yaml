@@ -1,0 +1,33 @@
+# Relato: Harrison Okene, Nigéria, 2013
+name: okene
+duration: 71.1
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 71.1}
+
+events:
+  t_tit: 0.3
+  d_vivo: 6.083
+  w_nigeria: 6.585
+  x_virou: 9.633
+  w_banheiro: 14.301
+  w_escuro: 19.473
+  t_escuro: 20.5
+  w_l1: 22.675
+  d_bolha: 27.283
+  w_frio: 30.433
+  w_l2: 34.564
+  d_calmo: 36.017
+  w_cima: 41.182
+  w_l3: 46.964
+  d_mao: 52.083
+  w_susto: 53.61
+  w_sobe: 58.404
+  w_fim: 64.414
+
+words: []
+data: {}
+numeros_ok: ["2013", "30"]
