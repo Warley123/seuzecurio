@@ -1,0 +1,24 @@
+# E se o Sol apagasse de repente
+name: solapagou
+duration: 32.9
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 32.9}
+
+events:
+  t_tit: 0.3
+  w_oito: 2.431
+  d_oito: 2.45
+  w_escuro: 8.149
+  w_reta: 13.862
+  w_frio: 19.127
+  d_gelo: 21.15
+  w_bem: 23.812
+  w_fim: 28.47
+
+words: []
+data: {}
+numeros_ok: ["8"]
