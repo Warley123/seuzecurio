@@ -291,5 +291,37 @@
    "tiktok": "6b1cd1ff6424bceeb2f96727",
    "youtube": "6b1cd1ffeb81417f37ecec54"
   }
+ },
+ {
+  "reel": "solapagou",
+  "tipo": "curiosidade",
+  "categoria": "e_se",
+  "video": "https://warley123.github.io/seuzecurio/videos/solapagou.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/solapagou.mp4",
+  "agendado_utc": "2026-12-14T15:00:00.000Z",
+  "duracao_s": 33.2,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b1e23cbcc218f1d97841ccf",
+   "tiktok": "6b1e23cc5764005428577cd2",
+   "youtube": "6b1e23ccbee0e9daaebd2404"
+  }
+ },
+ {
+  "reel": "okene",
+  "tipo": "relato",
+  "categoria": "relato",
+  "video": "https://warley123.github.io/seuzecurio/videos/okene.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/okene.mp4",
+  "agendado_utc": "2026-12-14T23:00:00.000Z",
+  "duracao_s": 71.4,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b1e2608cc218f1d97849ec2",
+   "tiktok": "6b1e2608cc218f1d97849ec3",
+   "youtube": "6b1e26092efac0defcf82c72"
+  }
  }
 ]

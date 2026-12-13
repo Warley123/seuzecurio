@@ -23,6 +23,8 @@
 - terraparou (e se, 31 s, 3D): e se a Terra parasse de girar
 - gato (você sabia, 35 s, 3D): por que o gato cai de pé (reflexo de endireitar)
 - soluco (por dentro, 33 s, 3D): por que a gente tem soluço (diafragma e glote)
+- solapagou (e se, 33 s, 3D): e se o Sol apagasse de repente
+- okene (relato, 71 s, 3D): Harrison Okene, 3 dias numa bolha de ar (Nigéria, 2013)
 
 ## Ideias (pegue daqui, confira os fatos antes)
 - Por que a gente sente frio na barriga
@@ -37,7 +39,6 @@
 - Quantas estrelas dá pra ver a olho nu
 
 ## Relatos (histórias reais; confira datas e números antes)
-- Harrison Okene: 3 dias numa bolha de ar dentro de um rebocador afundado (Nigéria, 2013)
 - Os meninos da caverna Tham Luang (Tailândia, 2018)
 - Apollo 13: o filtro de ar improvisado com fita e papelão (1970)
 - Shackleton e o navio Endurance preso no gelo: ninguém da tripulação morreu (1914–1916)
