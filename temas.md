@@ -25,12 +25,12 @@
 - soluco (por dentro, 33 s, 3D): por que a gente tem soluço (diafragma e glote)
 - solapagou (e se, 33 s, 3D): e se o Sol apagasse de repente
 - okene (relato, 71 s, 3D): Harrison Okene, 3 dias numa bolha de ar (Nigéria, 2013)
+- luaface (você sabia, 28 s, 3D): por que a Lua mostra sempre o mesmo lado
+- arcoiris (por dentro, 32 s, 3D): por que o arco-íris é curvo (luz dentro da gota)
 
 ## Ideias (pegue daqui, confira os fatos antes)
 - Por que a gente sente frio na barriga
-- Por que o arco-íris é curvo
 - Por que bocejo pega (cuidado: ciência ainda discute, diga isso)
-- Por que a Lua sempre mostra o mesmo lado
 - Por que o mar tem ondas
 - Por que a gente tem impressão digital
 - Por que as folhas mudam de cor
