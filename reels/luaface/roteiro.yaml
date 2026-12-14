@@ -1,0 +1,23 @@
+# A Lua mostra sempre o mesmo lado
+name: luaface
+duration: 28.1
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 28.1}
+
+events:
+  t_tit: 0.3
+  w_orbita: 3.154
+  d_27: 10.15
+  w_mesmo: 11.653
+  w_outro: 15.041
+  d_1959: 18.617
+  w_escuro: 20.595
+  w_fim: 23.504
+
+words: []
+data: {}
+numeros_ok: [27, 1959]
