@@ -355,5 +355,37 @@
    "tiktok": "6b1f75c2cc218f1d97e8db86",
    "youtube": "6b1f75c2bee0e9daae21711e"
   }
+ },
+ {
+  "reel": "buraco",
+  "tipo": "curiosidade",
+  "categoria": "e_se",
+  "video": "https://warley123.github.io/seuzecurio/videos/buraco.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/buraco.mp4",
+  "agendado_utc": "2026-12-16T15:00:00.000Z",
+  "duracao_s": 36.5,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b20c709116c75075ce2557b",
+   "tiktok": "6b20c70976fbc494e99f985a",
+   "youtube": "6b20c70908e878e28e72cf88"
+  }
+ },
+ {
+  "reel": "apollo13",
+  "tipo": "relato",
+  "categoria": "relato",
+  "video": "https://warley123.github.io/seuzecurio/videos/apollo13.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/apollo13.mp4",
+  "agendado_utc": "2026-12-16T23:00:00.000Z",
+  "duracao_s": 69.6,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b20c96056bbeac77808b606",
+   "tiktok": "6b20c96656bbeac77808c05f"
+  },
+  "obs": "YouTube recusado pelo Buffer (limite diario); falta agendar o YouTube"
  }
 ]

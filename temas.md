@@ -27,6 +27,8 @@
 - okene (relato, 71 s, 3D): Harrison Okene, 3 dias numa bolha de ar (Nigéria, 2013)
 - luaface (você sabia, 28 s, 3D): por que a Lua mostra sempre o mesmo lado
 - arcoiris (por dentro, 32 s, 3D): por que o arco-íris é curvo (luz dentro da gota)
+- buraco (e se, 36 s, 3D): e se cavassem um buraco até o outro lado da Terra (cerca de 40 min)
+- apollo13 (relato, 70 s, 3D): Apolo 13, 1970, filtro de ar improvisado
 
 ## Ideias (pegue daqui, confira os fatos antes)
 - Por que a gente sente frio na barriga
@@ -40,7 +42,6 @@
 
 ## Relatos (histórias reais; confira datas e números antes)
 - Os meninos da caverna Tham Luang (Tailândia, 2018)
-- Apollo 13: o filtro de ar improvisado com fita e papelão (1970)
 - Shackleton e o navio Endurance preso no gelo: ninguém da tripulação morreu (1914–1916)
 - Violet Jessop: estava no Olympic, no Titanic e no Britannic quando cada um sofreu acidente
 - Pompeia (ano 79): o que matou de verdade e o que teria salvado
