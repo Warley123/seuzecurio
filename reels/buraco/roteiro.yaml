@@ -1,0 +1,25 @@
+# E se a gente cavasse até o outro lado da Terra
+name: buraco
+duration: 36.5
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 36.5}
+
+events:
+  t_tit: 0.3
+  w_fundo: 4.004
+  d_doze: 7.833
+  w_imagine: 11.641
+  w_cai: 15.679
+  d_centro: 19.35
+  w_sobe: 20.491
+  w_balanco: 25.067
+  d_quarenta: 26.533
+  w_fim: 31.697
+
+words: []
+data: {}
+numeros_ok: ["12", "40"]
