@@ -1,0 +1,32 @@
+# Relato: Apolo 13, 1970
+name: apollo13
+duration: 69.6
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 69.6}
+
+events:
+  t_tit: 0.3
+  d_vivos: 7.967
+  w_nave: 8.74
+  x_explodiu: 13.983
+  w_perde: 14.868
+  w_l1: 18.491
+  d_barco: 23.683
+  w_frio: 25.08
+  w_filtro: 29.092
+  w_l2: 35.232
+  w_adapt: 41.582
+  d_ideia: 44.6
+  w_ar: 48.589
+  w_l3: 51.052
+  d_calma: 52.583
+  w_mar: 57.168
+  w_fim: 62.261
+
+words: []
+data: {}
+numeros_ok: ["1970", "13"]
