@@ -1,0 +1,25 @@
+# Por que o fogo sobe
+name: fogo
+duration: 28.2
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 28.2}
+
+events:
+  t_tit: 0.3
+  w_vela: 3.063
+  w_ar: 5.247
+  w_balanca: 7.904
+  d_leve: 9.067
+  w_puxa: 11.296
+  w_oxi: 15.001
+  w_estacao: 18.454
+  d_redonda: 22.5
+  w_fim: 23.875
+
+words: []
+data: {}
+numeros_ok: []

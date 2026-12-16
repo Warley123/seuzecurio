@@ -1,0 +1,22 @@
+# O lugar mais fundo do mar
+name: fundo
+duration: 30.7
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 30.7}
+
+events:
+  t_tit: 0.3
+  w_marianas: 4.17
+  d_everest: 8.533
+  w_escuro: 13.304
+  d_1960: 19.1
+  w_bichos: 23.912
+  w_fim: 26.813
+
+words: []
+data: {}
+numeros_ok: []
