@@ -29,6 +29,8 @@
 - arcoiris (por dentro, 32 s, 3D): por que o arco-íris é curvo (luz dentro da gota)
 - buraco (e se, 36 s, 3D): e se cavassem um buraco até o outro lado da Terra (cerca de 40 min)
 - apollo13 (relato, 70 s, 3D): Apolo 13, 1970, filtro de ar improvisado
+- fundo (você sabia, 31 s, 3D): o lugar mais fundo do mar, fossa das Marianas (~11 mil m, Everest cabe)
+- fogo (por dentro, 28 s, 3D): por que o fogo sobe (ar quente é leve; chama redonda na estação espacial)
 
 ## Ideias (pegue daqui, confira os fatos antes)
 - Por que a gente sente frio na barriga
@@ -36,8 +38,6 @@
 - Por que o mar tem ondas
 - Por que a gente tem impressão digital
 - Por que as folhas mudam de cor
-- Qual o lugar mais fundo do mar
-- Por que o fogo sobe
 - Quantas estrelas dá pra ver a olho nu
 
 ## Relatos (histórias reais; confira datas e números antes)

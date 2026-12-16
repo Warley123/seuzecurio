@@ -387,5 +387,37 @@
    "tiktok": "6b20c96656bbeac77808c05f"
   },
   "obs": "YouTube recusado pelo Buffer (limite diario); falta agendar o YouTube"
+ },
+ {
+  "reel": "fundo",
+  "tipo": "curiosidade",
+  "categoria": "voce_sabia",
+  "video": "https://warley123.github.io/seuzecurio/videos/fundo.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/fundo.mp4",
+  "agendado_utc": "2026-12-17T15:00:00.000Z",
+  "duracao_s": 31.0,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b2219c67015302f331bc63e",
+   "tiktok": "6b2219c63bd148c2c9abf037",
+   "youtube": "6b2219c63926306790417609"
+  }
+ },
+ {
+  "reel": "fogo",
+  "tipo": "curiosidade",
+  "categoria": "por_dentro",
+  "video": "https://warley123.github.io/seuzecurio/videos/fogo.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/fogo.mp4",
+  "agendado_utc": "2026-12-17T23:00:00.000Z",
+  "duracao_s": 28.5,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b2219c7392630679041760a",
+   "tiktok": "6b2219c77015302f331bc63f"
+  },
+  "obs": "YouTube recusado pelo Buffer (limite de 1 por dia no YouTube); falta agendar o YouTube"
  }
 ]
