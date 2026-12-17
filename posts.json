@@ -435,5 +435,21 @@
    "tiktok": "6b236a25df101201b0d34030",
    "youtube": "6b236a25df101201b0d34031"
   }
+ },
+ {
+  "reel": "endurance",
+  "tipo": "relato",
+  "categoria": "relato",
+  "video": "https://warley123.github.io/seuzecurio/videos/endurance.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/endurance.mp4",
+  "agendado_utc": "2026-12-18T23:00:00.000Z",
+  "duracao_s": 69.4,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b236c537f34d5a51fd78b83",
+   "tiktok": "6b236c5bdf101201b0d3ae0a"
+  },
+  "obs": "YouTube recusado pelo Buffer (limite de 1 por dia no YouTube); falta agendar o YouTube"
  }
 ]

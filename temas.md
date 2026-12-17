@@ -32,6 +32,7 @@
 - fundo (você sabia, 31 s, 3D): o lugar mais fundo do mar, fossa das Marianas (~11 mil m, Everest cabe)
 - fogo (por dentro, 28 s, 3D): por que o fogo sobe (ar quente é leve; chama redonda na estação espacial)
 - pulo (e se, 31 s, 3D): e se todo mundo pulasse ao mesmo tempo (8 bi de pessoas ≈ 500 milhões t; Terra 10 trilhões de vezes mais pesada)
+- endurance (relato, 69 s, 3D): Shackleton e o Endurance, 28 homens presos no gelo, todos vivos (1914–1916)
 
 ## Ideias (pegue daqui, confira os fatos antes)
 - Por que a gente sente frio na barriga
@@ -43,7 +44,6 @@
 
 ## Relatos (histórias reais; confira datas e números antes)
 - Os meninos da caverna Tham Luang (Tailândia, 2018)
-- Shackleton e o navio Endurance preso no gelo: ninguém da tripulação morreu (1914–1916)
 - Violet Jessop: estava no Olympic, no Titanic e no Britannic quando cada um sofreu acidente
 - Pompeia (ano 79): o que matou de verdade e o que teria salvado
 - Tsutomu Yamaguchi: sobreviveu às bombas de Hiroshima e Nagasaki (1945)
