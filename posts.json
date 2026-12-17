@@ -419,5 +419,21 @@
    "tiktok": "6b2219c77015302f331bc63f"
   },
   "obs": "YouTube recusado pelo Buffer (limite de 1 por dia no YouTube); falta agendar o YouTube"
+ },
+ {
+  "reel": "pulo",
+  "tipo": "curiosidade",
+  "categoria": "e_se",
+  "video": "https://warley123.github.io/seuzecurio/videos/pulo.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/pulo.mp4",
+  "agendado_utc": "2026-12-18T15:00:00.000Z",
+  "duracao_s": 30.8,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b236a25f2e4ce8c6e5e97e5",
+   "tiktok": "6b236a25df101201b0d34030",
+   "youtube": "6b236a25df101201b0d34031"
+  }
  }
 ]

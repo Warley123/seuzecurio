@@ -31,6 +31,7 @@
 - apollo13 (relato, 70 s, 3D): Apolo 13, 1970, filtro de ar improvisado
 - fundo (você sabia, 31 s, 3D): o lugar mais fundo do mar, fossa das Marianas (~11 mil m, Everest cabe)
 - fogo (por dentro, 28 s, 3D): por que o fogo sobe (ar quente é leve; chama redonda na estação espacial)
+- pulo (e se, 31 s, 3D): e se todo mundo pulasse ao mesmo tempo (8 bi de pessoas ≈ 500 milhões t; Terra 10 trilhões de vezes mais pesada)
 
 ## Ideias (pegue daqui, confira os fatos antes)
 - Por que a gente sente frio na barriga
