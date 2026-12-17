@@ -1,0 +1,30 @@
+# Relato: Endurance e Shackleton, 1915
+name: endurance
+duration: 69.1
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 69.1}
+
+events:
+  t_tit: 0.3
+  d_vivos: 6.167
+  w_navio: 6.934
+  x_afundou: 9.683
+  w_l1: 12.509
+  w_ilha: 18.72
+  w_ajuda: 24.815
+  w_l2: 28.441
+  w_mar: 33.618
+  w_monte: 39.179
+  w_botes: 44.346
+  w_l3: 49.922
+  w_resgate: 56.089
+  d_vivos2: 61.15
+  w_fim: 61.905
+
+words: []
+data: {}
+numeros_ok: ["1915", "28", "22", "1916"]

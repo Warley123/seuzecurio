@@ -1,0 +1,25 @@
+# E se todo mundo pulasse ao mesmo tempo
+name: pulo
+duration: 30.5
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 30.5}
+
+events:
+  t_tit: 0.3
+  w_juntas: 3.239
+  d_oito: 3.85
+  w_peso: 7.671
+  d_quinhentos: 9.217
+  w_terra: 13.121
+  d_dez: 14.65
+  w_atomo: 16.396
+  w_volta: 21.227
+  w_fim: 25.761
+
+words: []
+data: {}
+numeros_ok: ["8", "500", "10"]
