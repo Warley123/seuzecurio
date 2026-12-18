@@ -451,5 +451,37 @@
    "tiktok": "6b236c5bdf101201b0d3ae0a"
   },
   "obs": "YouTube recusado pelo Buffer (limite de 1 por dia no YouTube); falta agendar o YouTube"
+ },
+ {
+  "reel": "estrelas",
+  "tipo": "curiosidade",
+  "categoria": "voce_sabia",
+  "video": "https://warley123.github.io/seuzecurio/videos/estrelas.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/estrelas.mp4",
+  "agendado_utc": "2026-12-19T15:00:00.000Z",
+  "duracao_s": 29.4,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b24bb5351188606e613f6df",
+   "tiktok": "6b24bb5451188606e613f6e0",
+   "youtube": "6b24bb54fe56bf747ceb0ab8"
+  }
+ },
+ {
+  "reel": "microondas",
+  "tipo": "curiosidade",
+  "categoria": "por_dentro",
+  "video": "https://warley123.github.io/seuzecurio/videos/microondas.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/microondas.mp4",
+  "agendado_utc": "2026-12-19T23:00:00.000Z",
+  "duracao_s": 26.5,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b24bb551944729d88ac80a6",
+   "tiktok": "6b24bb56c0c7ba1de178e891"
+  },
+  "obs": "YouTube recusado pelo Buffer (limite de 1 por dia no YouTube); falta agendar o YouTube"
  }
 ]
