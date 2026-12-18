@@ -1,0 +1,22 @@
+# Como o micro-ondas esquenta
+name: microondas
+duration: 26.5
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 26.5}
+
+events:
+  t_tit: 0.3
+  w_peca: 3.433
+  w_agua: 7.403
+  d_bilhoes: 13.55
+  w_calor: 15.734
+  w_rapido: 18.982
+  w_fim: 21.716
+
+words: []
+data: {}
+numeros_ok: [2]
