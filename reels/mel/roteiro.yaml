@@ -1,0 +1,23 @@
+# Você sabia que o mel quase nunca estraga
+name: mel
+duration: 27.6
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 27.6}
+
+events:
+  t_tit: 0.3
+  w_egito: 2.881
+  d_tres: 6.117
+  w_agua: 7.285
+  w_acido: 11.916
+  w_dura: 16.999
+  x_bebe: 20.677
+  w_fim: 23.592
+
+words: []
+data: {}
+numeros_ok: ["3000", "1"]

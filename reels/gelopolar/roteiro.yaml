@@ -1,0 +1,24 @@
+# E se todo o gelo da Antártida derretesse
+name: gelopolar
+duration: 29.9
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 29.9}
+
+events:
+  t_tit: 0.3
+  w_gelo: 3.051
+  d_noventa: 4.483
+  w_mar: 10.584
+  d_sessenta: 13.867
+  w_predio: 15.111
+  w_cidade: 17.782
+  w_calma: 20.933
+  w_fim: 25.197
+
+words: []
+data: {}
+numeros_ok: ["90", "4", "60", "20"]
