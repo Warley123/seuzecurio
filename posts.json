@@ -483,5 +483,37 @@
    "tiktok": "6b24bb56c0c7ba1de178e891"
   },
   "obs": "YouTube recusado pelo Buffer (limite de 1 por dia no YouTube); falta agendar o YouTube"
+ },
+ {
+  "reel": "gelopolar",
+  "tipo": "curiosidade",
+  "categoria": "e_se",
+  "video": "https://warley123.github.io/seuzecurio/videos/gelopolar.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/gelopolar.mp4",
+  "agendado_utc": "2026-12-20T15:00:00.000Z",
+  "duracao_s": 30.2,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b260cdc87352906befe5b4a",
+   "tiktok": "6b260cdda35e6e409d9edd08",
+   "youtube": "6b260cdd26775268ff28f0f1"
+  }
+ },
+ {
+  "reel": "mel",
+  "tipo": "curiosidade",
+  "categoria": "voce_sabia",
+  "video": "https://warley123.github.io/seuzecurio/videos/mel.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/mel.mp4",
+  "agendado_utc": "2026-12-20T23:00:00.000Z",
+  "duracao_s": 27.9,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b260ce44d1fecd24a879cdb",
+   "tiktok": "6b260ce5a35e6e409d9edda6"
+  },
+  "obs": "YouTube recusado pelo Buffer (limite de 1 por dia no YouTube); falta agendar o YouTube"
  }
 ]

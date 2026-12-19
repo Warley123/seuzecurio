@@ -35,6 +35,8 @@
 - endurance (relato, 69 s, 3D): Shackleton e o Endurance, 28 homens presos no gelo, todos vivos (1914–1916)
 - estrelas (você sabia, 29 s, 3D): quantas estrelas se vê a olho nu (~3 mil; Via Láctea centenas de bilhões)
 - microondas (por dentro, 27 s, 3D): como o micro-ondas esquenta (ondas balançam moléculas de água ~2,4 bi/s)
+- gelopolar (e se, 30 s, 3D): e se o gelo da Antártida derretesse (~60 m de mar a mais, prédio de 20 andares)
+- mel (você sabia, 28 s, 3D): por que o mel quase nunca estraga (pouca água, ácido, abelhas; não dar a bebê < 1 ano)
 
 ## Ideias (pegue daqui, confira os fatos antes)
 - Por que a gente sente frio na barriga
