@@ -1,0 +1,32 @@
+# Relato: os meninos da caverna Tham Luang, Tailândia, junho e julho de 2018
+name: tailandia
+duration: 72.0
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 72.0}
+
+events:
+  t_tit: 0.3
+  d_vivos: 6.583
+  w_caverna: 7.361
+  x_chuva: 11.633
+  w_alto: 14.1
+  w_l1: 18.897
+  w_med: 25.203
+  d_calmos: 28.467
+  w_agua: 30.654
+  w_achados: 37.244
+  d_achados: 42.617
+  w_l2: 43.351
+  w_l3: 48.802
+  w_saida: 55.063
+  w_livres: 60.206
+  d_livres: 64.383
+  w_fim: 65.182
+
+words: []
+data: {}
+numeros_ok: ["2018", "12", "13", "9"]
