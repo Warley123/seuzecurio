@@ -37,16 +37,16 @@
 - microondas (por dentro, 27 s, 3D): como o micro-ondas esquenta (ondas balançam moléculas de água ~2,4 bi/s)
 - gelopolar (e se, 30 s, 3D): e se o gelo da Antártida derretesse (~60 m de mar a mais, prédio de 20 andares)
 - mel (você sabia, 28 s, 3D): por que o mel quase nunca estraga (pouca água, ácido, abelhas; não dar a bebê < 1 ano)
+- ondas (por dentro, 28 s, 3D): por que o mar tem ondas (vento, água gira em círculos, energia viaja, fundo raso quebra)
+- tailandia (relato, 72 s, 3D): meninos da caverna Tham Luang, Tailândia, 2018 (ficar parado, meditar, equipe)
 
 ## Ideias (pegue daqui, confira os fatos antes)
 - Por que a gente sente frio na barriga
 - Por que bocejo pega (cuidado: ciência ainda discute, diga isso)
-- Por que o mar tem ondas
 - Por que a gente tem impressão digital
 - Por que as folhas mudam de cor
 
 ## Relatos (histórias reais; confira datas e números antes)
-- Os meninos da caverna Tham Luang (Tailândia, 2018)
 - Violet Jessop: estava no Olympic, no Titanic e no Britannic quando cada um sofreu acidente
 - Pompeia (ano 79): o que matou de verdade e o que teria salvado
 - Tsutomu Yamaguchi: sobreviveu às bombas de Hiroshima e Nagasaki (1945)

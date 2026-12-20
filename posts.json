@@ -515,5 +515,37 @@
    "tiktok": "6b260ce5a35e6e409d9edda6"
   },
   "obs": "YouTube recusado pelo Buffer (limite de 1 por dia no YouTube); falta agendar o YouTube"
+ },
+ {
+  "reel": "ondas",
+  "tipo": "curiosidade",
+  "categoria": "por_dentro",
+  "video": "https://warley123.github.io/seuzecurio/videos/ondas.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/ondas.mp4",
+  "agendado_utc": "2026-12-21T15:00:00.000Z",
+  "duracao_s": 28.2,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b275ece8853afb10b09eb7f",
+   "tiktok": "6b275ececdca2b4c2a5d99a8",
+   "youtube": "6b275ecf544619e160e29711"
+  }
+ },
+ {
+  "reel": "tailandia",
+  "tipo": "relato",
+  "categoria": "relato",
+  "video": "https://warley123.github.io/seuzecurio/videos/tailandia.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/tailandia.mp4",
+  "agendado_utc": "2026-12-21T23:00:00.000Z",
+  "duracao_s": 72.0,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b27645f425e7504c4813e58",
+   "tiktok": "6b27645f8853afb10b0b9eae"
+  },
+  "obs": "YouTube recusado pelo Buffer (limite de 1 por dia no YouTube); falta agendar o YouTube"
  }
 ]
