@@ -1,0 +1,25 @@
+# Por dentro: por que o mar tem ondas
+name: ondas
+duration: 27.9
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 27.9}
+
+events:
+  t_tit: 0.3
+  w_vento: 2.04
+  w_forte: 6.553
+  w_dentro: 11.118
+  d_gira: 14.233
+  w_energia: 16.06
+  d_energia: 16.883
+  w_praia: 20.262
+  x_quebra: 23.35
+  w_fim: 23.965
+
+words: []
+data: {}
+numeros_ok: []
