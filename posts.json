@@ -544,8 +544,42 @@
   "capa": true,
   "buffer_ids": {
    "instagram": "6b27645f425e7504c4813e58",
-   "tiktok": "6b27645f8853afb10b0b9eae"
+   "tiktok": "6b27645f8853afb10b0b9eae",
+   "youtube": "6b28b2050a2e7b2b42bd7334"
   },
-  "obs": "YouTube recusado pelo Buffer (limite de 1 por dia no YouTube); falta agendar o YouTube"
+  "obs": "YouTube agendado para 2026-12-24T15:00Z (limite de 1 por dia no YouTube)"
+ },
+ {
+  "reel": "chuva",
+  "tipo": "curiosidade",
+  "categoria": "e_se",
+  "video": "https://warley123.github.io/seuzecurio/videos/chuva.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/chuva.mp4",
+  "agendado_utc": "2026-12-22T15:00:00.000Z",
+  "duracao_s": 30.0,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b28b17869ca630ae2737b70",
+   "tiktok": "6b28b179544619e1605f77b3",
+   "youtube": "6b28b1791ade8fa540e71948"
+  }
+ },
+ {
+  "reel": "digital",
+  "tipo": "curiosidade",
+  "categoria": "voce_sabia",
+  "video": "https://warley123.github.io/seuzecurio/videos/digital.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/digital.mp4",
+  "agendado_utc": "2026-12-22T23:00:00.000Z",
+  "duracao_s": 25.4,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b28b1fb544619e1605f93eb",
+   "tiktok": "6b28b1fc69ca630ae273a415",
+   "youtube": "6b28b204f2c012c1b7a4fdcf"
+  },
+  "obs": "YouTube agendado para 2026-12-23T15:00Z (limite de 1 por dia no YouTube)"
  }
 ]

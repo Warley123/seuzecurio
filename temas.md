@@ -39,11 +39,12 @@
 - mel (você sabia, 28 s, 3D): por que o mel quase nunca estraga (pouca água, ácido, abelhas; não dar a bebê < 1 ano)
 - ondas (por dentro, 28 s, 3D): por que o mar tem ondas (vento, água gira em círculos, energia viaja, fundo raso quebra)
 - tailandia (relato, 72 s, 3D): meninos da caverna Tham Luang, Tailândia, 2018 (ficar parado, meditar, equipe)
+- chuva (e se, 30 s, 3D): e se a chuva caísse sem o ar (gota a 2 mil m; ~30 km/h hoje; ~700 km/h sem ar)
+- digital (você sabia, 25 s, 3D): nem gêmeos idênticos têm a mesma impressão digital (forma na barriga; genes + movimento + líquido)
 
 ## Ideias (pegue daqui, confira os fatos antes)
 - Por que a gente sente frio na barriga
 - Por que bocejo pega (cuidado: ciência ainda discute, diga isso)
-- Por que a gente tem impressão digital
 - Por que as folhas mudam de cor
 
 ## Relatos (histórias reais; confira datas e números antes)

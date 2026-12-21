@@ -15,3 +15,13 @@ Posts já no ar: de 6 a 13/12 (os de 13/12 ainda estão zerados, saíram há pou
 - **Fracos**: polvo (YouTube 159, Instagram 3) e nuvem (YouTube 249). Temas "difíceis de imaginar" perdem. Os que todo mundo já viu (céu, gelo, raio, cebola, Lua) ganham.
 - Ninguém compartilhou ainda (quase tudo zero): o pedido de "manda pra quem..." não está convertendo.
 - Próximos passos: mais fenômenos do dia a dia (arco-íris, Lua, fogo, ondas) e relatos de uma pessoa só contra a natureza (como a Juliane). Reels desta rodada: "Lua mostra o mesmo lado" e "arco-íris curvo".
+
+## Análise de 21/12/2026 (segunda)
+Posts no ar de 3 a 20/12 (os de 20/12 à noite ainda estão começando).
+- **YouTube** segue na frente: de 860 a 1.380 visualizações nas curiosidades de fenômenos do dia a dia (Lua, raio, cebola, mar salgado, céu azul, gelo, pimenta, gato, buraco no planeta). Instagram fica entre 90 e 225 e TikTok entre 75 e 520, sem muita diferença entre os temas.
+- **Melhores**: "ossos do bebê" (TikTok 520, 30 reações), "raio" (TikTok 476 e YouTube 1.245), "Lua" (YouTube 1.378), "mar salgado" (os três: Instagram 225, TikTok 431, YouTube 1.236) e "Juliane" (YouTube 1.264, 41 reações).
+- **Fracos**: relatos de grupo e de gelo/mina (Endurance 61 no Instagram e 81 no TikTok; mineiros 61 no YouTube; vulcão 324), "polvo" (159), "nuvem" (250), "E se o gelo derretesse" (74 no TikTok). Cenas distantes e temas abstratos perdem.
+- **"E se..."** deram resultado irregular: "Terra parou" e "Lua sumisse" foram bem; "pulo", "Sol apagasse" e "gelo da Antártida" ficaram abaixo. Funcionam melhor quando a pessoa aparece perto, na cena.
+- Quase ninguém comenta ou compartilha; as reações vêm de curtidas. O pedido final ainda não converte.
+- **Atenção**: o Buffer só deixa 1 post de YouTube por dia, então um dos posts de YouTube de cada dia precisa ir para outro dia.
+- Próximos passos: mais curiosidades do corpo e do dia a dia com gancho forte e uma pessoa perto da câmera (digital, frio na barriga, folhas), e relatos de uma pessoa só (Violet Jessop, Yamaguchi) em vez de grupos.
