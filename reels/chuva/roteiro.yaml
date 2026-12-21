@@ -1,0 +1,26 @@
+# E se a chuva caísse sem o ar
+name: chuva
+duration: 30.0
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 30.0}
+
+events:
+  t_tit: 0.3
+  w_nuvem: 2.607
+  d_dois: 4.9
+  w_hoje: 6.481
+  d_trinta: 9.017
+  w_sem: 11.797
+  d_setecentos: 14.483
+  w_pedra: 16.416
+  x_guarda: 20.617
+  w_ar: 21.357
+  w_fim: 25.589
+
+words: []
+data: {}
+numeros_ok: []

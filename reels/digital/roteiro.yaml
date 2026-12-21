@@ -1,0 +1,22 @@
+# Impressão digital: nem gêmeos têm igual
+name: digital
+duration: 25.4
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 25.4}
+
+events:
+  t_tit: 0.3
+  w_barriga: 4.462
+  w_genes: 8.304
+  d_gemeos: 13.65
+  w_volta: 17.062
+  d_cresce: 19.883
+  w_fim: 20.976
+
+words: []
+data: {}
+numeros_ok: []
