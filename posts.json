@@ -598,5 +598,22 @@
    "youtube": "6b2a024e63db521ce122b912"
   },
   "obs": "YouTube agendado para 2026-12-25T15:00Z (limite de 1 por dia no YouTube)"
+ },
+ {
+  "reel": "jessop",
+  "tipo": "relato",
+  "categoria": "relato",
+  "video": "https://warley123.github.io/seuzecurio/videos/jessop.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/jessop.mp4",
+  "agendado_utc": "2026-12-23T23:00:00.000Z",
+  "duracao_s": 68.7,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b2a046eb3b57be55d1cf72a",
+   "tiktok": "6b2a046fb3fbd43a63b500f6",
+   "youtube": "6b2a0472b3fbd43a63b50140"
+  },
+  "obs": "YouTube agendado para 2026-12-26T15:00Z (limite de 1 por dia no YouTube)"
  }
 ]
