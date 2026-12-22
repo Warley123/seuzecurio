@@ -41,6 +41,8 @@
 - tailandia (relato, 72 s, 3D): meninos da caverna Tham Luang, Tailândia, 2018 (ficar parado, meditar, equipe)
 - chuva (e se, 30 s, 3D): e se a chuva caísse sem o ar (gota a 2 mil m; ~30 km/h hoje; ~700 km/h sem ar)
 - digital (você sabia, 25 s, 3D): nem gêmeos idênticos têm a mesma impressão digital (forma na barriga; genes + movimento + líquido)
+- pipoca (por dentro, 29 s, 3D): por que o milho vira pipoca (gota de água vira vapor, ~180 °C, pressão ~9x, estoura e vira do avesso)
+- jessop (relato, ~69 s, 3D): Violet Jessop, Olympic 1911, Titanic 1912, Britannic 1916 (obedecer e sair cedo, afastar do navio, calma)
 
 ## Ideias (pegue daqui, confira os fatos antes)
 - Por que a gente sente frio na barriga
@@ -48,6 +50,5 @@
 - Por que as folhas mudam de cor
 
 ## Relatos (histórias reais; confira datas e números antes)
-- Violet Jessop: estava no Olympic, no Titanic e no Britannic quando cada um sofreu acidente
 - Pompeia (ano 79): o que matou de verdade e o que teria salvado
 - Tsutomu Yamaguchi: sobreviveu às bombas de Hiroshima e Nagasaki (1945)

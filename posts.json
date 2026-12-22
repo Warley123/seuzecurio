@@ -581,5 +581,22 @@
    "youtube": "6b28b204f2c012c1b7a4fdcf"
   },
   "obs": "YouTube agendado para 2026-12-23T15:00Z (limite de 1 por dia no YouTube)"
+ },
+ {
+  "reel": "pipoca",
+  "tipo": "curiosidade",
+  "categoria": "por_dentro",
+  "video": "https://warley123.github.io/seuzecurio/videos/pipoca.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/pipoca.mp4",
+  "agendado_utc": "2026-12-23T15:00:00.000Z",
+  "duracao_s": 29.2,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b2a023a63db521ce122a9af",
+   "tiktok": "6b2a023ab3fbd43a63b42fd1",
+   "youtube": "6b2a024e63db521ce122b912"
+  },
+  "obs": "YouTube agendado para 2026-12-25T15:00Z (limite de 1 por dia no YouTube)"
  }
 ]

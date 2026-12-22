@@ -1,0 +1,32 @@
+# Relato: Violet Jessop, sobrevivente de três naufrágios
+name: jessop
+duration: 68.7
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 68.7}
+
+events:
+  t_tit: 0.3
+  d_tres: 6.5
+  w_violet: 7.168
+  w_olympic: 12.309
+  w_titanic: 17.356
+  x_gelo: 20.933
+  w_l1: 22.524
+  w_bebe: 28.212
+  w_britannic: 34.116
+  w_mina: 40.039
+  x_mina: 40.75
+  w_l2: 43.955
+  w_helice: 49.93
+  d_pulou: 53.383
+  w_l3: 56.954
+  d_calma: 58.467
+  w_fim: 62.413
+
+words: []
+data: {}
+numeros_ok: ["1911", "1912", "1916", "83"]
