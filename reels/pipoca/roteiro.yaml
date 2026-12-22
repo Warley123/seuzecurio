@@ -1,0 +1,25 @@
+# Por dentro: por que o milho vira pipoca
+name: pipoca
+duration: 29.2
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 29.2}
+
+events:
+  t_tit: 0.3
+  w_agua: 2.154
+  w_calor: 7.325
+  d_vapor: 11.65
+  w_pressao: 12.21
+  d_nove: 15.25
+  w_pof: 17.047
+  t_pof: 19.85
+  w_fofa: 21.959
+  w_fim: 25.23
+
+words: []
+data: {}
+numeros_ok: ["180", "9", "25"]
