@@ -43,11 +43,12 @@
 - digital (você sabia, 25 s, 3D): nem gêmeos idênticos têm a mesma impressão digital (forma na barriga; genes + movimento + líquido)
 - pipoca (por dentro, 29 s, 3D): por que o milho vira pipoca (gota de água vira vapor, ~180 °C, pressão ~9x, estoura e vira do avesso)
 - jessop (relato, ~69 s, 3D): Violet Jessop, Olympic 1911, Titanic 1912, Britannic 1916 (obedecer e sair cedo, afastar do navio, calma)
+- solaviao (e se, 26 s, 3D): e se um avião voasse até o Sol (~150 mi km, ~900 km/h, ~19 anos; sem ar no espaço; calor derrete; foguete)
+- folhas (você sabia, 27 s, 3D): por que as folhas mudam de cor (amarelo já existe; clorofila esconde; vermelho é fabricado)
 
 ## Ideias (pegue daqui, confira os fatos antes)
 - Por que a gente sente frio na barriga
 - Por que bocejo pega (cuidado: ciência ainda discute, diga isso)
-- Por que as folhas mudam de cor
 
 ## Relatos (histórias reais; confira datas e números antes)
 - Pompeia (ano 79): o que matou de verdade e o que teria salvado

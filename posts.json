@@ -615,5 +615,39 @@
    "youtube": "6b2a0472b3fbd43a63b50140"
   },
   "obs": "YouTube agendado para 2026-12-26T15:00Z (limite de 1 por dia no YouTube)"
+ },
+ {
+  "reel": "solaviao",
+  "tipo": "curiosidade",
+  "categoria": "e_se",
+  "video": "https://warley123.github.io/seuzecurio/videos/solaviao.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/solaviao.mp4",
+  "agendado_utc": "2026-12-24T15:00:00.000Z",
+  "duracao_s": 25.8,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b2b5319c966e5f43c0a5ed0",
+   "tiktok": "6b2b531926d3a0dbe5670d26",
+   "youtube": "6b2b531fe4cc67a486e7a0d6"
+  },
+  "obs": "YouTube agendado para 2026-12-27T15:00Z (limite de 1 por dia no YouTube)"
+ },
+ {
+  "reel": "folhas",
+  "tipo": "curiosidade",
+  "categoria": "voce_sabia",
+  "video": "https://warley123.github.io/seuzecurio/videos/folhas.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/folhas.mp4",
+  "agendado_utc": "2026-12-24T23:00:00.000Z",
+  "duracao_s": 26.9,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b2b5320a30292cd834ac751",
+   "tiktok": "6b2b532026d3a0dbe5670f6d",
+   "youtube": "6b2b5321e4cc67a486e7a159"
+  },
+  "obs": "YouTube agendado para 2026-12-28T15:00Z (limite de 1 por dia no YouTube)"
  }
 ]
