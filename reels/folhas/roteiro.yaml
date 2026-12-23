@@ -1,0 +1,25 @@
+# Por que as folhas mudam de cor
+name: folhas
+duration: 26.9
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 26.9}
+
+events:
+  t_tit: 0.3
+  w_verde: 4.301
+  d_clorofila: 6.45
+  w_frio: 9.62
+  d_para: 12.35
+  w_cores: 13.924
+  d_amarelo: 16.233
+  w_verm: 18.977
+  d_nova: 21.867
+  w_fim: 22.933
+
+words: []
+data: {}
+numeros_ok: []

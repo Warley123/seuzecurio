@@ -1,0 +1,26 @@
+# E se um avião voasse até o Sol
+name: solaviao
+duration: 25.5
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 25.5}
+
+events:
+  t_tit: 0.3
+  w_longe: 2.267
+  d_cento: 2.95
+  w_aviao: 6.047
+  d_novecentos: 7.883
+  w_anos: 9.769
+  d_dezenove: 11.717
+  w_nem: 13.657
+  x_derreteria: 17.2
+  w_foguete: 18.308
+  w_fim: 21.456
+
+words: []
+data: {}
+numeros_ok: []
