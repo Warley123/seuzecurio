@@ -45,6 +45,8 @@
 - jessop (relato, ~69 s, 3D): Violet Jessop, Olympic 1911, Titanic 1912, Britannic 1916 (obedecer e sair cedo, afastar do navio, calma)
 - solaviao (e se, 26 s, 3D): e se um avião voasse até o Sol (~150 mi km, ~900 km/h, ~19 anos; sem ar no espaço; calor derrete; foguete)
 - folhas (você sabia, 27 s, 3D): por que as folhas mudam de cor (amarelo já existe; clorofila esconde; vermelho é fabricado)
+- bussola (por dentro, 28 s, 3D): como a bússola acha o norte (agulha é ímã; Terra é ímã gigante pelo ferro líquido do núcleo; ímã/ferro perto engana)
+- poonlim (relato, 69 s, 3D): Poon Lim, 133 dias numa balsa no Atlântico (1942–43): água da chuva, anzol de mola, nós na corda; achado por pescadores brasileiros perto do Pará
 
 ## Ideias (pegue daqui, confira os fatos antes)
 - Por que a gente sente frio na barriga

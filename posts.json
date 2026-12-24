@@ -649,5 +649,39 @@
    "youtube": "6b2b5321e4cc67a486e7a159"
   },
   "obs": "YouTube agendado para 2026-12-28T15:00Z (limite de 1 por dia no YouTube)"
+ },
+ {
+  "reel": "bussola",
+  "tipo": "curiosidade",
+  "categoria": "por_dentro",
+  "video": "https://warley123.github.io/seuzecurio/videos/bussola.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/bussola.mp4",
+  "agendado_utc": "2026-12-25T15:00:00.000Z",
+  "duracao_s": 28.5,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b2ca593b187c1e57c9b69d7",
+   "tiktok": "6b2ca5942880381f193507fe",
+   "youtube": "6b2ca600f3f624c49fbb127a"
+  },
+  "obs": "YouTube agendado para 2026-12-29T15:00Z (limite de 1 por dia no YouTube)"
+ },
+ {
+  "reel": "poonlim",
+  "tipo": "relato",
+  "categoria": "relato",
+  "video": "https://warley123.github.io/seuzecurio/videos/poonlim.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/poonlim.mp4",
+  "agendado_utc": "2026-12-25T23:00:00.000Z",
+  "duracao_s": 69.0,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b2ca7c32880381f1935b86d",
+   "tiktok": "6b2ca7c3cf4001168b5660e0",
+   "youtube": "6b2ca7cca67e7d5caa6fd86b"
+  },
+  "obs": "YouTube agendado para 2026-12-30T15:00Z (limite de 1 por dia no YouTube)"
  }
 ]
