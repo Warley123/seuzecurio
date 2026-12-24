@@ -1,0 +1,30 @@
+# Relato: Poon Lim, 133 dias sozinho numa balsa
+name: poonlim
+duration: 69.0
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 69.0}
+
+events:
+  t_tit: 0.3
+  d_dias: 2.333
+  w_poon: 7.431
+  w_navio: 11.946
+  x_afunda: 16.45
+  w_balsa: 18.213
+  w_comida: 22.354
+  w_l1: 26.845
+  w_l2: 32.664
+  w_l3: 39.128
+  w_longe: 45.97
+  w_resgate: 51.486
+  d_vivo: 57.5
+  w_medalha: 58.101
+  w_fim: 62.834
+
+words: []
+data: {}
+numeros_ok: ["133", "1942", "1943", "72", "2,5"]
