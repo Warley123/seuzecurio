@@ -1,0 +1,25 @@
+# Por dentro: como a bússola acha o norte
+name: bussola
+duration: 28.5
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 28.5}
+
+events:
+  t_tit: 0.3
+  w_agulha: 2.737
+  w_terra: 6.31
+  d_ima: 7.883
+  w_gira: 11.247
+  d_norte: 15.3
+  w_pilha: 15.966
+  w_erra: 19.706
+  x_erra: 23.317
+  w_fim: 24.012
+
+words: []
+data: {}
+numeros_ok: []
