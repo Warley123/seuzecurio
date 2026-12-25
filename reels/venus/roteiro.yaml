@@ -1,0 +1,25 @@
+# Em Vênus o dia dura mais que o ano
+name: venus
+duration: 24.4
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 24.4}
+
+events:
+  t_tit: 0.3
+  w_dia: 3.387
+  d_243: 6.483
+  w_ano: 9.122
+  d_225: 11.067
+  w_mais: 13.327
+  d_mais: 14.717
+  w_contra: 16.188
+  d_oeste: 19.4
+  w_fim: 20.087
+
+words: []
+data: {}
+numeros_ok: ["243", "225"]
