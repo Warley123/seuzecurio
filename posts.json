@@ -683,5 +683,39 @@
    "youtube": "6b2ca7cca67e7d5caa6fd86b"
   },
   "obs": "YouTube agendado para 2026-12-30T15:00Z (limite de 1 por dia no YouTube)"
+ },
+ {
+  "reel": "luz",
+  "tipo": "curiosidade",
+  "categoria": "e_se",
+  "video": "https://warley123.github.io/seuzecurio/videos/luz.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/luz.mp4",
+  "agendado_utc": "2026-12-26T15:00:00.000Z",
+  "duracao_s": 25.3,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b2df5111190b2fe84727744",
+   "tiktok": "6b2df5126a8dfd2bf7a17887",
+   "youtube": "6b2df53c1444d0e1aa2676a8"
+  },
+  "obs": "YouTube agendado para 2026-12-31T15:00Z (limite de 1 por dia no YouTube)"
+ },
+ {
+  "reel": "venus",
+  "tipo": "curiosidade",
+  "categoria": "voce_sabia",
+  "video": "https://warley123.github.io/seuzecurio/videos/venus.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/venus.mp4",
+  "agendado_utc": "2026-12-26T23:00:00.000Z",
+  "duracao_s": 24.7,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b2df545b153ef714d05b66a",
+   "tiktok": "6b2df5463b7750b7ea69093a",
+   "youtube": "6b2df5469150bd720a1ae55b"
+  },
+  "obs": "YouTube agendado para 2027-01-01T15:00Z (limite de 1 por dia no YouTube)"
  }
 ]
