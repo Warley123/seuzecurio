@@ -49,6 +49,8 @@
 - poonlim (relato, 69 s, 3D): Poon Lim, 133 dias numa balsa no Atlântico (1942–43): água da chuva, anzol de mola, nós na corda; achado por pescadores brasileiros perto do Pará
 - luz (e se, 25 s, 3D): e se viajasse na velocidade da luz (~300 mil km/s; 7,5 voltas na Terra por segundo; Lua ~1,3 s; avião ~2 dias por volta)
 - venus (você sabia, 25 s, 3D): em Vênus o dia (243 dias terrestres) é maior que o ano (225); gira ao contrário, Sol nasce no oeste
+- paraquedas (por dentro, 28 s, 3D): como o paraquedas segura a queda (~200 km/h em queda livre; copa enche de ar; o ar empurra de volta; ~20 km/h; cordas dirigem)
+- gravidade (e se, 27 s, 3D): e se a gravidade ficasse pela metade (peso metade, pulo dobro, queda mais lenta, ossos e músculos enfraquecem, astronautas se exercitam)
 
 ## Ideias (pegue daqui, confira os fatos antes)
 - Por que a gente sente frio na barriga

@@ -717,5 +717,39 @@
    "youtube": "6b2df5469150bd720a1ae55b"
   },
   "obs": "YouTube agendado para 2027-01-01T15:00Z (limite de 1 por dia no YouTube)"
+ },
+ {
+  "reel": "paraquedas",
+  "tipo": "curiosidade",
+  "categoria": "por_dentro",
+  "video": "https://warley123.github.io/seuzecurio/videos/paraquedas.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/paraquedas.mp4",
+  "agendado_utc": "2026-12-27T15:00:00.000Z",
+  "duracao_s": 27.5,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b2f472a20526577bba280a2",
+   "tiktok": "6b2f472b3b7750b7ead693d9",
+   "youtube": "6b2f47813b7750b7ead6a088"
+  },
+  "obs": "YouTube agendado para 2027-01-02T15:00Z (limite de 1 por dia no YouTube)"
+ },
+ {
+  "reel": "gravidade",
+  "tipo": "curiosidade",
+  "categoria": "e_se",
+  "video": "https://warley123.github.io/seuzecurio/videos/gravidade.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/gravidade.mp4",
+  "agendado_utc": "2026-12-27T23:00:00.000Z",
+  "duracao_s": 26.6,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b2f472c9150bd720a88542a",
+   "tiktok": "6b2f472c3b7750b7ead693da",
+   "youtube": "6b2f478173b72b98a4f6a21e"
+  },
+  "obs": "YouTube agendado para 2027-01-03T15:00Z (limite de 1 por dia no YouTube)"
  }
 ]
