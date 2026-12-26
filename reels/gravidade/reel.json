@@ -1,0 +1,3 @@
+{"titulo":"E se a gravidade ficasse pela metade","musica":"aventura",
+ "eventos":[["w_peso","#2"],["d_metade","metade"],["w_pulo","#3"],["d_dobro","dobro"],["w_bola","#4"],["w_ossos","#5"],["w_astro","#6"],["w_fim","#7"]],
+ "numeros_ok":["2"]}

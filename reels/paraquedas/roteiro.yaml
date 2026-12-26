@@ -1,0 +1,24 @@
+# Por dentro: como o paraquedas funciona
+name: paraquedas
+duration: 27.5
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 27.5}
+
+events:
+  t_tit: 0.3
+  w_queda: 3.066
+  d_duzentos: 4.967
+  w_copa: 6.752
+  w_ar: 11.037
+  w_lento: 16.312
+  d_vinte: 17.267
+  w_cordas: 19.746
+  w_fim: 23.35
+
+words: []
+data: {}
+numeros_ok: ["200", "20"]

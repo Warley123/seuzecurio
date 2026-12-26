@@ -1,0 +1,24 @@
+# E se a gravidade ficasse pela metade
+name: gravidade
+duration: 26.6
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 26.6}
+
+events:
+  t_tit: 0.3
+  w_peso: 3.277
+  d_metade: 4.183
+  w_pulo: 7.109
+  d_dobro: 9.75
+  w_bola: 10.77
+  w_ossos: 14.024
+  w_astro: 18.24
+  w_fim: 22.18
+
+words: []
+data: {}
+numeros_ok: ["2"]
