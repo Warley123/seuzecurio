@@ -751,5 +751,39 @@
    "youtube": "6b2f478173b72b98a4f6a21e"
   },
   "obs": "YouTube agendado para 2027-01-03T15:00Z (limite de 1 por dia no YouTube)"
+ },
+ {
+  "reel": "eiffel",
+  "tipo": "curiosidade",
+  "categoria": "voce_sabia",
+  "video": "https://warley123.github.io/seuzecurio/videos/eiffel.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/eiffel.mp4",
+  "agendado_utc": "2026-12-28T15:00:00.000Z",
+  "duracao_s": 25.0,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b309a153b7750b7ea4d9287",
+   "tiktok": "6b309a15c0bef71c690f0f35",
+   "youtube": "6b309a746a8dfd2bf788aff7"
+  },
+  "obs": "YouTube agendado para 2027-01-04T15:00Z (limite de 1 por dia no YouTube)"
+ },
+ {
+  "reel": "hudson",
+  "tipo": "relato",
+  "categoria": "relato",
+  "video": "https://warley123.github.io/seuzecurio/videos/hudson.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/hudson.mp4",
+  "agendado_utc": "2026-12-28T23:00:00.000Z",
+  "duracao_s": 61.5,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b309c883b7750b7ea4e793c",
+   "tiktok": "6b309c8a08ffecf39ec6cf9f",
+   "youtube": "6b309c8a37f76de5f0c547b4"
+  },
+  "obs": "YouTube agendado para 2027-01-05T15:00Z (limite de 1 por dia no YouTube)"
  }
 ]

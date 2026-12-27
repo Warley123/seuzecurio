@@ -51,6 +51,8 @@
 - venus (você sabia, 25 s, 3D): em Vênus o dia (243 dias terrestres) é maior que o ano (225); gira ao contrário, Sol nasce no oeste
 - paraquedas (por dentro, 28 s, 3D): como o paraquedas segura a queda (~200 km/h em queda livre; copa enche de ar; o ar empurra de volta; ~20 km/h; cordas dirigem)
 - gravidade (e se, 27 s, 3D): e se a gravidade ficasse pela metade (peso metade, pulo dobro, queda mais lenta, ossos e músculos enfraquecem, astronautas se exercitam)
+- eiffel (você sabia, 25 s, 3D): a Torre Eiffel fica até ~15 cm mais alta no verão (ferro dilata; topo se inclina para longe do Sol)
+- hudson (relato, 61 s, 3D): pouso no rio Hudson, 15/01/2009, 155 vivos (ouvir a tripulação, sair com calma, barcas por perto)
 
 ## Ideias (pegue daqui, confira os fatos antes)
 - Por que a gente sente frio na barriga
