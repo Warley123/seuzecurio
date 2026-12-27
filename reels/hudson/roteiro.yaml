@@ -1,0 +1,30 @@
+# Relato: o pouso no rio Hudson, 155 vivos
+name: hudson
+duration: 61.5
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 61.5}
+
+events:
+  t_tit: 0.3
+  d_155: 3.833
+  w_nova: 6.296
+  w_sully: 9.638
+  x_gansos: 14.45
+  w_sem: 17.115
+  w_rio: 21.596
+  w_gelo: 24.257
+  w_l1: 27.781
+  w_l2: 33.889
+  w_l3: 38.472
+  w_ultimo: 43.958
+  w_todos: 49.121
+  d_vivos: 49.383
+  w_fim: 54.72
+
+words: []
+data: {}
+numeros_ok: ["155", "2009", "15"]
