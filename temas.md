@@ -53,6 +53,8 @@
 - gravidade (e se, 27 s, 3D): e se a gravidade ficasse pela metade (peso metade, pulo dobro, queda mais lenta, ossos e músculos enfraquecem, astronautas se exercitam)
 - eiffel (você sabia, 25 s, 3D): a Torre Eiffel fica até ~15 cm mais alta no verão (ferro dilata; topo se inclina para longe do Sol)
 - hudson (relato, 61 s, 3D): pouso no rio Hudson, 15/01/2009, 155 vivos (ouvir a tripulação, sair com calma, barcas por perto)
+- sabao (por dentro, 32 s, 3D): como o sabão tira a gordura (molécula com duas pontas, bolinha de sujeira, água leva pro ralo; ~20 s de lavagem)
+- luaperto (e se, 26 s, 3D): e se a Lua ficasse na metade da distância (384 mil km; dobro da largura; marés ~8x; chão sobe e desce mais)
 
 ## Ideias (pegue daqui, confira os fatos antes)
 - Por que a gente sente frio na barriga

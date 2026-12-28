@@ -25,3 +25,13 @@ Posts no ar de 3 a 20/12 (os de 20/12 à noite ainda estão começando).
 - Quase ninguém comenta ou compartilha; as reações vêm de curtidas. O pedido final ainda não converte.
 - **Atenção**: o Buffer só deixa 1 post de YouTube por dia, então um dos posts de YouTube de cada dia precisa ir para outro dia.
 - Próximos passos: mais curiosidades do corpo e do dia a dia com gancho forte e uma pessoa perto da câmera (digital, frio na barriga, folhas), e relatos de uma pessoa só (Violet Jessop, Yamaguchi) em vez de grupos.
+
+## Análise de 28/12/2026 (segunda)
+Posts no ar de 21 a 27/12 (os de 27/12 ainda estão começando).
+- **YouTube** continua na frente: "gêmeos e impressão digital" (1.227), "E se a chuva caísse sem o ar" (1.166), "mar tem ondas" (1.014) e "pipoca" (773). Os relatos de grupo (meninos da caverna, 193) e de naufrágios (Jessop, 67) foram fracos.
+- **Instagram**: quase tudo entre 115 e 190. Destaques: "E se a chuva caísse sem o ar" (1.063 visualizações, 19 reações, bem acima do normal) e "bússola" (355).
+- **TikTok**: "E se um avião voasse até o Sol" (415), "chuva sem o ar" (355, 17 reações) e "mar tem ondas" (331). Poucos pontos de atenção: nenhuma rede teve compartilhamento.
+- **Melhor da semana**: "E se a chuva caísse sem o ar" foi bem nas três redes. "E se..." com um perigo que dá para imaginar (gota de chuva a 700 km/h) funciona; fenômenos do dia a dia (ondas, pipoca, digital) também.
+- **Fracos**: relatos de grupo e de navio (caverna, Jessop, Poon Lim no TikTok), Vênus (88 no TikTok).
+- **Aviso**: o YouTube só aceita 10 posts agendados ao mesmo tempo no total; o 11º foi recusado.
+- Próximos passos: mais "E se..." com perigo visível perto da pessoa, mais fenômenos de cozinha e casa (esta rodada: sabão), e relatos só de uma pessoa em ação.
