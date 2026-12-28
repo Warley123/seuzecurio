@@ -1,0 +1,25 @@
+# E se a Lua chegasse mais perto
+name: luaperto
+duration: 26.3
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 26.3}
+
+events:
+  t_tit: 0.3
+  w_dist: 3.358
+  d_mil: 5.933
+  w_grande: 7.337
+  d_dobro: 10.117
+  w_mare: 11.313
+  d_oito: 12.883
+  w_chao: 16.081
+  w_longe: 19.194
+  w_fim: 22.443
+
+words: []
+data: {}
+numeros_ok: ["384", "2", "8"]

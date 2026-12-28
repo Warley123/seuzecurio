@@ -1,0 +1,24 @@
+# Por dentro: como o sabão tira a gordura
+name: sabao
+duration: 31.5
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 31.5}
+
+events:
+  t_tit: 0.3
+  w_agua: 3.514
+  w_mol: 8.198
+  d_duas: 9.433
+  w_bola: 13.249
+  w_ralo: 18.426
+  w_mao: 22.752
+  d_vinte: 24.7
+  w_fim: 26.867
+
+words: []
+data: {}
+numeros_ok: ["20"]
