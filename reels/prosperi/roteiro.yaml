@@ -1,0 +1,31 @@
+# Relato: Mauro Prosperi perdido no Saara
+name: prosperi
+duration: 61.5
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 61.5}
+
+events:
+  t_tit: 0.3
+  d_nove: 2.95
+  w_marrocos: 5.667
+  w_prova: 9.134
+  w_tempestade: 14.571
+  w_perdido: 19.207
+  w_arg: 22.842
+  x_errado: 23.683
+  w_agua: 28.082
+  w_l1: 30.592
+  w_l2: 35.764
+  w_l3: 41.016
+  w_nomades: 46.113
+  w_vivo: 49.97
+  d_vivo: 54.2
+  w_fim: 54.802
+
+words: []
+data: {}
+numeros_ok: ["1994"]
