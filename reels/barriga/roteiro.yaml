@@ -1,0 +1,22 @@
+# Por que dá frio na barriga
+name: barriga
+duration: 24.9
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 24.9}
+
+events:
+  t_tit: 0.3
+  w_adr: 3.933
+  d_adren: 7.3
+  w_sangue: 8.235
+  w_nervos: 13.793
+  w_frio: 18.103
+  w_fim: 20.665
+
+words: []
+data: {}
+numeros_ok: []
