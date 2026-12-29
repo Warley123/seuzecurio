@@ -55,9 +55,10 @@
 - hudson (relato, 61 s, 3D): pouso no rio Hudson, 15/01/2009, 155 vivos (ouvir a tripulação, sair com calma, barcas por perto)
 - sabao (por dentro, 32 s, 3D): como o sabão tira a gordura (molécula com duas pontas, bolinha de sujeira, água leva pro ralo; ~20 s de lavagem)
 - luaperto (e se, 26 s, 3D): e se a Lua ficasse na metade da distância (384 mil km; dobro da largura; marés ~8x; chão sobe e desce mais)
+- barriga (você sabia, 25 s, 3D): por que dá frio na barriga (adrenalina, sangue vai para pernas e braços, intestino cheio de nervos)
+- prosperi (relato, 61 s, 3D): Mauro Prosperi, Marathon des Sables 1994, perdido no Saara 9 dias (sombra, usar o que tem, não desistir; nômades)
 
 ## Ideias (pegue daqui, confira os fatos antes)
-- Por que a gente sente frio na barriga
 - Por que bocejo pega (cuidado: ciência ainda discute, diga isso)
 
 ## Relatos (histórias reais; confira datas e números antes)

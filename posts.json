@@ -818,5 +818,37 @@
    "tiktok": "6b31ea8fff2c8162dab47d28"
   },
   "obs": "YouTube NÃO agendado: Buffer recusou (limite de 10 posts agendados no YouTube). Postar com --redes youtube --quando 2027-01-07T15:00:00Z quando liberar vaga."
+ },
+ {
+  "reel": "barriga",
+  "tipo": "curiosidade",
+  "categoria": "voce_sabia",
+  "video": "https://warley123.github.io/seuzecurio/videos/barriga.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/barriga.mp4",
+  "agendado_utc": "2026-12-30T15:00:00.000Z",
+  "duracao_s": 24.9,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b333bca5a6ad1030a205088",
+   "tiktok": "6b333bcb7cf40506c876bcbb"
+  },
+  "obs": "YouTube NÃO agendado: Buffer recusou (limite de 10 posts agendados no YouTube). Postar com --redes youtube --quando 2027-01-08T15:00:00Z quando liberar vaga."
+ },
+ {
+  "reel": "prosperi",
+  "tipo": "relato",
+  "categoria": "relato",
+  "video": "https://warley123.github.io/seuzecurio/videos/prosperi.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/prosperi.mp4",
+  "agendado_utc": "2026-12-30T23:00:00.000Z",
+  "duracao_s": 61.5,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b333e944d86a6890eba085c",
+   "tiktok": "6b333e947cf40506c877909c"
+  },
+  "obs": "YouTube NÃO agendado: Buffer recusou (limite de 10 posts agendados no YouTube). Postar com --redes youtube --quando 2027-01-09T15:00:00Z quando liberar vaga."
  }
 ]
