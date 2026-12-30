@@ -57,6 +57,8 @@
 - luaperto (e se, 26 s, 3D): e se a Lua ficasse na metade da distância (384 mil km; dobro da largura; marés ~8x; chão sobe e desce mais)
 - barriga (você sabia, 25 s, 3D): por que dá frio na barriga (adrenalina, sangue vai para pernas e braços, intestino cheio de nervos)
 - prosperi (relato, 61 s, 3D): Mauro Prosperi, Marathon des Sables 1994, perdido no Saara 9 dias (sombra, usar o que tem, não desistir; nômades)
+- vela (por dentro, 27 s, 3D): como a vela queima (cera derrete, sobe pelo pavio por capilaridade, vira vapor que queima; cera líquida esfria o pavio)
+- campo (e se, 31 s, 3D): e se a Terra perdesse o campo magnético (escudo do ferro líquido; bússola e aves; satélites; o ar ainda protege por muito tempo)
 
 ## Ideias (pegue daqui, confira os fatos antes)
 - Por que bocejo pega (cuidado: ciência ainda discute, diga isso)

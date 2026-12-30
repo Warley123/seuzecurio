@@ -850,5 +850,37 @@
    "tiktok": "6b333e947cf40506c877909c"
   },
   "obs": "YouTube NÃO agendado: Buffer recusou (limite de 10 posts agendados no YouTube). Postar com --redes youtube --quando 2027-01-09T15:00:00Z quando liberar vaga."
+ },
+ {
+  "reel": "vela",
+  "tipo": "curiosidade",
+  "categoria": "por_dentro",
+  "video": "https://warley123.github.io/seuzecurio/videos/vela.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/vela.mp4",
+  "agendado_utc": "2026-12-31T15:00:00.000Z",
+  "duracao_s": 27.3,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b348d271ca8b884ee9fd03c",
+   "tiktok": "6b348d281ca8b884ee9fd03d"
+  },
+  "obs": "YouTube NÃO agendado: Buffer recusou (plano Free não publica no YouTube automaticamente)."
+ },
+ {
+  "reel": "campo",
+  "tipo": "curiosidade",
+  "categoria": "e_se",
+  "video": "https://warley123.github.io/seuzecurio/videos/campo.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/campo.mp4",
+  "agendado_utc": "2026-12-31T23:00:00.000Z",
+  "duracao_s": 31.3,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b348d84ee76f8b08e4d7878",
+   "tiktok": "6b348d84ee76f8b08e4d789c"
+  },
+  "obs": "YouTube NÃO agendado: Buffer recusou (plano Free não publica no YouTube automaticamente)."
  }
 ]
