@@ -1,0 +1,23 @@
+# Por dentro: como a vela queima
+name: vela
+duration: 27.3
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 27.3}
+
+events:
+  t_tit: 0.3
+  w_cera: 3.658
+  w_sobe: 6.713
+  w_vapor: 10.759
+  d_vapor: 12.75
+  w_pavio: 15.016
+  w_dura: 18.788
+  w_fim: 23.138
+
+words: []
+data: {}
+numeros_ok: []

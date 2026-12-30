@@ -1,0 +1,23 @@
+# E se a Terra perdesse o campo magnético?
+name: campo
+duration: 31.3
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 31.3}
+
+events:
+  t_tit: 0.3
+  w_escudo: 2.837
+  d_escudo: 3.467
+  w_part: 7.665
+  w_sem: 11.453
+  w_sat: 17.003
+  w_ar: 21.197
+  w_fim: 27.221
+
+words: []
+data: {}
+numeros_ok: []
