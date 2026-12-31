@@ -59,9 +59,10 @@
 - prosperi (relato, 61 s, 3D): Mauro Prosperi, Marathon des Sables 1994, perdido no Saara 9 dias (sombra, usar o que tem, não desistir; nômades)
 - vela (por dentro, 27 s, 3D): como a vela queima (cera derrete, sobe pelo pavio por capilaridade, vira vapor que queima; cera líquida esfria o pavio)
 - campo (e se, 31 s, 3D): e se a Terra perdesse o campo magnético (escudo do ferro líquido; bússola e aves; satélites; o ar ainda protege por muito tempo)
+- bocejo (você sabia, 27 s, 3D): por que o bocejo pega (pega em cachorro e chimpanzé; bebê boceja na barriga; não é para pegar mais ar; talvez esfrie o cérebro, ciência ainda discute)
+- callahan (relato, 70 s, 3D): Steven Callahan, 76 dias à deriva num bote (1982; destilador de sol, arpão, consertar o bote; pescadores de Guadalupe)
 
 ## Ideias (pegue daqui, confira os fatos antes)
-- Por que bocejo pega (cuidado: ciência ainda discute, diga isso)
 
 ## Relatos (histórias reais; confira datas e números antes)
 - Pompeia (ano 79): o que matou de verdade e o que teria salvado

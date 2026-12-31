@@ -882,5 +882,37 @@
    "tiktok": "6b348d84ee76f8b08e4d789c"
   },
   "obs": "YouTube NÃO agendado: Buffer recusou (plano Free não publica no YouTube automaticamente)."
+ },
+ {
+  "reel": "bocejo",
+  "tipo": "curiosidade",
+  "categoria": "voce_sabia",
+  "video": "https://warley123.github.io/seuzecurio/videos/bocejo.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/bocejo.mp4",
+  "agendado_utc": "2027-01-01T15:00:00.000Z",
+  "duracao_s": 27.1,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b35decb5871fb99d5accde2",
+   "tiktok": "6b35decc2d966fc1e3fea574"
+  },
+  "obs": "YouTube NÃO agendado: Buffer recusou (plano Free não publica no YouTube automaticamente)."
+ },
+ {
+  "reel": "callahan",
+  "tipo": "relato",
+  "categoria": "relato",
+  "video": "https://warley123.github.io/seuzecurio/videos/callahan.mp4",
+  "link": "https://warley123.github.io/seuzecurio/videos/callahan.mp4",
+  "agendado_utc": "2027-01-01T23:00:00.000Z",
+  "duracao_s": 69.6,
+  "formato": "3d",
+  "capa": true,
+  "buffer_ids": {
+   "instagram": "6b35e0cf066df54c82e22cae",
+   "tiktok": "6b35e05f1ce30ac4b749d721"
+  },
+  "obs": "YouTube NÃO agendado: Buffer recusou (plano Free não publica no YouTube automaticamente)."
  }
 ]
