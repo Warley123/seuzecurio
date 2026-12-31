@@ -1,0 +1,22 @@
+# Você sabia? Por que o bocejo pega
+name: bocejo
+duration: 26.8
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 26.8}
+
+events:
+  t_tit: 0.3
+  d_pega: 0.667
+  w_pega: 4.291
+  w_bebe: 7.67
+  w_ar: 11.423
+  w_cerebro: 16.743
+  w_fim: 21.801
+
+words: []
+data: {}
+numeros_ok: []
