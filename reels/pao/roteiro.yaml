@@ -1,0 +1,23 @@
+# Por dentro: como o pão cresce
+name: pao
+duration: 30.0
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 30.0}
+
+events:
+  t_tit: 0.3
+  d_fungo: 2.367
+  w_come: 4.306
+  w_gas: 7.863
+  w_rede: 11.579
+  w_forno: 16.561
+  w_miolo: 22.07
+  w_fim: 25.658
+
+words: []
+data: {}
+numeros_ok: []
