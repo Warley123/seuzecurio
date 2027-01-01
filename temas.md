@@ -61,6 +61,10 @@
 - campo (e se, 31 s, 3D): e se a Terra perdesse o campo magnético (escudo do ferro líquido; bússola e aves; satélites; o ar ainda protege por muito tempo)
 - bocejo (você sabia, 27 s, 3D): por que o bocejo pega (pega em cachorro e chimpanzé; bebê boceja na barriga; não é para pegar mais ar; talvez esfrie o cérebro, ciência ainda discute)
 - callahan (relato, 70 s, 3D): Steven Callahan, 76 dias à deriva num bote (1982; destilador de sol, arpão, consertar o bote; pescadores de Guadalupe)
+- pao (por dentro, 30 s, 3D): como o pão cresce (fermento é um fungo que come açúcar, solta gás, rede da farinha prende, forno estica, miolo com buracos)
+- girar (e se, 31 s, 3D): e se a Terra girasse duas vezes mais rápido (dia de 12 h, 6 h de dia e de noite, um pouco mais leve no Equador, mar e achatamento, ninguém voa)
+- raiosol (você sabia, 24 s, 3D): o ar do raio chega a ~30.000 °C, umas 5 vezes a superfície do Sol (~5.500 °C); dura fração de segundo; o estouro é o trovão
+- lupa (por dentro, 28 s, 3D): como a lupa queima papel (lente grossa no meio junta a luz num ponto, vira calor; nunca olhar o Sol com lupa)
 
 ## Ideias (pegue daqui, confira os fatos antes)
 
