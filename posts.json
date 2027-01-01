@@ -918,7 +918,7 @@
  {
   "reel": "pao",
   "tipo": "curiosidade",
-  "categoria": "como_funciona",
+  "categoria": "por_dentro",
   "video": "https://warley123.github.io/seuzecurio/videos/pao.mp4",
   "link": "https://warley123.github.io/seuzecurio/videos/pao.mp4",
   "agendado_utc": "2027-01-02T15:00:00.000Z",
@@ -966,7 +966,7 @@
  {
   "reel": "lupa",
   "tipo": "curiosidade",
-  "categoria": "como_funciona",
+  "categoria": "por_dentro",
   "video": "https://warley123.github.io/seuzecurio/videos/lupa.mp4",
   "link": "https://warley123.github.io/seuzecurio/videos/lupa.mp4",
   "agendado_utc": "2027-01-03T23:00:00.000Z",
