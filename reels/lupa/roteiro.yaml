@@ -1,0 +1,23 @@
+# Por dentro: como a lupa queima papel
+name: lupa
+duration: 28.1
+fps: 60
+bpm: 120
+cover: 1.4
+
+scenes:
+  - {id: v, start: 0, end: 28.1}
+
+events:
+  t_tit: 0.3
+  d_lupa: 0.933
+  w_lente: 3.629
+  w_junta: 7.446
+  w_calor: 11.37
+  w_fogo: 14.546
+  w_cuidado: 18.623
+  w_fim: 23.218
+
+words: []
+data: {}
+numeros_ok: []
